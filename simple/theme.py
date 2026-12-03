@@ -58,7 +58,7 @@ def tile(label: str, value: str, note: str = "", color: str = NAVY, tip: str = "
     """White card like the KPI dashboard's metric_card. tip shows on hover."""
     t = f" title=\"{tip}\"" if tip else ""
     return (f"<div{t} style='border:1px solid {BORDER};border-radius:10px;padding:0.9rem 1rem;background:white;"
-            f"height:100%'><div style='font-size:0.85rem;color:{INK};font-weight:600'>{label}</div>"
+            f"height:100%;margin-bottom:0.6rem;'><div style='font-size:0.85rem;color:{INK};font-weight:600'>{label}</div>"
             f"<div style='font-size:1.9rem;font-weight:700;color:{color};line-height:1.3'>{value}</div>"
             f"<div style='font-size:0.78rem;color:{GRAY}'>{note}</div></div>")
 

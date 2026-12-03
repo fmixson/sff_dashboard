@@ -32,27 +32,49 @@ def overview_top():
     gy = f"{gf}-{str(gf + 1)[2:]}"
     pick = lambda code: res[(res["kpi_code"] == code) & (res["group"] == "All students") & (res["year"] == gy)]
     t, enr, u45 = pick("CMP-TD"), pick("ENR-NOW"), pick("U45")
+    num = lambda code: (int(pick(code)["numerator"].iloc[0]) if not pick(code).empty else None)
+    who = f"Fall {gf} cohort"
+    # Row 1 (same cards as the Cohort KPI Dashboard): completion to date, then how the completers got there.
+    # The three groups don't overlap, so they add up to the completion card.
     c1, c2, c3, c4 = st.columns(4)
     if not t.empty:
         n_, N_, v_ = int(t["numerator"].iloc[0]), int(t["denominator"].iloc[0]), float(t["value"].iloc[0])
-        c1.markdown(T.tile("5-year completion to date", f"{v_:.1%}", f"{n_:,} of {N_:,} · Fall {gf} cohort",
+        c1.markdown(T.tile("5-year completion to date", f"{v_:.1%}", f"{n_:,} of {N_:,} · {who}",
                            T.RED if v_ < C.GOAL_BASELINE else T.NAVY,
                            f"Students who started in Fall {gf} and have already earned a degree, a certificate or a GE "
                            f"pattern certification, or completed 60+ degree-applicable units. It keeps rising until "
                            f"spring {gf + 5}."),
                     unsafe_allow_html=True)
-        c2.markdown(T.tile("More completers needed for 50%", f"{max(0, round(C.GOAL_TARGET * N_) - n_):,}",
+        cert = sum(x for x in (num("CMP-CERT"), num("CMP-GE")) if x is not None)
+        for col, v, label, tip in [
+            (c2, cert, "Earned a certificate (no degree)",
+             "Earned a certificate or a GE pattern certification (CSU GE, IGETC or Cal-GETC) but no degree so far. "
+             "Students with a degree are counted under degrees."),
+            (c3, num("CMP-DEG"), "Earned a degree", "Earned an associate degree so far, with or without a certificate."),
+            (c4, num("CMP-U60"), "60+ units (no award yet)",
+             "Completed 60 or more degree-applicable units but has not yet earned a degree, certificate or GE pattern "
+             "certification."),
+        ]:
+            if v is not None:
+                col.markdown(T.tile(label, f"{v / N_:.1%}", f"{v:,} of {N_:,} · {who}", T.NAVY, tip),
+                             unsafe_allow_html=True)
+    # Row 2: what it takes to reach the goal, and the students still on the way.
+    d1, d2, d3 = st.columns(3)
+    if not t.empty:
+        d1.markdown(T.tile(f"More completers needed for {C.GOAL_TARGET:.0%}", f"{max(0, round(C.GOAL_TARGET * N_) - n_):,}",
                            f"by spring {gf + 5}"), unsafe_allow_html=True)
     if not enr.empty:
-        c3.markdown(T.tile("Active this year", f"{int(enr['numerator'].iloc[0]):,}",
-                           f"{enr['value'].iloc[0]:.0%} of the Fall {gf} cohort", T.NAVY,
-                           f"Took classes in summer or fall {AS_OF.year}. IERPG's file has no fall enrollment flag, "
-                           "so this counts students with new units this year."), unsafe_allow_html=True)
+        d2.markdown(T.tile("Active this year", f"{int(enr['numerator'].iloc[0]):,}",
+                           f"{enr['value'].iloc[0]:.0%} of the {who}", T.NAVY,
+                           "Attempted degree-applicable units this academic year (summer and fall onward). The "
+                           "student-level file has no current-term enrollment flag, so this counts students with new "
+                           "units attempted this year."), unsafe_allow_html=True)
     if not u45.empty:
-        c4.markdown(T.tile("Completed 45+ units", f"{int(u45['numerator'].iloc[0]):,}",
-                           f"{u45['value'].iloc[0]:.0%} of the Fall {gf} cohort", T.NAVY,
+        d3.markdown(T.tile("Completed 45+ units", f"{int(u45['numerator'].iloc[0]):,}",
+                           f"{u45['value'].iloc[0]:.0%} of the {who}", T.NAVY,
                            "Completed 45 or more degree-applicable units so far, including those who have completed."),
                     unsafe_allow_html=True)
+    st.write("")
     if not t.empty:
         fig0 = charts.goal_progress(C.GOAL_BASELINE, C.GOAL_TARGET, v_, f"Fall {gf} cohort, to date")
         fig0.data[-1].marker.color = T.NAVY                     # match the KPI dashboard's navy

@@ -129,6 +129,15 @@ def _starts(s, prefix):
     return s.astype(str).str.startswith(prefix)
 
 
+def _first_col(df, *names):
+    """The first of these column names the file has. IERPG's 11/30/2026 file renamed Retained_f1_f2 to
+    Retained_f1_f, so both spellings are accepted."""
+    for n in names:
+        if n in df:
+            return n
+    raise KeyError(f"none of these columns are in the student file: {', '.join(names)}")
+
+
 def _passed_ever(df, col):
     """IERPG's *_Term_firstpassed holds the term first passed ("0000" = AP/prior credit), or "Did not pass" /
     "N/A because no attempt"."""
@@ -167,7 +176,7 @@ def kpi_rules(df: pd.DataFrame) -> dict[str, tuple[float, pd.Series, pd.Series]]
         "MATH-TD": (0.0, _passed_ever(df, "Math_Term_firstpassed"), allrows),
         "EM-TD": (0.0, _passed_ever(df, "English_Term_firstpassed") & _passed_ever(df, "Math_Term_firstpassed"), allrows),
         "B-K7": (0.6, _starts(df["Persisted_f1_sp1"], "Persisted"), allrows),
-        "B-K8": (1.1, _starts(df["Retained_f1_f2"], "Retained"), allrows),
+        "B-K8": (1.1, _starts(df[_first_col(df, "Retained_f1_f2", "Retained_f1_f")], "Retained"), allrows),
         "B-K9": (1.6, _starts(df["Retained_f1_sp2"], "Retained"), allrows),
         "B-K10": (2.0, _starts(df["Graduated"], "Graduated") & (_num(df["time_grad"]).between(0.5, 2)), allrows),
         "GOAL": (5.0, completer & _num(df["time_grad_or_c60_daunits"]).between(0.5, 5), allrows),
