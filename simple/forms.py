@@ -49,7 +49,9 @@ def _name_ok(name: str) -> bool:
 
 
 def edit_form(r: dict, labels: dict, fk: str = "upd"):
-    """Strategy, description, status and results. Removing is offered only for activities added directly."""
+    """Strategy, description, status and what has happened. Removing is offered only for activities added directly.
+    Simplified 12/3/2026 (F. Mixson): no "also supports", expected result or met/not-met rating on this form. Values
+    already saved for those are kept as they are on every save."""
     k = f"{fk}_{r['activity_key']}"
     manual = r.get("activity_type") == D.TYPE_MANUAL
     with st.form(k):
@@ -59,8 +61,6 @@ def edit_form(r: dict, labels: dict, fk: str = "upd"):
         new_s = st.selectbox("Strategy it carries out (change it to move the activity)", codes, format_func=labels.get,
                              index=codes.index(cur_s) if cur_s else None, placeholder="Not tied to a strategy yet",
                              key=f"{k}_s")
-        new_2 = st.selectbox("Also supports (optional)", ["", *codes], format_func=lambda c: labels.get(c, "None"),
-                             index=(codes.index(cur_2) + 1) if cur_2 else 0, key=f"{k}_s2")
         new_text = st.text_area("Activity (what is being done)", value=txt(r["activity"]), height=80, key=f"{k}_t")
         if manual:
             new_cost = st.number_input("Cost ($)", min_value=0.0, step=500.0, key=f"{k}_c",
@@ -68,22 +68,13 @@ def edit_form(r: dict, labels: dict, fk: str = "upd"):
         status = st.radio("How is it going?", D.ACTIVITY_STATUSES, horizontal=True, key=f"{k}_st",
                           index=D.ACTIVITY_STATUSES.index(r["activity_status"])
                           if r["activity_status"] in D.ACTIVITY_STATUSES else 0)
-        exp = st.text_area("Expected result: what should this produce? (with a number)", key=f"{k}_e",
-                           value=txt(r.get("expected_result")), height=70,
-                           placeholder="e.g., 200 students tutored; 75% pass the course")
-        ratings = ["Not yet", *D.RESULT_RATINGS]
-        rr = r.get("result_rating") if r.get("result_rating") in D.RESULT_RATINGS else "Not yet"
-        rating = st.radio("Did it meet the expected result?", ratings, horizontal=True, index=ratings.index(rr),
-                          key=f"{k}_r")
-        outcome = st.text_area("What actually happened (with numbers)", value=txt(r.get("outcome")), height=70,
-                               key=f"{k}_o")
+        outcome = st.text_area("What has happened?", value=txt(r.get("outcome")), height=90, key=f"{k}_o")
         remove = st.checkbox("Remove this activity (it was added by mistake)", key=f"{k}_x") if manual else False
         who_ = st.text_input("Your name *", value=st.session_state.get("who", ""), key=f"{k}_w")
         if st.form_submit_button("Save", type="primary"):
-            rating = None if rating == "Not yet" else rating
-            if rating in D.RATED and not exp.strip():
-                st.error("Write the expected result first, so the result has something to be compared with.")
-            elif not remove and not new_text.strip():
+            exp = txt(r.get("expected_result"))                                   # kept as saved
+            rating = r.get("result_rating") if r.get("result_rating") in D.RESULT_RATINGS else None
+            if not remove and not new_text.strip():
                 st.error("The activity description can't be empty.")
             elif _name_ok(who_):
                 name = who_.strip()
@@ -94,9 +85,9 @@ def edit_form(r: dict, labels: dict, fk: str = "upd"):
                                                               "removed": int(remove)}]), name)
                 elif text_changed:
                     D.set_activity_text(r["activity_key"], new_text.strip(), name)
-                moved = bool(not remove and new_s and (new_s != cur_s or (new_2 or None) != (cur_2 or None)))
+                moved = bool(not remove and new_s and new_s != cur_s)
                 if moved:
-                    D.set_activity_strategy(r["activity_key"], new_s, new_2, name)
+                    D.set_activity_strategy(r["activity_key"], new_s, cur_2, name)   # keeps any second strategy
                 if not remove:
                     D.append_activity_status(pd.DataFrame([{"activity_key": r["activity_key"], "status": status,
                                                             "outcome": outcome, "expected_result": exp,
