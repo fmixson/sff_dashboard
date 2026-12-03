@@ -45,9 +45,7 @@ _txt, money, who = F.txt, F.money, F.who
 def update_dialog(r: dict):
     st.markdown(f"**{r['activity']}**")
     st.caption(f"{labels.get(r['strategy'], 'Not tied to a strategy yet')}  \n{who(r)} · {money(r)}")
-    F.edit_form(r, labels)
-    st.markdown(f"**Continue this activity in {D.fy_label(D.next_fiscal_year(r['fiscal_year']))}**")
-    F.rollover_form(r, labels)
+    F.edit_form(r, labels)   # continuing to next year is on "Update activities" (removed here 12/3 at F. Mixson's request)
 
 
 if msg := st.session_state.pop("flash", None):
