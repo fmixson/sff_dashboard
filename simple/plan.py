@@ -117,8 +117,6 @@ def load_transfers() -> dict | None:
         return None
 
 
-SECTORS = ["CSU", "UC", "Out of state", "CA private"]
-
 
 def transfer_cards() -> bool:
     """Lever C: transfer to four-year colleges for the groups this dashboard tracks (same figures as the Cohort KPI
@@ -145,35 +143,54 @@ def transfer_cards() -> bool:
                          f"<span style='font-size:1.9rem;font-weight:800;color:{T.NAVY}'>{k / r['students']:.1%}</span></div>")
         return T.kpi_card(label, body, accent=T.NAVY)
 
-    latest = next((rows_for(y) for y in reversed(cohorts) if rows_for(y) and rows_for(y).get("transferred")), None)
-    if latest:
-        tr = latest["transferred"]
-        sec = ""
-        for sname in SECTORS:
-            v = (latest.get("sectors") or {}).get(sname)
-            sec += (f"<div style='display:flex;justify-content:space-between;align-items:baseline;padding:4px 0;"
-                    f"border-bottom:1px solid #F0F0F0'><span style='font-size:0.95rem'>{sname}<br><span "
-                    f"style='font-size:0.78rem;color:{T.GRAY}'>{'' if v is None else f'{v:,} students'}</span></span>"
-                    f"<span style='font-size:1.6rem;font-weight:800;color:{T.NAVY}'>"
-                    f"{'—' if v is None else f'{v / tr:.0%}'}</span></div>")
-        where = T.kpi_card(f"Where the {latest['cohort']} transfers went", sec, accent=T.NAVY)
-    else:
-        where = T.kpi_card("Where they transferred", f"<div style='color:{T.GRAY}'>Not yet</div>", accent=T.GRAY,
-                           muted=True)
-    c1, c2, c3 = st.columns(3)
+    # Only the "transferred so far" card (F. Mixson, 12/3/2026); the within-2-years and destination cards were removed.
+    c1, c2, _ = st.columns(3)
     c1.markdown(card("Transferred to a four-year college so far", lambda r: r.get("transferred")),
                 unsafe_allow_html=True)
-    c2.markdown(card("Transferred within 2 years of starting", lambda r: (r.get("within_years") or {}).get("2")),
-                unsafe_allow_html=True)
-    c3.markdown(where, unsafe_allow_html=True)
+    cte = load_cteos()
+    if cte:
+        c2.markdown(cteos_card(cte), unsafe_allow_html=True)
     st.write("")
     st.caption(f"Transfer: first-time students who have enrolled at a four-year college (any state, public or private) "
                f"since their first fall, from the National Student Clearinghouse, data through {asof}. Same figures as "
                "the Cohort KPI Dashboard. “Not yet” means the NSC files have no data for that group yet; figures "
                "behind fewer than 10 students are withheld. The SFF transfer KPI (C-K2) counts enrollment within two "
-               "years of completing; these cards count transfer from the first fall. Career outcomes (C-K1, CTE "
-               "satisfaction and employment/earnings) are not loaded yet.")
+               "years of completing; this card counts transfer from the first fall.")
+    if cte:
+        st.caption(f"Careers (C-K1): {cte['source'].split(' (')[0]}, {cte['survey_year']} Cerritos College report. "
+                   f"Former CTE students who earned a certificate (6+ units), a vocational degree or 9+ CTE units in "
+                   f"2022-23 and did not return in 2023-24; {cte['respondents']:,} of {cte['students_surveyed']:,} "
+                   f"answered ({cte['response_rate']:.1%}). \"In their field\" means the job is close or very close to "
+                   f"what they studied, among those employed. Living wage for Los Angeles County: Self-Sufficiency "
+                   f"Standard for California 2024. Survey answers, not wage records; it is not tracked by starting "
+                   f"group like the cards around it.")
     return True
+
+
+def load_cteos() -> dict | None:
+    """Aggregate figures from the latest CTE Employment Outcomes Survey college report (data/source/cteos_2025.json)."""
+    import json
+    f = C.SOURCE_DIR / "cteos_2025.json"
+    try:
+        return json.loads(f.read_text(encoding="utf-8")) if f.exists() else None
+    except (OSError, ValueError):
+        return None
+
+
+def cteos_card(c: dict) -> str:
+    """Lever C career outcomes (C-K1) from the CTE Employment Outcomes Survey: one card, three lines."""
+    in_field = c["job_in_field_very_close"] + c["job_in_field_close"]
+    lines = [("Working for pay", f"{c['working_for_pay']:.0%}", None),
+             ("Job in their field of study", f"{in_field:.0%}", "close or very close"),
+             ("Median hourly wage", f"${c['median_hourly_wage']:.2f}",
+              f"living wage in LA County ${c['county_living_wage']:.2f}")]
+    body = ""
+    for label, val, sub in lines:
+        small = f"<br><span style='font-size:0.78rem;color:{T.GRAY}'>{sub}</span>" if sub else ""
+        body += (f"<div style='display:flex;justify-content:space-between;align-items:baseline;padding:4px 0;"
+                 f"border-bottom:1px solid #F0F0F0'><span style='font-size:0.95rem'>{label}{small}</span>"
+                 f"<span style='font-size:1.9rem;font-weight:800;color:{T.NAVY}'>{val}</span></div>")
+    return T.kpi_card(f"Former CTE students at work ({c['survey_year']} survey)", body, accent=T.NAVY)
 kres, _ = common.kpi_results()
 kall = kres[kres["group"] == "All students"]
 cohorts = sorted(kres.loc[kres["kpi_code"] == "CMP-TD", "year"].unique()) or sorted(kall["year"].unique())
