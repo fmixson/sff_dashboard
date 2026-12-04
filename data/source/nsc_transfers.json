@@ -1,0 +1,119 @@
+{
+  "source": "National Student Clearinghouse (NSC) files",
+  "built": "2026-12-02",
+  "search_term_inferred": "Fall 2026",
+  "definition": "Transferred = enrolled at a four-year college (any state, public or private) on or after the cohort's first fall term, as found by the National Student Clearinghouse. Cumulative to the NSC search, so newer cohorts have had less time. Every first-time student in the cohort is counted. Transfer is reported separately: it is not part of the Students First Framework completion rate.",
+  "cohorts": [
+    {
+      "cohort": "Fall 2020",
+      "students": 3488,
+      "found_in_nsc": 3427,
+      "transferred": 809,
+      "sectors": {
+        "UC": 91,
+        "CSU": 511,
+        "CA private": 74,
+        "Out of state": 133
+      },
+      "within_years": {
+        "2": 58,
+        "3": 287,
+        "4": 533,
+        "5": 666,
+        "6": 762
+      },
+      "bachelors": 435,
+      "other_2yr": 856,
+      "years_observed": 6
+    },
+    {
+      "cohort": "Fall 2021",
+      "students": 3249,
+      "found_in_nsc": 3211,
+      "transferred": 612,
+      "sectors": {
+        "UC": 66,
+        "CSU": 413,
+        "CA private": 48,
+        "Out of state": 85
+      },
+      "within_years": {
+        "2": 43,
+        "3": 222,
+        "4": 434,
+        "5": 565,
+        "6": null
+      },
+      "bachelors": 241,
+      "other_2yr": 713,
+      "years_observed": 5
+    },
+    {
+      "cohort": "Fall 2022",
+      "students": 3856,
+      "found_in_nsc": 3758,
+      "transferred": 609,
+      "sectors": {
+        "UC": 71,
+        "CSU": 419,
+        "CA private": 38,
+        "Out of state": 81
+      },
+      "within_years": {
+        "2": 47,
+        "3": 260,
+        "4": 522,
+        "5": null,
+        "6": null
+      },
+      "bachelors": 104,
+      "other_2yr": 738,
+      "years_observed": 4
+    },
+    {
+      "cohort": "Fall 2023",
+      "students": 3658,
+      "found_in_nsc": 3620,
+      "transferred": 532,
+      "sectors": {
+        "UC": 77,
+        "CSU": 330,
+        "CA private": 54,
+        "Out of state": 71
+      },
+      "within_years": {
+        "2": 64,
+        "3": 335,
+        "4": null,
+        "5": null,
+        "6": null
+      },
+      "bachelors": null,
+      "other_2yr": 594,
+      "years_observed": 3
+    },
+    {
+      "cohort": "Fall 2024",
+      "students": 3634,
+      "found_in_nsc": 3551,
+      "transferred": 307,
+      "sectors": {
+        "UC": 49,
+        "CSU": 171,
+        "CA private": 35,
+        "Out of state": 52
+      },
+      "within_years": {
+        "2": 67,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": null
+      },
+      "bachelors": 11,
+      "other_2yr": 400,
+      "years_observed": 2
+    }
+  ],
+  "copied_from": "aggregate_snapshot.json (data as of 2026-11-30)"
+}

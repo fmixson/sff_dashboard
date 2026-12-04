@@ -105,6 +105,75 @@ KPI_PLAIN = {
 }
 NO_DATA = {"C": "Not loaded yet. These come from the CTE outcomes survey and transfer data.",
            "D": "Not loaded yet. These come from Fiscal Services and Human Resources."}
+
+
+def load_transfers() -> dict | None:
+    """NSC transfer figures copied from the Cohort KPI Dashboard (python -m tools.import_transfers)."""
+    import json
+    f = C.SOURCE_DIR / "nsc_transfers.json"
+    try:
+        return json.loads(f.read_text(encoding="utf-8")) if f.exists() else None
+    except (OSError, ValueError):
+        return None
+
+
+SECTORS = ["CSU", "UC", "Out of state", "CA private"]
+
+
+def transfer_cards() -> bool:
+    """Lever C: transfer to four-year colleges for the groups this dashboard tracks (same figures as the Cohort KPI
+    Dashboard). Returns False when no transfer file is loaded."""
+    t = load_transfers()
+    if not t:
+        return False
+    by = {r["cohort"]: r for r in t.get("cohorts", [])}
+    rows_for = lambda y: by.get(f"Fall {y[:4]}")
+    asof = t.get("search_term_inferred", "")
+
+    def card(label, get):
+        body = ""
+        for y in cohorts:
+            r = rows_for(y)
+            k = get(r) if r else None
+            if k is None or not r.get("students"):
+                body += (f"<div style='display:flex;justify-content:space-between;padding:4px 0;color:{T.GRAY};"
+                         f"font-style:italic'><span>Started Fall {y[:4]}</span><span>not yet</span></div>")
+            else:
+                body += (f"<div style='display:flex;justify-content:space-between;align-items:baseline;padding:4px 0;"
+                         f"border-bottom:1px solid #F0F0F0'><span style='font-size:0.95rem'>Started Fall {y[:4]}"
+                         f"<br><span style='font-size:0.78rem;color:{T.GRAY}'>{k:,} of {r['students']:,}</span></span>"
+                         f"<span style='font-size:1.9rem;font-weight:800;color:{T.NAVY}'>{k / r['students']:.1%}</span></div>")
+        return T.kpi_card(label, body, accent=T.NAVY)
+
+    latest = next((rows_for(y) for y in reversed(cohorts) if rows_for(y) and rows_for(y).get("transferred")), None)
+    if latest:
+        tr = latest["transferred"]
+        sec = ""
+        for sname in SECTORS:
+            v = (latest.get("sectors") or {}).get(sname)
+            sec += (f"<div style='display:flex;justify-content:space-between;align-items:baseline;padding:4px 0;"
+                    f"border-bottom:1px solid #F0F0F0'><span style='font-size:0.95rem'>{sname}<br><span "
+                    f"style='font-size:0.78rem;color:{T.GRAY}'>{'' if v is None else f'{v:,} students'}</span></span>"
+                    f"<span style='font-size:1.6rem;font-weight:800;color:{T.NAVY}'>"
+                    f"{'—' if v is None else f'{v / tr:.0%}'}</span></div>")
+        where = T.kpi_card(f"Where the {latest['cohort']} transfers went", sec, accent=T.NAVY)
+    else:
+        where = T.kpi_card("Where they transferred", f"<div style='color:{T.GRAY}'>Not yet</div>", accent=T.GRAY,
+                           muted=True)
+    c1, c2, c3 = st.columns(3)
+    c1.markdown(card("Transferred to a four-year college so far", lambda r: r.get("transferred")),
+                unsafe_allow_html=True)
+    c2.markdown(card("Transferred within 2 years of starting", lambda r: (r.get("within_years") or {}).get("2")),
+                unsafe_allow_html=True)
+    c3.markdown(where, unsafe_allow_html=True)
+    st.write("")
+    st.caption(f"Transfer: first-time students who have enrolled at a four-year college (any state, public or private) "
+               f"since their first fall, from the National Student Clearinghouse, data through {asof}. Same figures as "
+               "the Cohort KPI Dashboard. “Not yet” means the NSC files have no data for that group yet; figures "
+               "behind fewer than 10 students are withheld. The SFF transfer KPI (C-K2) counts enrollment within two "
+               "years of completing; these cards count transfer from the first fall. Career outcomes (C-K1, CTE "
+               "satisfaction and employment/earnings) are not loaded yet.")
+    return True
 kres, _ = common.kpi_results()
 kall = kres[kres["group"] == "All students"]
 cohorts = sorted(kres.loc[kres["kpi_code"] == "CMP-TD", "year"].unique()) or sorted(kall["year"].unique())
@@ -140,6 +209,9 @@ def lever_kpis(lever):
     if not codes:
         return
     T.band("How students are doing on this lever")
+    if lever == "C" and kall[kall["kpi_code"].isin(codes)].empty and transfer_cards():
+        st.write("")
+        return
     if lever in NO_DATA and kall[kall["kpi_code"].isin(codes)].empty:
         st.caption(" · ".join(KPI_PLAIN.get(c, c) for c in codes) + ". " + NO_DATA[lever])
         return
