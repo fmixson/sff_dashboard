@@ -1,0 +1,133 @@
+{
+  "copied_from": "aggregate_snapshot.json",
+  "data_as_of": "2026-11-30",
+  "generated_at": "2026-12-03T08:57:36",
+  "cohorts": [
+    {
+      "cohort": "Fall 2024",
+      "n_students": 3634
+    },
+    {
+      "cohort": "Fall 2025",
+      "n_students": 3824
+    },
+    {
+      "cohort": "Fall 2026",
+      "n_students": 3777
+    }
+  ],
+  "rows": [
+    {
+      "key": "csep_dpp",
+      "label": "CSEP/DPP Finalized",
+      "note": "By end of this year",
+      "goal": 80.0,
+      "values": {
+        "Fall 2024": 87.7,
+        "Fall 2025": 87.2,
+        "Fall 2026": 82.1
+      },
+      "targets": {
+        "Fall 2024": 80.0,
+        "Fall 2025": 80.0,
+        "Fall 2026": 80.0
+      }
+    },
+    {
+      "key": "english_attempted",
+      "label": "Transfer-Level English Attempted",
+      "note": "Ever attempted, as of this data pull -- Transfer/Degree-Seeking students",
+      "goal": 85.0,
+      "values": {
+        "Fall 2024": 85.9,
+        "Fall 2025": 87.3,
+        "Fall 2026": 81.5
+      },
+      "targets": {
+        "Fall 2024": 85.0,
+        "Fall 2025": 85.0,
+        "Fall 2026": 85.0
+      }
+    },
+    {
+      "key": "english_completed",
+      "label": "Transfer-Level English Completed",
+      "note": "Ever completed, as of this data pull -- Transfer/Degree-Seeking students",
+      "goal": 70.0,
+      "values": {
+        "Fall 2024": 61.5,
+        "Fall 2025": 58.5,
+        "Fall 2026": 12.7
+      },
+      "targets": {
+        "Fall 2024": 70.0,
+        "Fall 2025": 70.0,
+        "Fall 2026": null
+      }
+    },
+    {
+      "key": "math_attempted",
+      "label": "Transfer-Level Math Attempted",
+      "note": "Ever attempted, as of this data pull -- Transfer/Degree-Seeking students",
+      "goal": 70.0,
+      "values": {
+        "Fall 2024": 77.0,
+        "Fall 2025": 74.9,
+        "Fall 2026": 65.1
+      },
+      "targets": {
+        "Fall 2024": 70.0,
+        "Fall 2025": 70.0,
+        "Fall 2026": 70.0
+      }
+    },
+    {
+      "key": "math_completed",
+      "label": "Transfer-Level Math Completed",
+      "note": "Ever completed, as of this data pull -- Transfer/Degree-Seeking students",
+      "goal": 55.0,
+      "values": {
+        "Fall 2024": 46.2,
+        "Fall 2025": 38.3,
+        "Fall 2026": 4.0
+      },
+      "targets": {
+        "Fall 2024": 55.0,
+        "Fall 2025": 55.0,
+        "Fall 2026": null
+      }
+    },
+    {
+      "key": "cte_units_attempted",
+      "label": "CTE Units Attempted",
+      "note": "9+ CTE units, CTE Certificate students, AY2*",
+      "goal": 20.0,
+      "values": {
+        "Fall 2024": 19.3,
+        "Fall 2025": 27.2,
+        "Fall 2026": 42.8
+      },
+      "targets": {
+        "Fall 2024": 20.0,
+        "Fall 2025": 20.0,
+        "Fall 2026": 20.0
+      }
+    },
+    {
+      "key": "cte_units_completed",
+      "label": "CTE Units Completed",
+      "note": "9+ CTE units, CTE Certificate students, AY2*",
+      "goal": 20.0,
+      "values": {
+        "Fall 2024": 15.4,
+        "Fall 2025": 13.1,
+        "Fall 2026": 3.7
+      },
+      "targets": {
+        "Fall 2024": 20.0,
+        "Fall 2025": 20.0,
+        "Fall 2026": 20.0
+      }
+    }
+  ]
+}

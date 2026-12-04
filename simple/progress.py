@@ -132,6 +132,54 @@ st.caption("Groups with fewer than 30 students are left off because their rates 
 # KPI cards and the all-groups table were removed 12/3/2026 at F. Mixson's request; the lever KPIs are on
 # "What we're doing about it" (one tab per lever).
 
+# ---------------------------------------------------------------- metric table (from the Cohort KPI Dashboard)
+def kpi_overview_table() -> None:
+    """The Cohort KPI Dashboard's "Institutional Overview - All Cohorts" table, copied by
+    `python -m tools.import_kpi_dashboard` (same values, goals and colors; the 60+ units, any award and graduated
+    rows were dropped from both dashboards 12/3/2026)."""
+    import html
+    import json
+    f = C.SOURCE_DIR / "kpi_overview.json"
+    try:
+        ov = json.loads(f.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return
+    labs = [c["cohort"] for c in ov.get("cohorts", [])]
+    if not labs or not ov.get("rows"):
+        return
+
+    def color(v, t):
+        return T.GRAY if v is None else (T.NAVY if t is None else (T.GREEN if v >= t else T.RED))
+
+    head = "".join(f"<th style='padding:0.55rem 0.9rem;text-align:center;color:white;background:{T.NAVY};"
+                   f"font-size:0.8rem;white-space:nowrap'>{html.escape(c['cohort'])}<br><span style='font-weight:400;"
+                   f"color:{T.ICE}'>{(c.get('n_students') or 0):,} students</span></th>" for c in ov["cohorts"])
+    body = ""
+    for r in ov["rows"]:
+        goal = f"Goal: {r['goal']:.0f}%" if r.get("goal") is not None else "No goal set"
+        cells = (f"<td style='padding:0.55rem 0.9rem;font-weight:600;color:{T.INK};background:{T.LIGHTBG};"
+                 f"font-size:0.85rem;white-space:nowrap'>{html.escape(r['label'])}<div style='font-size:0.75rem;"
+                 f"font-weight:400;font-style:italic;color:{T.GRAY}'>{goal}</div></td>")
+        for lab in labs:
+            v, t = r["values"].get(lab), (r.get("targets") or {}).get(lab)
+            cells += (f"<td style='padding:0.55rem 0.9rem;text-align:center;font-weight:700;font-size:1rem;"
+                      f"color:{color(v, t)};border-top:1px solid {T.BORDER}'>{'N/A' if v is None else f'{v:.0f}%'}</td>")
+        body += f"<tr>{cells}</tr>"
+    T.band("Institutional Overview — All Cohorts",
+           "Current standing for every tracked group, side by side, for the whole college. Same figures as the "
+           "Cohort KPI Dashboard.")
+    st.markdown(f"<div style='overflow-x:auto;border:1px solid {T.BORDER};border-radius:8px'><table style='border-collapse:"
+                f"collapse;width:100%'><thead><tr><th style='padding:0.55rem 0.9rem;text-align:left;background:{T.NAVY};"
+                f"color:white;font-size:0.8rem'>Metric</th>{head}</tr></thead><tbody>{body}</tbody></table></div>",
+                unsafe_allow_html=True)
+    st.caption(f"Green = at/above its annual goal · Red = below goal · Navy = no goal defined for that metric · Gray = "
+               f"no data. CSEP/DPP shows each group's most recent year; English and math are for transfer/degree-seeking "
+               f"students; CTE units are 9+ CTE units among CTE certificate students. Data as of "
+               f"{ov.get('data_as_of', '?')}, from the Cohort KPI Dashboard.")
+
+
+kpi_overview_table()
+
 st.divider()
 st.caption(f"Source: IERPG student cohort report ({D.kpi_source().split('(')[-1].rstrip(')') or 'latest'}). "
            f"\"Students\" are first-time students who started in the fall. Counts only; no student records are shown. "
