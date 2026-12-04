@@ -144,12 +144,13 @@ def transfer_cards() -> bool:
         return T.kpi_card(label, body, accent=T.NAVY)
 
     # Only the "transferred so far" card (F. Mixson, 12/3/2026); the within-2-years and destination cards were removed.
-    c1, c2, _ = st.columns(3)
-    c1.markdown(card("Transferred to a four-year college so far", lambda r: r.get("transferred")),
-                unsafe_allow_html=True)
     cte = load_cteos()
+    cols = st.columns(4) if cte else st.columns(3)
+    cols[0].markdown(card("Transferred to a four-year college so far", lambda r: r.get("transferred")),
+                     unsafe_allow_html=True)
     if cte:
-        c2.markdown(cteos_card(cte), unsafe_allow_html=True)
+        for col, html_ in zip(cols[1:], cteos_cards(cte)):
+            col.markdown(html_, unsafe_allow_html=True)
     st.write("")
     st.caption(f"Transfer: first-time students who have enrolled at a four-year college (any state, public or private) "
                f"since their first fall, from the National Student Clearinghouse, data through {asof}. Same figures as "
@@ -177,20 +178,37 @@ def load_cteos() -> dict | None:
         return None
 
 
-def cteos_card(c: dict) -> str:
-    """Lever C career outcomes (C-K1) from the CTE Employment Outcomes Survey: one card, three lines."""
+def cteos_cards(c: dict) -> list[str]:
+    """Lever C career outcomes (C-K1) from the CTE Employment Outcomes Survey: three cards (F. Mixson, 12/3/2026)."""
+    yr = c["survey_year"]
+
+    def body(big, sub, details):
+        rows = "".join(f"<div style='display:flex;justify-content:space-between;padding:4px 0;border-bottom:1px solid "
+                       f"#F0F0F0;font-size:0.88rem'><span>{k}</span><span style='font-weight:700;color:{T.INK}'>{v}"
+                       f"</span></div>" for k, v in details)
+        return (f"<div style='font-size:2.4rem;font-weight:800;color:{T.NAVY};line-height:1.1'>{big}</div>"
+                f"<div style='font-size:0.8rem;color:{T.GRAY};margin-bottom:8px'>{sub}</div>{rows}")
+
     in_field = c["job_in_field_very_close"] + c["job_in_field_close"]
-    lines = [("Working for pay", f"{c['working_for_pay']:.0%}", None),
-             ("Job in their field of study", f"{in_field:.0%}", "close or very close"),
-             ("Median hourly wage", f"${c['median_hourly_wage']:.2f}",
-              f"living wage in LA County ${c['county_living_wage']:.2f}")]
-    body = ""
-    for label, val, sub in lines:
-        small = f"<br><span style='font-size:0.78rem;color:{T.GRAY}'>{sub}</span>" if sub else ""
-        body += (f"<div style='display:flex;justify-content:space-between;align-items:baseline;padding:4px 0;"
-                 f"border-bottom:1px solid #F0F0F0'><span style='font-size:0.95rem'>{label}{small}</span>"
-                 f"<span style='font-size:1.9rem;font-weight:800;color:{T.NAVY}'>{val}</span></div>")
-    return T.kpi_card(f"Former CTE students at work ({c['survey_year']} survey)", body, accent=T.NAVY)
+    resp = f"former CTE students · {yr} survey"
+    return [
+        T.kpi_card("Former CTE students working for pay",
+                   body(f"{c['working_for_pay']:.0%}", resp,
+                        [("Unpaid work", f"{c['unpaid_employment']:.1%}"), ("Not working", f"{c['unemployed']:.1%}")]),
+                   accent=T.NAVY),
+        T.kpi_card("Working in their field of study",
+                   body(f"{in_field:.0%}", f"of those working · {yr} survey",
+                        [("Very close to their field", f"{c['job_in_field_very_close']:.1%}"),
+                         ("Close", f"{c['job_in_field_close']:.1%}"),
+                         ("Not close", f"{c['job_in_field_not_close']:.1%}")]),
+                   accent=T.NAVY),
+        T.kpi_card("Median hourly wage",
+                   body(f"${c['median_hourly_wage']:.2f}", resp,
+                        [("LA County living wage", f"${c['county_living_wage']:.2f}"),
+                         ("Average (mean) wage", f"${c['mean_hourly_wage']:.2f}"),
+                         ("Earning $30+ an hour", f"{c['wage_bands']['$30-$49.99/hr'] + c['wage_bands']['$50+/hr']:.1%}")]),
+                   accent=T.GREEN if c["median_hourly_wage"] >= c["county_living_wage"] else T.RED),
+    ]
 kres, _ = common.kpi_results()
 kall = kres[kres["group"] == "All students"]
 cohorts = sorted(kres.loc[kres["kpi_code"] == "CMP-TD", "year"].unique()) or sorted(kall["year"].unique())
