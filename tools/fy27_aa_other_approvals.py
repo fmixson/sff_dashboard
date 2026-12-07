@@ -9,7 +9,7 @@ AA_DEFERRED         the remaining unranked AA requests, marked Deferred by Frank
 """
 AA_OTHER_APPROVALS = {
     54: ('Grant funding (in progress)', None, "Confirmed funded by F. Mixson 11/9/2026"),  # Kitchen (Health Occupation) - confirmed 11/6/2026
-    94: ('SEAP', None),  # ASK tutoring - confirmed 11/6/2026
+    94: ('Other funds (not SEAP; confirmed by F. Mixson 12/7/2026)', None),  # ASK tutoring - confirmed 11/6/2026; tutoring is not SEAP-funded (F. Mixson 12/7/2026)
     3: ('Instructional Equipment', None),  # CourseLeaf CLSS (Class Schedule)
     4: ('Instructional Equipment', None),  # CourseLeaf CIM (Curriculum)
     7: ('Instructional Equipment', None),  # Simple Syllabus
@@ -56,8 +56,8 @@ AA_OTHER_APPROVALS = {
     83: ('AB1705', None),  # Two PT Specialized Support I Positions (Academic Success Dat
     85: ('SEAP', None),  # Student Laptop Semester-Loan
     89: ('Vintage', None),  # Money for the book budget
-    91: ('SEAP', None),  # Math Tutoring
-    92: ('SEAP', None),  # Embedded Tutoring
+    91: ('Other funds (not SEAP; confirmed by F. Mixson 12/7/2026)', None),  # Math Tutoring; tutoring is not SEAP-funded (F. Mixson 12/7/2026)
+    92: ('Other funds (not SEAP; confirmed by F. Mixson 12/7/2026)', None),  # Embedded Tutoring; tutoring is not SEAP-funded (F. Mixson 12/7/2026)
     101: ('SWF', None),  # Money for law collection
     63: ('Instructional Equipment', 10000),  # Humanoid Bones and carrying case (x2)
 }

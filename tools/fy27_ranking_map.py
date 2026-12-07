@@ -222,4 +222,6 @@ FUNDED_GF_FY27 = set(range(8, 27))
 # ranking without a rank; Frank Mixson confirmed on 11/6/2026 that it was approved.
 FUNDED_FY27 = {r: "General fund (2026-27 allocation)" for r in FUNDED_GF_FY27} | {
     136: "Approved outside the ranked list (confirmed 11/6/2026)",
+    # LCP data coach stipends: half from the 2026-27 one-time allocation, half one-time SEAP (F. Mixson, 12/7/2026)
+    9: "Half 2026-27 one-time allocation, half one-time SEAP",
 }
