@@ -46,6 +46,11 @@ CREATE TABLE IF NOT EXISTS activity_strategy (            -- strategy chosen in 
 CREATE TABLE IF NOT EXISTS activity_text (                -- description rewritten in the app; the latest row per activity wins
     id INTEGER PRIMARY KEY AUTOINCREMENT, timestamp TEXT NOT NULL,
     activity_key TEXT NOT NULL, activity TEXT NOT NULL, entered_by TEXT);
+CREATE TABLE IF NOT EXISTS suggestion_decisions (       -- what was done with each suggested update (see sff/suggestions.py)
+    id INTEGER PRIMARY KEY AUTOINCREMENT, timestamp TEXT NOT NULL,
+    suggestion_id TEXT NOT NULL, source_file TEXT, activity_key TEXT,
+    decision TEXT NOT NULL,                                  -- Accepted | Rejected | Added | Not an activity
+    saved_status TEXT, decided_by TEXT);
 CREATE TABLE IF NOT EXISTS kpi_targets (
     id INTEGER PRIMARY KEY AUTOINCREMENT, timestamp TEXT NOT NULL, kpi_code TEXT NOT NULL,
     target REAL NOT NULL, target_year TEXT, set_by TEXT);
@@ -504,6 +509,19 @@ def set_activity_strategy(key: str, strategy: str, secondary: str | None, entere
 
 
 STATUS_FIELDS = ["status", "outcome", "expected_result", "result_rating"]
+
+
+def load_suggestion_decisions() -> pd.DataFrame:
+    return _q("SELECT timestamp, suggestion_id, source_file, activity_key, decision, saved_status, decided_by "
+              "FROM suggestion_decisions ORDER BY id")
+
+
+def record_suggestion_decision(suggestion_id: str, source_file: str, activity_key: str | None, decision: str,
+                               saved_status: str | None, decided_by: str) -> int:
+    return _insert("suggestion_decisions",
+                   ["timestamp", "suggestion_id", "source_file", "activity_key", "decision", "saved_status",
+                    "decided_by"], [(_now(), suggestion_id, source_file, activity_key, decision, saved_status,
+                                     decided_by)])
 
 
 def load_activity_status() -> pd.DataFrame:

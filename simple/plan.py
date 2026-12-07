@@ -64,7 +64,9 @@ if q.strip():
                 f"(${a['cost'].sum():,.0f}), under **{n_with} strategies**. Clear the search box to see everything.")
 else:
     st.markdown(f"In **{FY_LABEL.get(fy, fy)}**{(' for **' + _scope + '**') if _scope else ''} there are **{len(a):,} activities** "
-                f"(**${a['cost'].sum() / 1e6:,.1f} million**) across **{n_with} of {len(strat)} strategies**.")
+                f"(**${a['cost'].sum() / 1e6:,.1f} million**) across **{n_with} of {len(strat)} strategies**: "
+                f"**{int((a['activity_status'] == 'Completed').sum()):,} completed** and "
+                f"**{int((a['activity_status'] == 'In progress').sum()):,} in progress**.")
 
 
 def activity_row(r, key):
@@ -287,15 +289,22 @@ for tab, (lever, lever_name) in zip(tabs, C.LEVERS.items()):
         T.banner(f"{lever}. {lever_name}", LEVER_PLAIN[lever])
         n_s = la.loc[la["strategy"].isin(ls["code"]), "strategy"].nunique()
         done = int((la["activity_status"] == "Completed").sum())
-        t1, t2, t3, t4 = st.columns(4)
+        prog = int((la["activity_status"] == "In progress").sum())
+        t1, t2, t3, t4, t5 = st.columns(5)
         t1.markdown(T.tile("Strategies with activities", f"{n_s} of {len(ls)}",
                            f"{FY_LABEL.get(fy, fy)}{(' · ' + _scope) if _scope else ''}",
                            T.NAVY if n_s == len(ls) else T.RED if n_s == 0 else T.NAVY), unsafe_allow_html=True)
         t2.markdown(T.tile("Activities", f"{len(la):,}", "funded or added directly"), unsafe_allow_html=True)
-        t3.markdown(T.tile("Funding", f"${la['cost'].sum():,.0f}", "where an amount is recorded"),
+        _f = la['cost'].sum()
+        t3.markdown(T.tile("Funding", f"${_f / 1e6:,.2f}M" if _f >= 1e6 else f"${_f:,.0f}",
+                           f"${_f:,.0f} where an amount is recorded"),
                     unsafe_allow_html=True)
-        t4.markdown(T.tile("Completed", f"{done} of {len(la)}", "activities marked Completed",
-                           T.GREEN if la.shape[0] and done == len(la) else T.NAVY), unsafe_allow_html=True)
+        t4.markdown(T.tile("Completed", f"{done:,}", f"of {len(la):,} activities",
+                           T.GREEN if la.shape[0] and done == len(la) else T.NAVY,
+                           "Activities marked Completed."), unsafe_allow_html=True)
+        t5.markdown(T.tile("In progress", f"{prog:,}", f"{len(la) - done - prog:,} not started or other",
+                           T.NAVY, "Activities marked In progress. The rest are Not started, Not funded or Cancelled."),
+                    unsafe_allow_html=True)
         st.write("")
         if not q.strip():
             lever_kpis(lever)

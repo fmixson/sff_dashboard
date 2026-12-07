@@ -50,7 +50,7 @@ def overview_top(cohort: str):
     """The Cohort KPI Dashboard's two rows of cards and the goal bar, for the chosen group."""
     gf = int(cohort[:4])
     pick = lambda code: res[(res["kpi_code"] == code) & (res["group"] == "All students") & (res["year"] == cohort)]
-    t, enr, u45 = pick("CMP-TD"), pick("ENR-NOW"), pick("U45")
+    t, enr, u45, enr_nd = pick("CMP-TD"), pick("ENR-NOW"), pick("U45-ACT-NODEG"), pick("ENR-NODEG")
     if t.empty:
         st.info(f"No completion results yet for students who started in Fall {gf}.")
         return
@@ -80,7 +80,7 @@ def overview_top(cohort: str):
             col.markdown(T.tile(label, f"{v / N_:.1%}", f"{v:,} of {N_:,} · {who}", T.NAVY, tip),
                          unsafe_allow_html=True)
     # Row 2: what it takes to reach the goal, and the students still on the way.
-    d1, d2, d3 = st.columns(3)
+    d1, d2, d2b, d3 = st.columns(4)
     d1.markdown(T.tile(f"More completers needed for {C.GOAL_TARGET:.0%}", f"{max(0, round(C.GOAL_TARGET * N_) - n_):,}",
                        f"by spring {gf + 5}"), unsafe_allow_html=True)
     if not enr.empty:
@@ -89,10 +89,17 @@ def overview_top(cohort: str):
                            "Attempted degree-applicable units this academic year (summer and fall onward). The "
                            "student-level file has no current-term enrollment flag, so this counts students with new "
                            "units attempted this year."), unsafe_allow_html=True)
+    if not enr_nd.empty:
+        d2b.markdown(T.tile("Active, no degree yet", f"{int(enr_nd['numerator'].iloc[0]):,}",
+                            f"{enr_nd['value'].iloc[0]:.0%} of the {who}", T.NAVY,
+                            "Active this year (attempted degree-applicable units) and has not yet earned an associate "
+                            "degree. Students with only a certificate or GE certification are included."),
+                     unsafe_allow_html=True)
     if not u45.empty:
-        d3.markdown(T.tile("Completed 45+ units", f"{int(u45['numerator'].iloc[0]):,}",
+        d3.markdown(T.tile("45+ units, active, no degree yet", f"{int(u45['numerator'].iloc[0]):,}",
                            f"{u45['value'].iloc[0]:.0%} of the {who}", T.NAVY,
-                           "Completed 45 or more degree-applicable units so far, including those who have completed."),
+                           "Completed 45 or more degree-applicable units, active this year, and has not yet earned an "
+                           "associate degree: the students closest to finishing."),
                     unsafe_allow_html=True)
     st.write("")
     fig0 = charts.goal_progress(C.GOAL_BASELINE, C.GOAL_TARGET, v_, f"{who}, to date")

@@ -14,8 +14,8 @@ import sys  # noqa: E402
 
 # Streamlit reloads page files when they change, but not always the shared code they import (sff\, views\common.py).
 # Reload any of those whose file changed since it was loaded, so updated files work without restarting the app.
-_SHARED = ["sff.config", "sff.activity_edits", "sff.cohort", "sff.etl", "sff.data", "sff.charts", "sff.report",
-           "views.common"]
+_SHARED = ["sff.config", "sff.activity_edits", "sff.cohort", "sff.etl", "sff.data", "sff.suggestions", "sff.charts",
+           "sff.report", "views.common"]
 for _name in _SHARED:
     _m = sys.modules.get(_name)
     _f = getattr(_m, "__file__", None)
@@ -33,7 +33,8 @@ theme.inject_css()
 pages = st.navigation({
     "Progress": [st.Page("simple/progress.py", title="How our students are doing", icon="🎓", default=True)],
     "The plan": [st.Page("simple/plan.py", title="What we're doing about it", icon="🧭"),
-                 st.Page("simple/manage.py", title="Update activities", icon="✏️")],
+                 st.Page("simple/manage.py", title="Update activities", icon="✏️"),
+                 st.Page("simple/suggestions.py", title="Suggested updates", icon="📥")],
 })
 st.sidebar.title("Cerritos College")
 st.sidebar.caption("Students First Framework  \nSFF at a Glance")

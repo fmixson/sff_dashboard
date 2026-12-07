@@ -10,6 +10,9 @@ data/source/KPI - Student Level Report*
 # --- Working files ---
 Claude outputs/
 
+# --- Suggested updates from the weekly search (links into Outlook; review locally) ---
+data/suggestions/
+
 # --- Python and PyCharm ---
 __pycache__/
 *.pyc

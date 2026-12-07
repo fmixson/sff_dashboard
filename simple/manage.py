@@ -14,6 +14,12 @@ T.banner("Update activities", "Pick an activity with the drop-downs, then update
 if msg := st.session_state.pop("flash", None):
     st.toast(msg, icon="✅")
 
+from sff import suggestions as SG  # noqa: E402
+
+if n_sug := SG.pending_count():
+    st.page_link("simple/suggestions.py", icon="📥",
+                 label=f"{n_sug} suggested update{'s' if n_sug != 1 else ''} from the weekly search to review")
+
 strat = D.strategies(common.matrix())
 labels = {r.code: f"{r.code} – {r.element}" for r in strat.itertuples()}
 acts = D.with_activity_status(D.all_activities(common.requests()), D.load_activity_status())

@@ -11,6 +11,7 @@ DATA_DIR = ROOT / "data"
 SOURCE_DIR = DATA_DIR / "source"
 
 DB_PATH = DATA_DIR / "sff.db"   # SQLite database built by tools/build_db.py
+SUGGESTIONS_DIR = DATA_DIR / "suggestions"   # suggested_updates_YYYY-MM-DD.json from the weekly update search (not in git)
 
 # Source files loaded by tools/build_db.py
 MATRIX_XLSX = SOURCE_DIR / "sff_assessment_matrix.xlsx"
