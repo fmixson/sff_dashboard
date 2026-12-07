@@ -191,12 +191,13 @@ def kpi_rules(df: pd.DataFrame) -> dict[str, tuple[float, pd.Series, pd.Series]]
         "CMP-ADT": (0.0, awards.map(lambda v: any(award_type(t).endswith("(AA-T/AS-T)") for t in _award_tokens(v))), allrows),
         # taking classes in the academic year now under way (summer/fall onward), as of the file date
         "ENR-NOW": (0.0, _enrolled_now(df), allrows),
-        # the same students, minus those who have already earned an associate degree
-        "ENR-NODEG": (0.0, _enrolled_now(df) & ~cat.eq("Degree"), allrows),
-        # completed 45+ degree-applicable units, active this year, and no associate degree yet
-        "U45-ACT-NODEG": (0.0, (_starts(df["CompletedUnits_DA45_current"], "Passed") if "CompletedUnits_DA45_current" in df
+        # the same students, minus those who have already earned a degree, a certificate or a GE certification
+        # (F. Mixson, 12/7/2026: "let's use the 1336 number")
+        "ENR-NOAWD": (0.0, _enrolled_now(df) & ~completed_award, allrows),
+        # completed 45+ degree-applicable units, active this year, and no degree, certificate or GE certification yet
+        "U45-ACT-NOAWD": (0.0, (_starts(df["CompletedUnits_DA45_current"], "Passed") if "CompletedUnits_DA45_current" in df
                                 else _num(df.get("CompletedUnits_DA_end_of_ay5", 0)) >= 45)
-                          & _enrolled_now(df) & ~cat.eq("Degree"), allrows),
+                          & _enrolled_now(df) & ~completed_award, allrows),
         # completed 45+ degree-applicable units so far
         "U45": (0.0, _starts(df["CompletedUnits_DA45_current"], "Passed") if "CompletedUnits_DA45_current" in df
                 else _num(df.get("CompletedUnits_DA_end_of_ay5", 0)) >= 45, allrows),

@@ -50,7 +50,7 @@ def overview_top(cohort: str):
     """The Cohort KPI Dashboard's two rows of cards and the goal bar, for the chosen group."""
     gf = int(cohort[:4])
     pick = lambda code: res[(res["kpi_code"] == code) & (res["group"] == "All students") & (res["year"] == cohort)]
-    t, enr, u45, enr_nd = pick("CMP-TD"), pick("ENR-NOW"), pick("U45-ACT-NODEG"), pick("ENR-NODEG")
+    t, enr, u45, enr_nd = pick("CMP-TD"), pick("ENR-NOW"), pick("U45-ACT-NOAWD"), pick("ENR-NOAWD")
     if t.empty:
         st.info(f"No completion results yet for students who started in Fall {gf}.")
         return
@@ -90,16 +90,16 @@ def overview_top(cohort: str):
                            "student-level file has no current-term enrollment flag, so this counts students with new "
                            "units attempted this year."), unsafe_allow_html=True)
     if not enr_nd.empty:
-        d2b.markdown(T.tile("Active, no degree yet", f"{int(enr_nd['numerator'].iloc[0]):,}",
+        d2b.markdown(T.tile("Active, no award yet", f"{int(enr_nd['numerator'].iloc[0]):,}",
                             f"{enr_nd['value'].iloc[0]:.0%} of the {who}", T.NAVY,
-                            "Active this year (attempted degree-applicable units) and has not yet earned an associate "
-                            "degree. Students with only a certificate or GE certification are included."),
+                            "Active this year (attempted degree-applicable units) and has not yet earned a degree, a "
+                            "certificate or a GE pattern certification."),
                      unsafe_allow_html=True)
     if not u45.empty:
-        d3.markdown(T.tile("45+ units, active, no degree yet", f"{int(u45['numerator'].iloc[0]):,}",
+        d3.markdown(T.tile("45+ units, active, no award yet", f"{int(u45['numerator'].iloc[0]):,}",
                            f"{u45['value'].iloc[0]:.0%} of the {who}", T.NAVY,
-                           "Completed 45 or more degree-applicable units, active this year, and has not yet earned an "
-                           "associate degree: the students closest to finishing."),
+                           "Completed 45 or more degree-applicable units, active this year, and has not yet earned a "
+                           "degree, a certificate or a GE pattern certification: the students closest to finishing."),
                     unsafe_allow_html=True)
     st.write("")
     fig0 = charts.goal_progress(C.GOAL_BASELINE, C.GOAL_TARGET, v_, f"{who}, to date")
