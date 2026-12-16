@@ -18,6 +18,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import re
 from pathlib import Path
 
 from . import config as C, data as D
@@ -32,9 +33,56 @@ def suggestion_id(generated: str, *parts) -> str:
     return hashlib.sha1(raw.encode("utf-8")).hexdigest()[:12]
 
 
-def files(folder: Path = None) -> list[Path]:
-    folder = folder or C.SUGGESTIONS_DIR
+def _glob(folder: Path) -> list[Path]:
     return sorted(folder.glob(PATTERN)) if folder.exists() else []
+
+
+def files(folder: Path = None) -> list[Path]:
+    """Suggestion files, oldest first. Without a folder: data/suggestions on Frank's computer, or, where that folder
+    has none (the online copy, since data/suggestions is not in git), the shareable copies in data/suggestions_shared."""
+    if folder is not None:
+        return _glob(folder)
+    return _glob(C.SUGGESTIONS_DIR) or _glob(C.SUGGESTIONS_SHARED_DIR)
+
+
+def using_shared_copy() -> bool:
+    """True when the page shows the shareable copies (the online app) rather than the working files."""
+    return not _glob(C.SUGGESTIONS_DIR) and bool(_glob(C.SUGGESTIONS_SHARED_DIR))
+
+
+_PUBLIC_LINK = ("https://go.boarddocs.com/",)
+_EVIDENCE = re.compile(r"\s*Evidence link: \S+")
+
+
+def _strip(src: dict) -> dict:
+    s = dict(src)
+    if not str(s.get("link") or "").startswith(_PUBLIC_LINK):
+        s["link"] = ""
+    return s
+
+
+def share(src_dir: Path = None, dst_dir: Path = None) -> list[Path]:
+    """Write shareable copies of the suggestion files for GitHub and the online app: Outlook, SharePoint and other
+    private links are removed (public BoardDocs links stay), and so are evidence links in review notes. Copies whose
+    source file is gone are deleted. Returns the files written."""
+    src_dir, dst_dir = src_dir or C.SUGGESTIONS_DIR, dst_dir or C.SUGGESTIONS_SHARED_DIR
+    dst_dir.mkdir(parents=True, exist_ok=True)
+    written, names = [], set()
+    for f in _glob(src_dir):
+        d = json.loads(f.read_text(encoding="utf-8"))
+        for s in d.get("suggestions", []) + d.get("new_activity_candidates", []):
+            s["sources"] = [_strip(x) for x in s.get("sources", [])]
+            if s.get("review_note"):
+                s["review_note"] = _EVIDENCE.sub("", s["review_note"])
+        d["shared_copy"] = "Links to Outlook, SharePoint and other private pages removed for sharing."
+        out = dst_dir / f.name
+        out.write_text(json.dumps(d, indent=2, ensure_ascii=False), encoding="utf-8")
+        written.append(out)
+        names.add(f.name)
+    for old in _glob(dst_dir):
+        if old.name not in names:
+            old.unlink()
+    return written
 
 
 def load(path: Path) -> dict:

@@ -1,0 +1,836 @@
+{
+  "generated": "2026-12-04",
+  "run": "pilot",
+  "window": {
+    "boarddocs": "meetings after 11/4/2026 (none posted) + 12/3 scan carried over",
+    "outlook": "Frank's mailbox, 11/4/2026 – 12/4/2026; President's Board Updates 7/30, 8/10, 9/8, 9/18, 10/20, 11/4, 11/17/2026"
+  },
+  "rules": "Activity-level facts only; no student names or records. Suggestions are not saved until reviewed.",
+  "suggestions": [
+    {
+      "activity_key": "manual#30",
+      "suggested_status": "In progress",
+      "what_has_happened": "Cerritos attended the Aspen Unlocking Opportunity national convening in Irving, TX, and is pursuing three strategies: a health sciences pathway, bachelor's attainment, and fewer undecided students. Aspen confirmed a spring 2027 site visit (coach visit planned for March); the coach asked for a written implementation update in December. Before that, an overview of the work was shared with Faculty Senate on Oct 6, and a team of eight attended the Aspen Unlocking Opportunity Collaborative Oct 26–28.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – November 4, 2026",
+          "date": "2026-11-04",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "Re: Scheduling Spring 2027 Unlocking Opportunity Site Visit (Aspen)",
+          "date": "2026-11-18",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "RE: Touching Base (Aspen coach update request)",
+          "date": "2026-12-04",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – October 20, 2026",
+          "date": "2026-10-20",
+          "link": ""
+        }
+      ],
+      "confidence": "high",
+      "review_note": "",
+      "strategy": "B.1",
+      "activity": "Use the Aspen Institute Unlocking Opportunity initiative to identify high-value programs, using local wages and transfer outcomes, and move students into them.",
+      "current_status": "Not started",
+      "fiscal_year": "FY27"
+    },
+    {
+      "activity_key": "manual#33",
+      "suggested_status": "In progress",
+      "what_has_happened": "The Undecided Workgroup is separating students who choose Undecided from those assigned it by college processes (e.g., after an award). Admissions & Records will add an 'intended next major' question to the graduation petition for the Spring 2027 petition period (Jan 4 – Mar 19, 2027) and is following up with Fall petitioners. A time limit on Undecided, paired with advising, has been raised for discussion only (not adopted). Next meeting Dec 9.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "RE: Touching Base – C. McKinley update on the Undecided Workgroup",
+          "date": "2026-12-04",
+          "link": ""
+        }
+      ],
+      "confidence": "high",
+      "review_note": "",
+      "strategy": "B.1",
+      "activity": "Reduce the number of undecided students by helping them choose a high-value program and an education plan in their first year.",
+      "current_status": "Not started",
+      "fiscal_year": "FY27"
+    },
+    {
+      "activity_key": "manual#32",
+      "suggested_status": "In progress",
+      "what_has_happened": "The Bachelor's Attainment group drafted Cerritos 2+2 maps for Criminology, History, Psychology and Sociology (modeled on 20+ CSULB–LBCC maps) and shared them with HSS for faculty and counselor review. CSU Dominguez Hills (Dec 1 transfer summit) is next after Long Beach; other divisions follow in December and January. Articulation held Program Mapping Days with Liberal Arts and Fine Arts/Communication (Sep 25), SEM and Kinesiology (Oct 9), and Business Education and HSS (Oct 23).",
+      "sources": [
+        {
+          "type": "email",
+          "title": "Fw: HSS 2+2 Maps and Transfer Project",
+          "date": "2026-11-25",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – October 20, 2026",
+          "date": "2026-10-20",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – November 17, 2026",
+          "date": "2026-11-17",
+          "link": ""
+        }
+      ],
+      "confidence": "high",
+      "review_note": "",
+      "strategy": "C.3",
+      "activity": "Build 2+2 transfer maps with four-year partners, starting with a CSULB summit, so students transfer with junior standing in their major.",
+      "current_status": "Not started",
+      "fiscal_year": "FY27"
+    },
+    {
+      "activity_key": "manual#31",
+      "suggested_status": "In progress",
+      "what_has_happened": "The Aspen work names a new health sciences pathway for students interested in selective-admission programs as one of the college's three strategies. Counseling held adjunct counselor training on Health Science and Wellness (Oct 10). The Health Science and Wellness LCP drew 400+ participants to pre-health workshops in September (PATHS to Nursing, Careers in Healthcare, a nursing transfer workshop and Healthcare Experience).",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – November 4, 2026",
+          "date": "2026-11-04",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – November 17, 2026",
+          "date": "2026-11-17",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – October 20, 2026",
+          "date": "2026-10-20",
+          "link": ""
+        }
+      ],
+      "confidence": "medium",
+      "review_note": "Neither source mentions the Health Science AA itself; confirm where the degree is in curriculum.",
+      "strategy": "B.1",
+      "activity": "Develop a Health Science AA so pre-health students have a clear path into high-value health care programs and careers.",
+      "current_status": "Not started",
+      "fiscal_year": "FY27"
+    },
+    {
+      "activity_key": "fy27_aa_requests_sff_alignment.xlsx#34",
+      "suggested_status": "In progress",
+      "what_has_happened": "Cerritos Complete Cohort 13: 625 applications for Summer/Fall 2027 as of Nov 6. Info night Nov 18 at the Student Center (357 RSVPs); virtual sessions Jan 20, Feb 18 and Mar 15, 2027. Weekly application workshops at Columbus High School and a session at Mayfair High School's College Night. Earlier: Cerritos Complete kick-off rallies at Bellflower (about 300 seniors) and Columbus (about 120 seniors), a presentation to about 30 Columbus teachers, and college fairs Sep–Oct; Cohort 13 applications rose from 180 (Oct 13) to 625 (Nov 6).",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – November 17, 2026",
+          "date": "2026-11-17",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – October 20, 2026",
+          "date": "2026-10-20",
+          "link": ""
+        }
+      ],
+      "confidence": "high",
+      "review_note": "",
+      "strategy": "A.1",
+      "activity": "Host Cerritos Complete info nights, point-contact meetings, and postcard outreach to graduating seniors.",
+      "current_status": "Not started",
+      "fiscal_year": "FY27"
+    },
+    {
+      "activity_key": "fy27_aa_requests_sff_alignment.xlsx#33",
+      "suggested_status": "In progress",
+      "what_has_happened": "Student Bridging Liaisons supported six K-12 districts and one private high school in Oct–Nov with dual enrollment and Summer 2027 Cerritos Complete applications, counseling appointments and classroom presentations; staff ran census verification for current cohorts. Earlier outreach: open houses at Mayfair, Bellflower and Lynwood high schools and the WACAC fair (Sep); summer phone, text and email enrollment campaigns, with Undocu and Financial Aid helping students with residency issues.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – November 17, 2026",
+          "date": "2026-11-17",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – July 30, 2026",
+          "date": "2026-07-30",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – September 18, 2026 (sent 9/24)",
+          "date": "2026-09-24",
+          "link": ""
+        }
+      ],
+      "confidence": "medium",
+      "review_note": "Doesn't say whether the requested overtime and hourly staff funding is being used.",
+      "strategy": "A.2",
+      "activity": "Fund Cerritos Complete overtime and hourly staff for eligibility processing, Senior Steps support, and high school site visits.",
+      "current_status": "Not started",
+      "fiscal_year": "FY27"
+    },
+    {
+      "activity_key": "fy27_aa_requests_sff_alignment.xlsx#31",
+      "suggested_status": "In progress",
+      "what_has_happened": "Current Cerritos Complete cohorts are enrolled; the team is verifying census for first- and second-year cohorts and running text and email campaigns for Spring 2027 enrollment. Summer 2026 Cerritos Complete fee payments were applied for 2,251 students ($216,679). Fall 2026 incoming cohort: 1,878 enrolled as of Sep 1, 97% meeting English and math requirements; Cohort 11 kept 877 of 960 students (91%) into their second year.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – November 17, 2026",
+          "date": "2026-11-17",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – August 10, 2026",
+          "date": "2026-08-10",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – September 18, 2026 (sent 9/24)",
+          "date": "2026-09-24",
+          "link": ""
+        }
+      ],
+      "confidence": "high",
+      "review_note": "",
+      "strategy": "A.6",
+      "activity": "Cover Cerritos Complete student enrollment fees (AB 19 full-time; Vintage part-time/summer) to raise retention and first-year English/math completion.",
+      "current_status": "Not started",
+      "fiscal_year": "FY27"
+    },
+    {
+      "activity_key": "fy27_aa_requests_sff_alignment.xlsx#32",
+      "suggested_status": "In progress",
+      "what_has_happened": "Spring 2027 dual enrollment registration opened with 193 CCAP/Partnership sections and 134 individual dual enrollment students cleared. Fall 2026 had 4,588 dual enrollment course enrollments (2,359 CCAP/Partnership, 1,681 Early College, 548 individual). Summer 2026: 2,460 CCAP/Partnership enrollments and 1,056 individual dual enrollment students cleared. In August, A&R processed enrollment for 1,703 dual enrollment students. Early College reached about 1,400 students with new ECP30 cohorts.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – November 17, 2026",
+          "date": "2026-11-17",
+          "link": ""
+        },
+        {
+          "type": "boarddocs",
+          "title": "11/4/2026 item 9.03 – Acting Senior Manager, Dual Enrollment (from the 12/3 board scan)",
+          "date": "2026-11-04",
+          "link": "https://go.boarddocs.com/ca/cerritos/Board.nsf/Public"
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – July 30, 2026",
+          "date": "2026-07-30",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – September 8, 2026",
+          "date": "2026-09-08",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – September 18, 2026 (sent 9/24)",
+          "date": "2026-09-24",
+          "link": ""
+        }
+      ],
+      "confidence": "high",
+      "review_note": "Shows dual enrollment processing at scale; the short-term hourly staff funding itself isn't named.",
+      "strategy": "A.3",
+      "activity": "Fund short-term hourly staff and materials to process dual enrollment applications and support high school partners.",
+      "current_status": "Not started",
+      "fiscal_year": "FY27"
+    },
+    {
+      "activity_key": "fy27_aa_requests_sff_alignment.xlsx#92",
+      "suggested_status": "In progress",
+      "what_has_happened": "Embedded tutoring is running in Fall 2026; part-time faculty were trained Aug 14 (board 10/7 item 3.02). The Success Center plans to expand embedded tutors in gateway courses, starting with MATH 112S and ENGL C1000E. Fall 2025 data: tutored students passed MATH 112S at 64% vs 34% and ENGL C1000E at 66% vs 46%.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "Success Center Outcomes – Dec 2026 Managers Meeting (draft slides, attached to 'RE: December 8 Management Meeting Agenda')",
+          "date": "2026-12-04",
+          "link": ""
+        },
+        {
+          "type": "boarddocs",
+          "title": "10/7/2026 item 3.02 – Embedded Tutoring training stipends",
+          "date": "2026-10-07",
+          "link": "https://go.boarddocs.com/ca/cerritos/Board.nsf/Public"
+        }
+      ],
+      "confidence": "high",
+      "review_note": "Slides are a draft for the Dec 8 managers meeting; the pass rates compare all Success Center users with non-users, not embedded-tutor sections only.",
+      "strategy": "B.4",
+      "activity": "Provide embedded tutors in about 200 course sections.",
+      "current_status": "Not started",
+      "fiscal_year": "FY27"
+    },
+    {
+      "activity_key": "fy27_aa_requests_sff_alignment.xlsx#91",
+      "suggested_status": "In progress",
+      "what_has_happened": "The Success Center has logged 5,100+ visits in Fall 2026 (about 3 per student; 58% returned). Fall 2025 math course success was 54% for tutored students vs 43%.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "Success Center Outcomes – Dec 2026 Managers Meeting (draft slides, attached to 'RE: December 8 Management Meeting Agenda')",
+          "date": "2026-12-04",
+          "link": ""
+        }
+      ],
+      "confidence": "medium",
+      "review_note": "Counts cover all tutoring, not math alone.",
+      "strategy": "B.4",
+      "activity": "Provide math tutoring in the Success Center.",
+      "current_status": "Not started",
+      "fiscal_year": "FY27"
+    },
+    {
+      "activity_key": "fy27_all_areas_ranking.xlsx#9",
+      "suggested_status": "In progress",
+      "what_has_happened": "Fall 2026 LCP data coach stipends were sent for signature Nov 25. A Data Coaches training meeting is set for Dec 8, where IERPG will present the ZTC dashboard. The board approved LCP Success Team data coach stipends (NTE $106,816, SEAP) on 8/19.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "Signature requested on 'Fall 2026 LCP Data Coach Stipends'",
+          "date": "2026-11-25",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "RE: ZTC Dashboard (Data Coaches Training, Dec 8)",
+          "date": "2026-12-04",
+          "link": ""
+        },
+        {
+          "type": "boarddocs",
+          "title": "8/19/2026 item 3.02 – LCP Success Teams Data Coaches stipends",
+          "date": "2026-08-19",
+          "link": "https://go.boarddocs.com/ca/cerritos/Board.nsf/Public"
+        }
+      ],
+      "confidence": "high",
+      "review_note": "",
+      "strategy": "B.5",
+      "activity": "Pay data coach stipends so LCP success teams can identify at-risk second- and third-year students and reach out to keep them enrolled.",
+      "current_status": "Not started",
+      "fiscal_year": "FY27"
+    },
+    {
+      "activity_key": "fy27_all_areas_ranking.xlsx#26",
+      "suggested_status": "In progress",
+      "what_has_happened": "Counseling completed 1,706 comprehensive student educational plans (CSEPs) in October, plus 1,278 appointments and 1,833 drop-ins; adjunct counselor training was held Oct 10. Counseling locked 1,385 educational plans in Degree Planner in July, opened 287 CSEP appointments in September, and held Saturday trainings for adjunct counselors on the Transfer Student Pathway and Transfer Planner.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – November 17, 2026",
+          "date": "2026-11-17",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – September 8, 2026",
+          "date": "2026-09-08",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – October 20, 2026",
+          "date": "2026-10-20",
+          "link": ""
+        }
+      ],
+      "confidence": "medium",
+      "review_note": "Counts are for all students, not only first-year students or adjunct-counselor work.",
+      "strategy": "B.3",
+      "activity": "Fund adjunct counselors so first-year students complete a comprehensive educational plan (CSEP).",
+      "current_status": "Not started",
+      "fiscal_year": "FY27"
+    },
+    {
+      "activity_key": "fy27_all_areas_ranking.xlsx#21",
+      "suggested_status": "In progress",
+      "what_has_happened": "The Veterans Resource Center held club meetings, a CSU transfer workshop, Vet Net Ally training and Priority Registration support in October; in-person mental health services with U.S. VETS now run two days a week. The VRC held a new-student orientation Aug 6 (25 students and families) and launched the U.S. VETS mental-health partnership in October.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – November 17, 2026",
+          "date": "2026-11-17",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – September 8, 2026",
+          "date": "2026-09-08",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – October 20, 2026",
+          "date": "2026-10-20",
+          "link": ""
+        }
+      ],
+      "confidence": "medium",
+      "review_note": "Doesn't mention the program facilitator position.",
+      "strategy": "B.5",
+      "activity": "Cover the district share of the Veterans Resource Center program facilitator to sustain services for military-connected students.",
+      "current_status": "Not started",
+      "fiscal_year": "FY27"
+    },
+    {
+      "activity_key": "fy27_aa_requests_sff_alignment.xlsx#35",
+      "suggested_status": "In progress",
+      "what_has_happened": "Teacher TRAC faculty inquiry groups were approved for Fall 2026 (board 11/4 item 3.01, up to $2,000).",
+      "sources": [
+        {
+          "type": "boarddocs",
+          "title": "11/4/2026 item 3.01 – Teacher TRAC PD FIGs",
+          "date": "2026-11-04",
+          "link": "https://go.boarddocs.com/ca/cerritos/Board.nsf/Public"
+        }
+      ],
+      "confidence": "medium",
+      "review_note": "Carried over from the 12/3 board scan; CTX and Learning Community FIGs not yet seen.",
+      "strategy": "B.7",
+      "activity": "Pay faculty stipends for CTX, Learning Community, and Teacher TRAC FIG professional development.",
+      "current_status": "Not started",
+      "fiscal_year": "FY27"
+    },
+    {
+      "activity_key": "fy27_aa_requests_sff_alignment.xlsx#54",
+      "suggested_status": "In progress",
+      "what_has_happened": "Child Development Center expansion is 62% complete, with move-in planned for March 2027 (bond-funded modulars and A/E approved by the board Jul–Nov 2026). Move-in has been projected for March 2027 since the Aug 10 update.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – November 17, 2026",
+          "date": "2026-11-17",
+          "link": ""
+        },
+        {
+          "type": "boarddocs",
+          "title": "7/15, 8/19 and 11/4/2026 – CDC expansion items",
+          "date": "2026-11-04",
+          "link": "https://go.boarddocs.com/ca/cerritos/Board.nsf/Public"
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – August 10, 2026",
+          "date": "2026-08-10",
+          "link": ""
+        }
+      ],
+      "confidence": "high",
+      "review_note": "Already In progress; this adds the construction status as the update note. The kitchen itself is not mentioned.",
+      "strategy": "D.4",
+      "activity": "Build a new or renovated kitchen as part of expanding Child Development Center capacity by 60% for student parents.",
+      "current_status": "In progress",
+      "fiscal_year": "FY27"
+    },
+    {
+      "activity_key": "fy27_aa_requests_sff_alignment.xlsx#78",
+      "suggested_status": "Completed",
+      "what_has_happened": "Thirty new computers and desks were installed in Liberal Arts 105; IT reported the lab ready for students (Sep 8). A laser projector was installed in LA 105 over the summer.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "Liberal Arts Update – Managers Meeting 12/8/26 (draft slides)",
+          "date": "2026-12-03",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – September 8, 2026",
+          "date": "2026-09-08",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – July 30, 2026",
+          "date": "2026-07-30",
+          "link": ""
+        }
+      ],
+      "confidence": "high",
+      "review_note": "Sep 8 update: 30 new computers and desks were installed in Liberal Arts 105 and the lab is ready for students.",
+      "strategy": "D.6",
+      "activity": "Convert LA 105 into a classroom computer lab.",
+      "current_status": "Not started",
+      "fiscal_year": "FY27"
+    },
+    {
+      "activity_key": "fy27_all_areas_ranking.xlsx#11",
+      "suggested_status": "In progress",
+      "what_has_happened": "The board approved the NEOGOV HR workforce management platforms (11/4 item 4.02, NTE $200,000, HR funds), which covers this NeoGov/NeoEd work. HR reported on Sep 18 that initial steps were taken to implement additional NeoEd platforms for onboarding and eForms, and launched group onboarding sessions.",
+      "sources": [
+        {
+          "type": "boarddocs",
+          "title": "11/4/2026 item 4.02 – NEOGOV HR Workforce Management platforms",
+          "date": "2026-11-04",
+          "link": "https://go.boarddocs.com/ca/cerritos/Board.nsf/Public"
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – September 18, 2026 (sent 9/24)",
+          "date": "2026-09-24",
+          "link": ""
+        }
+      ],
+      "confidence": "high",
+      "review_note": "Carried over from the 12/3 board scan; the approved scope is larger than the request.",
+      "strategy": "D.1",
+      "activity": "Set up NeoGov eForms to automate HR compliance forms (e.g., TB clearance) for new hires and employees.",
+      "current_status": "Not started",
+      "fiscal_year": "FY27"
+    },
+    {
+      "activity_key": "fy27_all_areas_ranking.xlsx#12",
+      "suggested_status": "In progress",
+      "what_has_happened": "The board approved the NEOGOV HR workforce management platforms (11/4 item 4.02, NTE $200,000, HR funds), which covers this NeoGov/NeoEd work.",
+      "sources": [
+        {
+          "type": "boarddocs",
+          "title": "11/4/2026 item 4.02 – NEOGOV HR Workforce Management platforms",
+          "date": "2026-11-04",
+          "link": "https://go.boarddocs.com/ca/cerritos/Board.nsf/Public"
+        }
+      ],
+      "confidence": "medium",
+      "review_note": "Carried over from the 12/3 board scan; the approved scope is larger than the request.",
+      "strategy": "D.1",
+      "activity": "Pay the NeoGov eForms annual fee.",
+      "current_status": "Not started",
+      "fiscal_year": "FY27"
+    },
+    {
+      "activity_key": "fy27_all_areas_ranking.xlsx#22",
+      "suggested_status": "In progress",
+      "what_has_happened": "The board approved the NEOGOV HR workforce management platforms (11/4 item 4.02, NTE $200,000, HR funds), which covers this NeoGov/NeoEd work. HR reported on Sep 18 that initial steps were taken to implement additional NeoEd platforms for onboarding and eForms, and launched group onboarding sessions.",
+      "sources": [
+        {
+          "type": "boarddocs",
+          "title": "11/4/2026 item 4.02 – NEOGOV HR Workforce Management platforms",
+          "date": "2026-11-04",
+          "link": "https://go.boarddocs.com/ca/cerritos/Board.nsf/Public"
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – September 18, 2026 (sent 9/24)",
+          "date": "2026-09-24",
+          "link": ""
+        }
+      ],
+      "confidence": "high",
+      "review_note": "Carried over from the 12/3 board scan; the approved scope is larger than the request.",
+      "strategy": "D.3",
+      "activity": "Set up NeoEd Onboard so new-hire paperwork and TB clearance move online.",
+      "current_status": "Not started",
+      "fiscal_year": "FY27"
+    },
+    {
+      "activity_key": "fy27_all_areas_ranking.xlsx#23",
+      "suggested_status": "In progress",
+      "what_has_happened": "The board approved the NEOGOV HR workforce management platforms (11/4 item 4.02, NTE $200,000, HR funds), which covers this NeoGov/NeoEd work.",
+      "sources": [
+        {
+          "type": "boarddocs",
+          "title": "11/4/2026 item 4.02 – NEOGOV HR Workforce Management platforms",
+          "date": "2026-11-04",
+          "link": "https://go.boarddocs.com/ca/cerritos/Board.nsf/Public"
+        }
+      ],
+      "confidence": "medium",
+      "review_note": "Carried over from the 12/3 board scan; the approved scope is larger than the request.",
+      "strategy": "D.3",
+      "activity": "Pay the NeoEd Onboard subscription for online employee onboarding.",
+      "current_status": "Not started",
+      "fiscal_year": "FY27"
+    },
+    {
+      "activity_key": "fy27_aa_requests_sff_alignment.xlsx#4",
+      "suggested_status": "In progress",
+      "what_has_happened": "Academic Affairs and the Curriculum Committee launched CourseLeaf CIM, completing the CourseLeaf suite and replacing eLumen for curriculum. The Curriculum Committee was trained Aug 27; recorded faculty trainings were scheduled.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – September 8, 2026",
+          "date": "2026-09-08",
+          "link": ""
+        }
+      ],
+      "confidence": "high",
+      "review_note": "",
+      "strategy": "B.3",
+      "activity": "Manage all course and program revisions in CourseLeaf CIM so program requirements stay current and accurate.",
+      "current_status": "Not started",
+      "fiscal_year": "FY27"
+    },
+    {
+      "activity_key": "fy27_aa_requests_sff_alignment.xlsx#6",
+      "suggested_status": "In progress",
+      "what_has_happened": "CourseLeaf CIM replaced eLumen for curriculum management (launched Aug–Sep 2026).",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – September 8, 2026",
+          "date": "2026-09-08",
+          "link": ""
+        }
+      ],
+      "confidence": "low",
+      "review_note": "Covers curriculum only. Nothing yet on moving outcomes assessment to Coursedog Insights before eLumen's November 2026 end of life; worth checking with the owner.",
+      "strategy": "D.1",
+      "activity": "Move outcomes assessment and curriculum support from eLumen to Coursedog Insights before eLumen's Nov 2026 end of life.",
+      "current_status": "Not started",
+      "fiscal_year": "FY27"
+    },
+    {
+      "activity_key": "fy27_aa_requests_sff_alignment.xlsx#9",
+      "suggested_status": "In progress",
+      "what_has_happened": "Academic Affairs built a Distance Education dashboard so deans and chairs can track online-teaching certification and RSI training; CTX, the Academic Senate and the DE lead are readying online classes for the accreditation RSI review.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – September 8, 2026",
+          "date": "2026-09-08",
+          "link": ""
+        }
+      ],
+      "confidence": "medium",
+      "review_note": "Evidence of RSI training; nothing yet on AI professional development.",
+      "strategy": "B.7",
+      "activity": "Offer RSI and AI professional development for faculty teaching online.",
+      "current_status": "Not started",
+      "fiscal_year": "FY27"
+    },
+    {
+      "activity_key": "fy27_aa_requests_sff_alignment.xlsx#132",
+      "suggested_status": "In progress",
+      "what_has_happened": "Summer 2026 math bootcamps: 120 students in in-person bootcamps starting Aug 3 and 117 in free online self-paced modules through Adult Education. Student Health Services gave math-anxiety and sleep sessions to 61 bootcamp students.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – July 30, 2026",
+          "date": "2026-07-30",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – September 8, 2026",
+          "date": "2026-09-08",
+          "link": ""
+        }
+      ],
+      "confidence": "high",
+      "review_note": "",
+      "strategy": "B.4",
+      "activity": "Expand math bootcamps, summer prep, and course shells for transfer-level math (AB1705).",
+      "current_status": "Not started",
+      "fiscal_year": "FY27"
+    },
+    {
+      "activity_key": "fy27_all_areas_ranking.xlsx#14",
+      "suggested_status": "In progress",
+      "what_has_happened": "Procurement reported it is advancing the District's P-Card program (Sep 18).",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – September 18, 2026 (sent 9/24)",
+          "date": "2026-09-24",
+          "link": ""
+        }
+      ],
+      "confidence": "medium",
+      "review_note": "Doesn't mention the bank software or card-user training.",
+      "strategy": "D.1",
+      "activity": "Adopt bank P-card software and train card users so employees can pay travel costs without using personal funds.",
+      "current_status": "Not started",
+      "fiscal_year": "FY27"
+    },
+    {
+      "activity_key": "fy27_aa_requests_sff_alignment.xlsx#17",
+      "suggested_status": "In progress",
+      "what_has_happened": "EAB Navigate is in use campus-wide (appointments and campaigns reported monthly), and the semester goal is launching the EAB Student App; counselors attended a conference on EAB Navigate features.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – August 10, 2026",
+          "date": "2026-08-10",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – October 20, 2026",
+          "date": "2026-10-20",
+          "link": ""
+        }
+      ],
+      "confidence": "low",
+      "review_note": "This activity is about course-demand and scheduling analytics and says 'confirm product'. The updates describe EAB Navigate (advising), which may not be the same product.",
+      "strategy": "B.2",
+      "activity": "Use EAB tools to analyze course demand and student progress for student-centered scheduling (confirm product).",
+      "current_status": "Not started",
+      "fiscal_year": "FY27"
+    },
+    {
+      "activity_key": "manual#18",
+      "suggested_status": "In progress",
+      "what_has_happened": "Grammarly was set up in the Cerritos portal for a pilot (Sep 8); the pilot includes 33 faculty, with classes starting to use it in Spring 2027 (Oct 20).",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – September 8, 2026",
+          "date": "2026-09-08",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – October 20, 2026",
+          "date": "2026-10-20",
+          "link": ""
+        }
+      ],
+      "confidence": "medium",
+      "review_note": "2025-26 activity; only the Grammarly part of it is covered here.",
+      "strategy": "B.4",
+      "activity": "Support students in transfer-level English and statistics (AB 1705): Grammarly pilot, composition workshops, supplemental resources, a 9-week English best-practices guide, an adjunct academy, statistics tutoring training and course coaching.",
+      "current_status": "Not started",
+      "fiscal_year": "FY26"
+    },
+    {
+      "activity_key": "manual#4",
+      "suggested_status": "In progress",
+      "what_has_happened": "A full-day OER workshop ('Beyond the Textbook') was held Aug 28, and the MyCerritos class search now flags Zero-Cost and Low-Cost textbook sections; a student campaign is planned for spring registration.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – September 8, 2026",
+          "date": "2026-09-08",
+          "link": ""
+        }
+      ],
+      "confidence": "medium",
+      "review_note": "2025-26 activity; the workshop and class-search work may be funded separately from the OER Phase II grant.",
+      "strategy": "A.6",
+      "activity": "Pay faculty to develop open educational resources (OER) that expand zero-textbook-cost (ZTC) pathways (Phase II).",
+      "current_status": "Not started",
+      "fiscal_year": "FY26"
+    }
+  ],
+  "new_activity_candidates": [
+    {
+      "title": "Faculty stipends for nursing workshops (Clinical Judgment Model)",
+      "suggested_strategy": "B.7",
+      "amount": 2310,
+      "status_note": "On the draft Dec 16 board agenda (item 5.03); not yet approved.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "Dec 16 Board Agenda – Academic Affairs Items 5.03–5.06",
+          "date": "2026-12-02",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "title": "Success Center: show faculty their own tutoring data and make tutoring referrals routine campus-wide",
+      "suggested_strategy": "B.4",
+      "amount": null,
+      "status_note": "Planned next steps in the Dec 8 managers meeting slides.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "Success Center Outcomes – Dec 2026 Managers Meeting (draft slides, attached to 'RE: December 8 Management Meeting Agenda')",
+          "date": "2026-12-04",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "title": "Graduation petition asks for students' intended next major (Spring 2027)",
+      "suggested_strategy": "B.1",
+      "amount": null,
+      "status_note": "Could be a note on the undecided activity instead of its own row.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "RE: Touching Base",
+          "date": "2026-12-04",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "title": "Credit for Prior Learning implementation funding 2026-2028 (Chancellor's Office memo ESS 26-75)",
+      "suggested_strategy": "A.? (confirm)",
+      "amount": null,
+      "status_note": "State funding notice only; add if Cerritos applies.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "Fw: CPL Implementation Funding 2026-2028 (Memo ESS 26-75)",
+          "date": "2026-11-20",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "title": "Justice Scholars: Adult Justice Impacted Rising Scholar Grant ($110,063 a year for three years)",
+      "suggested_strategy": "B.5",
+      "amount": 330189,
+      "status_note": "Grant received (Sep 8 update). Total is 3 x $110,063.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – September 8, 2026",
+          "date": "2026-09-08",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "title": "Promote the new Zero/Low-Cost textbook flag in MyCerritos class search (student campaign for spring registration)",
+      "suggested_strategy": "A.6",
+      "amount": null,
+      "status_note": "Search feature done; campaign planned.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – September 8, 2026",
+          "date": "2026-09-08",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "title": "Counseling: 17 off-site COUN 101A/B sections at partner high schools (dual enrollment)",
+      "suggested_strategy": "A.3",
+      "amount": null,
+      "status_note": "Fall 2026 (Sep 18 update).",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – September 18, 2026 (sent 9/24)",
+          "date": "2026-09-24",
+          "link": ""
+        }
+      ]
+    }
+  ],
+  "shared_copy": "Links to Outlook, SharePoint and other private pages removed for sharing."
+}

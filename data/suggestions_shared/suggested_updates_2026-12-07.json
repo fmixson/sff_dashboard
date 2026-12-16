@@ -1,0 +1,1449 @@
+{
+  "generated": "2026-12-07",
+  "run": "New SEAP and Student Equity Plan activities (added 12/7/2026)",
+  "window": {
+    "sources": "President's Board Updates 7/14/2025 – 11/17/2026 (22 issues); targeted Outlook searches; ACE Committee minutes 9/2025 – 10/2026. BoardDocs not re-searched (2025-26 and 7–11/2026 scans already on file).",
+    "scope": "73 activities added 12/7/2026: SEAP-funded (2025-26 and 2026-27) and 2025-28 Student Equity Plan strategies (2026-27)"
+  },
+  "rules": "Activity-level facts only; no student names or records. Suggestions are not saved until reviewed.",
+  "suggestions": [
+    {
+      "id": "ca31ac3a8a91",
+      "activity_key": "manual#40",
+      "fiscal_year": "FY26",
+      "strategy": "B.6",
+      "activity": "Run the Get Your Grad Cap campaign encouraging students near completion to apply to graduate.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "In March 2026 the SEM LCP's Get Your Grad Cap campaign was approved to spend its SEAP funds on recognition pins (an Achievement pin for passing a gateway class and a Graduation Cap pin for students ready to graduate); 1,000 of each were ordered for a March 26 SEM event.",
+      "confidence": "high",
+      "review_note": "Quote was $4,638.04 against the $4,350 budget. Mark Completed if the pins were handed out.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "RE: Seap Funding",
+          "date": "2026-03-11",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "4eaef2f73603",
+      "activity_key": "manual#41",
+      "fiscal_year": "FY27",
+      "strategy": "B.6",
+      "activity": "Run the Get Your Grad Cap campaign encouraging students near completion to apply to graduate.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "The 2026-27 SEA allocation of $4,350 for Get Your Grad Cap was issued on July 21, 2026, at last year's level.",
+      "confidence": "medium",
+      "review_note": "Funding only; no 2026-27 activity reported yet.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "2026-2027 SEA Allocation for Math and SEM Partnership and Get Your Grad Cap",
+          "date": "2026-07-21",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "38d3ae4c069c",
+      "activity_key": "manual#42",
+      "fiscal_year": "FY26",
+      "strategy": "B.4",
+      "activity": "Fund the Math and SEM partnership supporting students in math and science gateway courses.",
+      "current_status": "Not started",
+      "suggested_status": "Completed",
+      "what_has_happened": "Math bootcamp outreach run in partnership with SEM and MESA reached 322 students; 92 enrolled in summer sessions and 90 signed up for the winter bootcamp, and all spring 2026 pre-calculus, statistics and chemistry students were invited.",
+      "confidence": "medium",
+      "review_note": "The sources describe the bootcamps; confirm the SEAP stipends paid for this partnership.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – July 14, 2025",
+          "date": "2025-07-14",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – August 6, 2025",
+          "date": "2025-08-06",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – February 11, 2026",
+          "date": "2026-02-11",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – April 6, 2026",
+          "date": "2026-04-06",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "b78e5733272e",
+      "activity_key": "manual#43",
+      "fiscal_year": "FY27",
+      "strategy": "B.4",
+      "activity": "Fund the Math and SEM partnership supporting students in math and science gateway courses.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "The 2026-27 allocation of $4,350 for Math and SEM Partnership stipends was issued July 21, 2026. In August 2026, 120 students enrolled in in-person math bootcamps and 117 in online self-paced modules.",
+      "confidence": "medium",
+      "review_note": "",
+      "sources": [
+        {
+          "type": "email",
+          "title": "2026-2027 SEA Allocation for Math and SEM Partnership and Get Your Grad Cap",
+          "date": "2026-07-21",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – July 30, 2026",
+          "date": "2026-07-30",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – September 8, 2026",
+          "date": "2026-09-08",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "4aa1bc2e0a8d",
+      "activity_key": "manual#45",
+      "fiscal_year": "FY27",
+      "strategy": "B.4",
+      "activity": "Fund SEM lab assistants who support students in science and math labs.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "$88,566 for SEM lab assistants was allocated for 2026-27 on July 21, 2026.",
+      "confidence": "medium",
+      "review_note": "Funding only; confirm the lab assistants are working.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "2026-2027 SEA Allocation for SEM Lab Assistants",
+          "date": "2026-07-21",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "70aa710b6be5",
+      "activity_key": "manual#48",
+      "fiscal_year": "FY27",
+      "strategy": "C.5",
+      "activity": "Fund counselor support in Career Services.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "Career Services provided 231 services in July 2026, 377 in August and 414 in October (including 193 career assessments).",
+      "confidence": "medium",
+      "review_note": "Counselor support is not named separately.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – September 8, 2026",
+          "date": "2026-09-08",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – September 18, 2026",
+          "date": "2026-09-18",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – November 17, 2026",
+          "date": "2026-11-17",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "a939d891b603",
+      "activity_key": "manual#50",
+      "fiscal_year": "FY27",
+      "strategy": "B.3",
+      "activity": "Fund adjunct counselors for appointments, drop-ins and educational plans.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "Adjunct counselors had Saturday training on the Transfer Student Pathway and Transfer Planner, and Health Science and Wellness training on October 10, 2026.",
+      "confidence": "medium",
+      "review_note": "",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – October 20, 2026",
+          "date": "2026-10-20",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – November 17, 2026",
+          "date": "2026-11-17",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "7e1d888098b4",
+      "activity_key": "manual#51",
+      "fiscal_year": "FY26",
+      "strategy": "B.3",
+      "activity": "Cover Counseling division operating costs.",
+      "current_status": "Not started",
+      "suggested_status": "Completed",
+      "what_has_happened": "Express Counseling launched in fall 2025. Monthly reports show, for example, 371 appointments and 2,113 Express Counseling contacts, and later 430 booked appointments, 1,831 Express Counseling contacts and 527 CSEPs completed.",
+      "confidence": "medium",
+      "review_note": "Operating costs are not named; this shows the division ran its services in 2025-26.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – November 17, 2025",
+          "date": "2025-11-17",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – March 9, 2026",
+          "date": "2026-03-09",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – June 1, 2026",
+          "date": "2026-06-01",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "5a29accfa9f7",
+      "activity_key": "manual#52",
+      "fiscal_year": "FY27",
+      "strategy": "B.3",
+      "activity": "Cover Counseling division operating costs.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "In July 2026 Counseling created 3,502 appointments and served 1,657 students in Express Counseling; September had 2,680 contacts, 1,258 appointments and 1,422 drop-ins; October had 1,278 appointments and 1,833 drop-ins.",
+      "confidence": "medium",
+      "review_note": "",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – September 8, 2026",
+          "date": "2026-09-08",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – October 20, 2026",
+          "date": "2026-10-20",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – November 17, 2026",
+          "date": "2026-11-17",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "ede9d42714ce",
+      "activity_key": "manual#53",
+      "fiscal_year": "FY27",
+      "strategy": "B.3",
+      "activity": "Fund front-desk support for check-in and scheduling in General Counseling.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "A revised counselor scheduling process is being tested and a triage task force was formed after counselors reported that about a quarter of drop-in appointments were about non-counseling matters.",
+      "confidence": "low",
+      "review_note": "Front-desk staffing itself is not mentioned.",
+      "sources": [
+        {
+          "type": "ACE minutes",
+          "title": "ACE Committee minutes, October 14, 2026",
+          "date": "2026-10-14",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "Five Things for the Week of October 5, 2026",
+          "date": "2026-10-05",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "cea31db7fdc5",
+      "activity_key": "manual#54",
+      "fiscal_year": "FY27",
+      "strategy": "B.7",
+      "activity": "Fund professional development for the Counseling division.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "Counselors attended the SNUGS (EAB Navigate) conference, UC Ensuring Transfer Success, and the CSU High School Conference (September 23 and 25, 2026).",
+      "confidence": "medium",
+      "review_note": "",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – October 20, 2026",
+          "date": "2026-10-20",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "edfbe58c3a23",
+      "activity_key": "manual#55",
+      "fiscal_year": "FY27",
+      "strategy": "A.6",
+      "activity": "Provide book vouchers for students who can't afford books and supplies.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "The Falcon's Nest completed the fall 2026 book and supply voucher program, providing $47,162.47.",
+      "confidence": "high",
+      "review_note": "Fall is done; keep In progress until spring vouchers are given, or mark Completed if fall was the whole year's program.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – September 18, 2026",
+          "date": "2026-09-18",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – November 17, 2026",
+          "date": "2026-11-17",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "fc43cb37417d",
+      "activity_key": "manual#56",
+      "fiscal_year": "FY26",
+      "strategy": "C.5",
+      "activity": "Support a more diverse group of students to study abroad.",
+      "current_status": "Not started",
+      "suggested_status": "Completed",
+      "what_has_happened": "27 students enrolled in the Japan study abroad program, 6 NextUp students were sponsored for Taiwan and Japan, and 5 Student Ambassadors joined the Taiwan program.",
+      "confidence": "high",
+      "review_note": "",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – July 14, 2025",
+          "date": "2025-07-14",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – November 17, 2025",
+          "date": "2025-11-17",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "e2929fe1c82e",
+      "activity_key": "manual#57",
+      "fiscal_year": "FY27",
+      "strategy": "C.5",
+      "activity": "Support a more diverse group of students to study abroad.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "$7,830 was allocated for Diversifying Study Abroad for 2026-27. 16 students returned from Taiwan, the Puerto Rico partner agreement went for signature, and three summer 2027 programs are confirmed (Taiwan, Costa Rica Nursing, Puerto Rico), with info sessions in October and November 2026.",
+      "confidence": "high",
+      "review_note": "",
+      "sources": [
+        {
+          "type": "email",
+          "title": "2026-2027 SEA Allocation for Diversifying Study Abroad",
+          "date": "2026-07-21",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – July 30, 2026",
+          "date": "2026-07-30",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – September 18, 2026",
+          "date": "2026-09-18",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "Five Things for the Week of October 19, 2026",
+          "date": "2026-10-19",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "86d0aa634947",
+      "activity_key": "manual#60",
+      "fiscal_year": "FY26",
+      "strategy": "B.5",
+      "activity": "Fund MSW interns who support students' basic needs through the Falcon's Nest.",
+      "current_status": "Not started",
+      "suggested_status": "Completed",
+      "what_has_happened": "The Falcon's Nest moved its case management to MSW interns for 2025-26 and onboarded 7 new MSW interns for the year.",
+      "confidence": "high",
+      "review_note": "",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – September 2, 2025",
+          "date": "2025-09-02",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – September 17, 2025",
+          "date": "2025-09-17",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "3a4e4eda2f12",
+      "activity_key": "manual#63",
+      "fiscal_year": "FY26",
+      "strategy": "B.5",
+      "activity": "Support LCP Success Teams' work on KPI improvement.",
+      "current_status": "Not started",
+      "suggested_status": "Completed",
+      "what_has_happened": "LCP Success Teams entered their fourth year in fall 2025, each running a transfer activity in fall and a career activity in spring, tracking KPIs on a leader scoreboard; six teams messaged students before the March 2, 2026 Cal Grant deadline, and the annual retreat was held March 27, 2026.",
+      "confidence": "medium",
+      "review_note": "Part of the work was paid through federal work-study.",
+      "sources": [
+        {
+          "type": "ACE minutes",
+          "title": "ACE Committee minutes, September 10, 2025",
+          "date": "2025-09-10",
+          "link": ""
+        },
+        {
+          "type": "ACE minutes",
+          "title": "ACE Committee minutes, February 11, 2026",
+          "date": "2026-02-11",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – March 23, 2026",
+          "date": "2026-03-23",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "a92761f63c72",
+      "activity_key": "manual#64",
+      "fiscal_year": "FY27",
+      "strategy": "B.5",
+      "activity": "Support LCP Success Teams' work on KPI improvement.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "$13,050 for LCP Success Teams and KPI improvements was allocated for 2026-27. Team leads met September 9, 2026; the SEM team ran a campaign by unit range (including 30+ units), the EHS/SBS LCPs ran a four-session summer series for 115+ students, and the HSW LCP engaged more than 400 participants.",
+      "confidence": "high",
+      "review_note": "",
+      "sources": [
+        {
+          "type": "email",
+          "title": "2026-2027 SEA Allocation for LCP Success Teams and KPI Improvements",
+          "date": "2026-07-21",
+          "link": ""
+        },
+        {
+          "type": "ACE minutes",
+          "title": "ACE Committee minutes, September 9, 2026",
+          "date": "2026-09-09",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – September 8, 2026",
+          "date": "2026-09-08",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – October 20, 2026",
+          "date": "2026-10-20",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "2a30b5b72385",
+      "activity_key": "manual#65",
+      "fiscal_year": "FY26",
+      "strategy": "B.5",
+      "activity": "Provide Project HOPE student support services.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "LINC-HOPE launched in 2025-26 with a $20,000 Ralph Parsons Foundation grant for parenting former foster youth (first cohort of 12).",
+      "confidence": "low",
+      "review_note": "Possibly a different program from Project HOPE. July 2026 emails say Project HOPE is not funded in 2026-27 and is being dissolved; mark this 2025-26 item Completed if it ran all year.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – February 11, 2026",
+          "date": "2026-02-11",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – March 9, 2026",
+          "date": "2026-03-09",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "937f620c0a6e",
+      "activity_key": "manual#66",
+      "fiscal_year": "FY26",
+      "strategy": "B.5",
+      "activity": "Run activities for a second Puente cohort.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "Puente welcomed new students and parents, held a Mentorship Event on February 21, 2026 and a Puente Excelencia Grad Expo.",
+      "confidence": "low",
+      "review_note": "A second cohort is not named; confirm before accepting.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – September 2, 2025",
+          "date": "2025-09-02",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – March 9, 2026",
+          "date": "2026-03-09",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – June 15, 2026",
+          "date": "2026-06-15",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "259f2487c954",
+      "activity_key": "manual#67",
+      "fiscal_year": "FY27",
+      "strategy": "B.3",
+      "activity": "Fund the Puente program: counseling, educational plans and support for Puente students.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "Puente ran fall 2026 outreach and orientation, toured UC Irvine, and attended the SoCal Transfer Motivational Conference at UCLA on October 24, 2026.",
+      "confidence": "medium",
+      "review_note": "",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – September 18, 2026",
+          "date": "2026-09-18",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – October 20, 2026",
+          "date": "2026-10-20",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – November 17, 2026",
+          "date": "2026-11-17",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "0a900990ab70",
+      "activity_key": "manual#69",
+      "fiscal_year": "FY27",
+      "strategy": "B.5",
+      "activity": "Keep Deaf/Hard of Hearing tutors and mentors who give DHH students direct language support.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "$58,292 for the SAS Deaf/Hard of Hearing tutoring and mentoring program was allocated for 2026-27 (July 21, 2026), and DHH orientations were held in fall 2026.",
+      "confidence": "medium",
+      "review_note": "",
+      "sources": [
+        {
+          "type": "email",
+          "title": "2026-2027 SEA Allocation for SAS Deaf / Hard of Hearing Tutoring and Mentoring Program",
+          "date": "2026-07-21",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – September 8, 2026",
+          "date": "2026-09-08",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "4d90c0b04d44",
+      "activity_key": "manual#71",
+      "fiscal_year": "FY27",
+      "strategy": "A.1",
+      "activity": "Fund student ambassadors who give campus tours, do outreach, and help students apply and enroll.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "22 new Student Ambassadors were hired for 2026-27 and weekly training runs through May 2027. Ambassadors gave 38 welcome tours and served 2,107 people on campus tours this fall.",
+      "confidence": "high",
+      "review_note": "",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – July 13, 2026",
+          "date": "2026-07-13",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – August 10, 2026",
+          "date": "2026-08-10",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – November 4, 2026",
+          "date": "2026-11-04",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "Invitation to Train the Cerritos College Student Ambassadors",
+          "date": "2026-09-11",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "c6710ba85efc",
+      "activity_key": "manual#72",
+      "fiscal_year": "FY26",
+      "strategy": "B.3",
+      "activity": "Provide the HighPoint Campus Experience and Schedule Builder so students can plan and register for the right classes.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "In 2025-26, 269 majors were set up in Path Planner and Schedule Builder went into production (it helped almost 300 Bellflower High School students register). The Campus Experience build began, but its spring launch was delayed (ACE, May 13, 2026).",
+      "confidence": "high",
+      "review_note": "Schedule Builder is done; Campus Experience slipped into 2026-27.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – September 17, 2025",
+          "date": "2025-09-17",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – November 17, 2025",
+          "date": "2025-11-17",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – March 9, 2026",
+          "date": "2026-03-09",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – June 15, 2026",
+          "date": "2026-06-15",
+          "link": ""
+        },
+        {
+          "type": "ACE minutes",
+          "title": "ACE Committee minutes, December 10, 2025",
+          "date": "2025-12-10",
+          "link": ""
+        },
+        {
+          "type": "ACE minutes",
+          "title": "ACE Committee minutes, May 13, 2026",
+          "date": "2026-05-13",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "7309eda73edb",
+      "activity_key": "manual#73",
+      "fiscal_year": "FY27",
+      "strategy": "B.3",
+      "activity": "Provide the HighPoint Campus Experience and Schedule Builder so students can plan and register for the right classes.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "1,385 educational plans were locked in Degree Planner in July 2026. Campus Experience, the last planned HighPoint product, was demonstrated in September 2026 and is in QA testing, with an implementation meeting on October 28, 2026.",
+      "confidence": "high",
+      "review_note": "",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – September 8, 2026",
+          "date": "2026-09-08",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – November 4, 2026",
+          "date": "2026-11-04",
+          "link": ""
+        },
+        {
+          "type": "ACE minutes",
+          "title": "ACE Committee minutes, September 9, 2026",
+          "date": "2026-09-09",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "3b65ccd293ea",
+      "activity_key": "manual#75",
+      "fiscal_year": "FY27",
+      "strategy": "D.1",
+      "activity": "Provide Hyland (OnBase) document scanning for student records.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "An OnBase mass sweep and indexing process now captures College Board AP scores and posts them to student records (August 2026).",
+      "confidence": "medium",
+      "review_note": "",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – August 10, 2026",
+          "date": "2026-08-10",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "dbbd42b611bb",
+      "activity_key": "manual#78",
+      "fiscal_year": "FY26",
+      "strategy": "B.5",
+      "activity": "Text students with reminders and support through the Ocelot texting subscription.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "The Ocelot communication platform was launching in summer 2025 to streamline outreach and student questions for Cerritos Complete.",
+      "confidence": "medium",
+      "review_note": "See the note on the 2026-27 Ocelot item: a new EAB chatbot replaced a previous vendor on June 1, 2026.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – July 14, 2025",
+          "date": "2025-07-14",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "aa9747d9b403",
+      "activity_key": "manual#79",
+      "fiscal_year": "FY27",
+      "strategy": "B.5",
+      "activity": "Text students with reminders and support through the Ocelot texting subscription.",
+      "current_status": "Not started",
+      "suggested_status": "Cancelled",
+      "what_has_happened": "A new EAB chatbot replaced the previous vendor as of June 1, 2026.",
+      "confidence": "low",
+      "review_note": "Accept only if the replaced vendor was Ocelot; otherwise reject.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – July 13, 2026",
+          "date": "2026-07-13",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "ee4796445a71",
+      "activity_key": "manual#80",
+      "fiscal_year": "FY26",
+      "strategy": "A.5",
+      "activity": "Renew the online orientation for new students.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "Staff presented at online and in-person Falcon Edge orientation workshops, and 213 students attended the Super Saturday orientation.",
+      "confidence": "low",
+      "review_note": "The online orientation renewal itself is not mentioned.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – March 23, 2026",
+          "date": "2026-03-23",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – April 20, 2026",
+          "date": "2026-04-20",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "d414920f22a7",
+      "activity_key": "manual#83",
+      "fiscal_year": "FY26",
+      "strategy": "C.3",
+      "activity": "Fund short-term hourly staff in the Transfer Center.",
+      "current_status": "Not started",
+      "suggested_status": "Completed",
+      "what_has_happened": "The Transfer Center ran the fall University Fair (324+ students, 49 universities), the spring fair (225+ students) and spring break tours of CSUDH, CSULB and UCI for about 85 students.",
+      "confidence": "low",
+      "review_note": "Hourly staffing is not named.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – November 17, 2025",
+          "date": "2025-11-17",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – April 6, 2026",
+          "date": "2026-04-06",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "d60077673591",
+      "activity_key": "manual#84",
+      "fiscal_year": "FY27",
+      "strategy": "C.3",
+      "activity": "Fund short-term hourly staff in the Transfer Center.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "Transfer Center appointment reminders reached 110 students in June, 234 in September and 193 in October 2026.",
+      "confidence": "low",
+      "review_note": "Hourly staffing is not named.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – July 30, 2026",
+          "date": "2026-07-30",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – October 20, 2026",
+          "date": "2026-10-20",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – November 17, 2026",
+          "date": "2026-11-17",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "7101196edc21",
+      "activity_key": "manual#85",
+      "fiscal_year": "FY27",
+      "strategy": "C.3",
+      "activity": "Fund Transfer Center counselors so students get transfer advising.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "Transfer counseling: 93 students in June and 144 in September 2026; in October, 244 appointments out of 515 total services.",
+      "confidence": "medium",
+      "review_note": "",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – July 30, 2026",
+          "date": "2026-07-30",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – October 20, 2026",
+          "date": "2026-10-20",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – November 17, 2026",
+          "date": "2026-11-17",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "b35e8bfd6c4d",
+      "activity_key": "manual#86",
+      "fiscal_year": "FY27",
+      "strategy": "C.3",
+      "activity": "Run Transfer Center workshops, fairs and university visits.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "267 students attended the September 16, 2026 University Fair; workshops drew 260 participants in September and 225 in October, plus National Student Transfer Week and an open house.",
+      "confidence": "high",
+      "review_note": "",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – October 20, 2026",
+          "date": "2026-10-20",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – November 17, 2026",
+          "date": "2026-11-17",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "Transfer-themed communication: Pls send soon!",
+          "date": "2026-09-14",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "dac74a8d5f8c",
+      "activity_key": "manual#92",
+      "fiscal_year": "FY27",
+      "strategy": "B.5",
+      "activity": "Run Umoja events that connect students to campus resources and community.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "Umoja ran fall 2026 outreach and orientation for students and families.",
+      "confidence": "medium",
+      "review_note": "",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – September 18, 2026",
+          "date": "2026-09-18",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "423bbe19a28a",
+      "activity_key": "manual#93",
+      "fiscal_year": "FY27",
+      "strategy": "B.3",
+      "activity": "Fund the Umoja program: counseling, educational plans and support for Black students.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "Umoja attended the African American Transfer Conference at SDSU on October 10, 2026, and the Umoja Success Program Advisory Council met November 4, 2026.",
+      "confidence": "medium",
+      "review_note": "",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – November 17, 2026",
+          "date": "2026-11-17",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "Thank You for Joining Us",
+          "date": "2026-11-09",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "6ced3075b401",
+      "activity_key": "manual#94",
+      "fiscal_year": "FY27",
+      "strategy": "A.2",
+      "activity": "Bring onboarding to partner high schools: expand the College Bound Buccaneers model and deliver key onboarding steps on site.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "On-site onboarding expanded from Bellflower to Columbus (kickoff October 5, 2026); at Bellflower it raised application completion by 66% and enrollment by 136%. 300+ Bellflower seniors got in-class application and FSA ID help on October 7-8.",
+      "confidence": "high",
+      "review_note": "",
+      "sources": [
+        {
+          "type": "email",
+          "title": "Five Things for the Week of October 5, 2026",
+          "date": "2026-10-05",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – September 18, 2026",
+          "date": "2026-09-18",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – October 20, 2026",
+          "date": "2026-10-20",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – November 4, 2026",
+          "date": "2026-11-04",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "1e3c0d2c683d",
+      "activity_key": "manual#97",
+      "fiscal_year": "FY27",
+      "strategy": "A.6",
+      "activity": "Increase FAFSA completion with targeted campaigns and LCP-level data on students who have not applied for financial aid.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "Financial aid application completion reached 83%, exceeding the plan's three-year goal of 80% (ACE, October 14, 2026); FAFSA submissions are at 23,702 of a 37,000 goal and Saturday FAFSA/CADAA workshops ran in October.",
+      "confidence": "high",
+      "review_note": "Could be marked Completed since the plan goal is exceeded; the campaign continues.",
+      "sources": [
+        {
+          "type": "ACE minutes",
+          "title": "ACE Committee minutes, October 14, 2026",
+          "date": "2026-10-14",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – November 4, 2026",
+          "date": "2026-11-04",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "Five Things for the Week of October 19, 2026",
+          "date": "2026-10-19",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "8988b6483f00",
+      "activity_key": "manual#98",
+      "fiscal_year": "FY27",
+      "strategy": "A.6",
+      "activity": "Make zero-cost textbook sections visible, searchable and filterable in student planning tools.",
+      "current_status": "Not started",
+      "suggested_status": "Completed",
+      "what_has_happened": "The MyCerritos ZTC/LTC class-search update was completed (September 2026); a student awareness campaign is planned for spring registration.",
+      "confidence": "high",
+      "review_note": "",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – September 8, 2026",
+          "date": "2026-09-08",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "c50997217b10",
+      "activity_key": "manual#100",
+      "fiscal_year": "FY27",
+      "strategy": "B.3",
+      "activity": "Increase first-term completion of comprehensive student education plans so every student has an actionable academic roadmap.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "1,706 CSEPs were completed in October 2026, and a CalWORKs education-plan campaign added 20% more students meeting with a counselor.",
+      "confidence": "medium",
+      "review_note": "First-term students are not broken out.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – October 20, 2026",
+          "date": "2026-10-20",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – November 17, 2026",
+          "date": "2026-11-17",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "8b44622a2641",
+      "activity_key": "manual#101",
+      "fiscal_year": "FY27",
+      "strategy": "B.2",
+      "activity": "Coordinate schedules around student pathways: reduce conflicts among major and GE courses and use Degree Mapper demand to build the schedule.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "Articulation held Program Mapping Days on September 25, October 9 and October 23, 2026.",
+      "confidence": "low",
+      "review_note": "Not clearly about schedule conflicts or Degree Mapper demand.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – October 20, 2026",
+          "date": "2026-10-20",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – November 17, 2026",
+          "date": "2026-11-17",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "7a89d4d36670",
+      "activity_key": "manual#102",
+      "fiscal_year": "FY27",
+      "strategy": "B.2",
+      "activity": "Give academic areas progress and degree-audit data for student-centered scheduling and timely intervention.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "New majors are being added to Degree Progress to match catalog updates (November 2026).",
+      "confidence": "low",
+      "review_note": "",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – November 4, 2026",
+          "date": "2026-11-04",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "797e3b5dd3df",
+      "activity_key": "manual#103",
+      "fiscal_year": "FY27",
+      "strategy": "B.2",
+      "activity": "Identify and serve near-completers: track students approaching completion, identify remaining courses and offer them in workable formats.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "Falcon's Finest milestone outreach covers recognition, coaching, degree audits, financial navigation and graduation-focused support; students open the emails, but click-through needs work (ACE, October 14, 2026).",
+      "confidence": "medium",
+      "review_note": "",
+      "sources": [
+        {
+          "type": "ACE minutes",
+          "title": "ACE Committee minutes, October 14, 2026",
+          "date": "2026-10-14",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "9a6343e2ff1f",
+      "activity_key": "manual#104",
+      "fiscal_year": "FY27",
+      "strategy": "B.4",
+      "activity": "Expand tutoring in identified high-enrollment courses where stronger success can improve momentum and reduce equity gaps.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "Expanded tutoring for top courses launched in spring 2026 (ACE, May 13, 2026).",
+      "confidence": "medium",
+      "review_note": "Launch date is in 2025-26; continuing in 2026-27.",
+      "sources": [
+        {
+          "type": "ACE minutes",
+          "title": "ACE Committee minutes, May 13, 2026",
+          "date": "2026-05-13",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "da95e4a183d5",
+      "activity_key": "manual#108",
+      "fiscal_year": "FY27",
+      "strategy": "B.5",
+      "activity": "Intervene early with students on academic probation: early workshops, personalized guidance and direct connections to support.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "309 progress-probation notices and 742 academic-probation notices were sent in fall 2026.",
+      "confidence": "medium",
+      "review_note": "Workshops are not mentioned.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – October 20, 2026",
+          "date": "2026-10-20",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "a2f3f37329c7",
+      "activity_key": "manual#109",
+      "fiscal_year": "FY27",
+      "strategy": "B.6",
+      "activity": "Use FalConnect milestone badges tied to student-success milestones to reinforce motivation and belonging.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "First-year engagement and milestone recognition were underway, but student follow-through, including pin pickup, needs work (ACE, October 14, 2026).",
+      "confidence": "low",
+      "review_note": "FalConnect badges are not named.",
+      "sources": [
+        {
+          "type": "ACE minutes",
+          "title": "ACE Committee minutes, October 14, 2026",
+          "date": "2026-10-14",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "903ec7258a81",
+      "activity_key": "manual#111",
+      "fiscal_year": "FY27",
+      "strategy": "B.4",
+      "activity": "Open matching math and English sections when waitlists close, keeping the needed modality and time of day when possible.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "Math and English class expansion launched in spring 2026 (ACE, May 13, 2026).",
+      "confidence": "medium",
+      "review_note": "",
+      "sources": [
+        {
+          "type": "ACE minutes",
+          "title": "ACE Committee minutes, May 13, 2026",
+          "date": "2026-05-13",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "8d67b55aaee0",
+      "activity_key": "manual#113",
+      "fiscal_year": "FY27",
+      "strategy": "B.3",
+      "activity": "Show the preferred math course for each major in Degree Planner and the automated education plan, so students choose the math that fits their major and transfer goal.",
+      "current_status": "Not started",
+      "suggested_status": "Completed",
+      "what_has_happened": "Preferred math courses were completed in spring 2026 (ACE, May 13, 2026); a HighPoint meeting on Degree Planner improvements followed on October 29, 2026.",
+      "confidence": "medium",
+      "review_note": "Confirm the preferred math course now shows in Degree Planner.",
+      "sources": [
+        {
+          "type": "ACE minutes",
+          "title": "ACE Committee minutes, May 13, 2026",
+          "date": "2026-05-13",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – November 17, 2026",
+          "date": "2026-11-17",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "4019438955e5",
+      "activity_key": "manual#114",
+      "fiscal_year": "FY27",
+      "strategy": "B.4",
+      "activity": "Prioritize tutoring for Math 112, English 100, English 103 and other identified high-enrollment courses.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "Expanded tutoring for top courses launched in spring 2026 (ACE, May 13, 2026).",
+      "confidence": "medium",
+      "review_note": "Same evidence as the high-enrollment tutoring item.",
+      "sources": [
+        {
+          "type": "ACE minutes",
+          "title": "ACE Committee minutes, May 13, 2026",
+          "date": "2026-05-13",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "5610a21980be",
+      "activity_key": "manual#116",
+      "fiscal_year": "FY27",
+      "strategy": "C.2",
+      "activity": "Create transfer cohorts early: recruit disproportionately impacted students into transfer-focused cohorts tied to 15- and 30-unit milestones.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "The SEM success team targeted students by completed units (including 30+) with university fair and transfer workshop messages, and adjunct counselors were trained on the Transfer Student Pathway.",
+      "confidence": "low",
+      "review_note": "Transfer cohorts are not described.",
+      "sources": [
+        {
+          "type": "ACE minutes",
+          "title": "ACE Committee minutes, September 9, 2026",
+          "date": "2026-09-09",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – October 20, 2026",
+          "date": "2026-10-20",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "d0c33ee9789f",
+      "activity_key": "manual#117",
+      "fiscal_year": "FY27",
+      "strategy": "C.3",
+      "activity": "Focus on the top local transfer destinations with more tours, campus connections, marketing and school-specific cohorts.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "A Student Equity Plan transfer strategy session on October 21, 2026 aimed to raise transfer to the top seven destinations, and a meeting on a possible partnership with CSU Fullerton was set for October 29, 2026.",
+      "confidence": "medium",
+      "review_note": "",
+      "sources": [
+        {
+          "type": "email",
+          "title": "Five Things for the Week of October 19, 2026",
+          "date": "2026-10-19",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "Five Things for the Week of October 26, 2026",
+          "date": "2026-10-26",
+          "link": ""
+        }
+      ]
+    }
+  ],
+  "new_activity_candidates": [
+    {
+      "id": "3663d2897de5",
+      "title": "Express Counseling (launched fall 2025) for prerequisite clearance and holds",
+      "suggested_strategy": "A.5",
+      "amount": null,
+      "status_note": "Running since fall 2025.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – November 17, 2025",
+          "date": "2025-11-17",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "ffc0ad6e96cf",
+      "title": "EAB 'kudos and nudges' outreach based on Canvas login activity",
+      "suggested_strategy": "B.5",
+      "amount": null,
+      "status_note": "Pilot from spring 2026, continuing in fall 2026.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – February 25, 2026",
+          "date": "2026-02-25",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "c96618204b06",
+      "title": "Fresh Success: wraparound support for CTE students at the Falcon's Nest",
+      "suggested_strategy": "B.5",
+      "amount": null,
+      "status_note": "Launched in 2025-26.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – February 11, 2026",
+          "date": "2026-02-11",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "089fdee3d3d8",
+      "title": "LINC-HOPE for parenting former foster youth",
+      "suggested_strategy": "B.5",
+      "amount": 20000,
+      "status_note": "Ralph Parsons Foundation grant; first cohort in 2025-26.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – February 11, 2026",
+          "date": "2026-02-11",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "5efe65131bfe",
+      "title": "Falcon's Nest gas cards tied to in-person classes on the student's education plan",
+      "suggested_strategy": "B.6",
+      "amount": null,
+      "status_note": "Started spring 2026.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – March 9, 2026",
+          "date": "2026-03-09",
+          "link": ""
+        }
+      ]
+    }
+  ],
+  "no_evidence_found": [
+    "manual#44",
+    "manual#46",
+    "manual#47",
+    "manual#49",
+    "manual#58",
+    "manual#59",
+    "manual#61",
+    "manual#62",
+    "manual#68",
+    "manual#70",
+    "manual#74",
+    "manual#76",
+    "manual#77",
+    "manual#81",
+    "manual#82",
+    "manual#95",
+    "manual#96",
+    "manual#99",
+    "manual#105",
+    "manual#106",
+    "manual#107",
+    "manual#110",
+    "manual#112",
+    "manual#115"
+  ],
+  "shared_copy": "Links to Outlook, SharePoint and other private pages removed for sharing."
+}

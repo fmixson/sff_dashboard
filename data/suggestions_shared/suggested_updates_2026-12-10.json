@@ -1,0 +1,224 @@
+{
+  "generated": "2026-12-10",
+  "run": "weekly",
+  "window": {
+    "from": "2026-12-04",
+    "to": "2026-12-10",
+    "note": "Started from the 12/4 pilot (the 12/7 file covered only the new SEAP/Equity activities). The run started unattended, waited for folder access, and finished after Frank allowed it.",
+    "presidents_board_updates": "None sent in the window (latest is 11/17/2026, already used).",
+    "boarddocs": "Checked 12/10 through the built-in browser: no meetings posted after 11/4/2026. The Dec 16 agenda is not public yet.",
+    "outlook": "Keyword searches 12/4–12/10: Cerritos Complete, dual enrollment, Aspen, tutor/data coach, board agenda/BoardDocs, CourseLeaf/NeoEd/Child Development Center/apprenticeship/bootcamp, managers-meeting slides (none found)."
+  },
+  "rules": "Activity-level facts only; no student names or records. Suggestions are not saved until reviewed.",
+  "suggestions": [
+    {
+      "id": "15ae0aad83f0",
+      "activity_key": "manual#31",
+      "fiscal_year": "FY27",
+      "strategy": "B.1",
+      "activity": "Develop a Health Science AA so pre-health students have a clear path into high-value health care programs and careers.",
+      "current_status": "In progress",
+      "suggested_status": "In progress",
+      "what_has_happened": "At the Aspen team meeting on 12/8/2026, Health Occupations shared a roadmap for the AS in Health Science, with early off-ramps to Community Health Worker, Public Health, Biotechnology and Medical Assistant. Students are to be switched to the new major the first week of March 2027; the anatomy prerequisite change goes through curriculum in spring, and Counseling 101B materials will be developed in spring.",
+      "confidence": "high",
+      "review_note": "Status is already In progress; this updates the 'What has happened?' text. Source is a Zoom AI meeting summary (it warns it can contain mistakes); confirm the March switchover date with the dean.",
+      "sources": [
+        {
+          "type": "meeting summary (Zoom AI notes)",
+          "title": "Aspen Unlocking Opportunity Team meeting – summary",
+          "date": "2026-12-08",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "2249e1d9a521",
+      "activity_key": "manual#30",
+      "fiscal_year": "FY27",
+      "strategy": "B.1",
+      "activity": "Use the Aspen Institute Unlocking Opportunity initiative to identify high-value programs, using local wages and transfer outcomes, and move students into them.",
+      "current_status": "In progress",
+      "suggested_status": "In progress",
+      "what_has_happened": "The Aspen Unlocking Opportunity team met on 12/8/2026 to plan spring work. The team is working toward raising the transfer rate from 31% to 45%, and bachelor's attainment rates are being added to the Aspen dashboard.",
+      "confidence": "high",
+      "review_note": "Status already In progress; text update only. Zoom AI meeting summary.",
+      "sources": [
+        {
+          "type": "meeting summary (Zoom AI notes)",
+          "title": "Aspen Unlocking Opportunity Team meeting – summary",
+          "date": "2026-12-08",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "65e24e565d7a",
+      "activity_key": "manual#32",
+      "fiscal_year": "FY27",
+      "strategy": "C.3",
+      "activity": "Build 2+2 transfer maps with four-year partners, starting with a CSULB summit, so students transfer with junior standing in their major.",
+      "current_status": "In progress",
+      "suggested_status": "In progress",
+      "what_has_happened": "As of 12/8/2026, the 22 Cal State Long Beach 2+2 maps are being replicated for Cerritos LCPs and extended to sociology, psychology, history and criminology; LCPs will give feedback on the drafts before an agreement with CSULB. The model is to be repeated with Dominguez Hills, Pomona and Fullerton next year, and a Cal State Fullerton MOU/TAG meeting is planned for February.",
+      "confidence": "high",
+      "review_note": "Status already In progress; text update only. Zoom AI meeting summary.",
+      "sources": [
+        {
+          "type": "meeting summary (Zoom AI notes)",
+          "title": "Aspen Unlocking Opportunity Team meeting – summary",
+          "date": "2026-12-08",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "0843691df589",
+      "activity_key": "manual#33",
+      "fiscal_year": "FY27",
+      "strategy": "B.1",
+      "activity": "Reduce the number of undecided students by helping them choose a high-value program and an education plan in their first year.",
+      "current_status": "In progress",
+      "suggested_status": "In progress",
+      "what_has_happened": "On 12/8/2026 the Undecided Workgroup reported on a business-process change for degree petitioners and auto-awarded students, and on the Exploration and Discovery LCP.",
+      "confidence": "medium",
+      "review_note": "Status already In progress; text update only. The summary gives few details; confirm what the business-process change is before accepting.",
+      "sources": [
+        {
+          "type": "meeting summary (Zoom AI notes)",
+          "title": "Aspen Unlocking Opportunity Team meeting – summary",
+          "date": "2026-12-08",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "4c6bec7fb667",
+      "activity_key": "manual#13",
+      "fiscal_year": "FY26",
+      "strategy": "B.4",
+      "activity": "Pay faculty who make documented course improvements based on the Instructor Insights course-success data.",
+      "current_status": "In progress",
+      "suggested_status": "In progress",
+      "what_has_happened": "The Instructor Insights dashboard course has been renamed SUCCESS. In December 2026, Spring 2026 participants are being asked to compare their earlier success rates with Fall 2026 rates, with results due to Academic Affairs by flex week (January 2027).",
+      "confidence": "high",
+      "review_note": "FY26 activity still finishing. The Spring 2027 offering (new $200 stipends) is listed separately as a new-activity candidate.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "RE: SUCCESS course update (CTX, Academic Affairs)",
+          "date": "2026-12-10",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "3045d051e9b3",
+      "activity_key": "fy27_aa_requests_sff_alignment.xlsx#5",
+      "fiscal_year": "FY27",
+      "strategy": "B.3",
+      "activity": "Publish and maintain the online catalog in CourseLeaf CAT so students see current program requirements.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "The 2026-27 catalog is published online; a CourseLeaf ticket about missing courses has been open since early December 2026, a PDF copy is posted in the meantime, and printed 2026-27 catalogs are due the week of 12/14.",
+      "confidence": "medium",
+      "review_note": "Shows the catalog is in use but not that the FY27 CourseLeaf CAT funding was spent; confirm the subscription renewal.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "RE: Course Description Down (catalog)",
+          "date": "2026-12-10",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "27e4f13e0d20",
+      "activity_key": "manual#95",
+      "fiscal_year": "FY27",
+      "strategy": "A.3",
+      "activity": "Use dual enrollment as an on-ramp: invite first-generation and credit-recovery students into college-level math or English and launch a universal dual enrollment success course.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "On 12/10/2026 the college signed Downey USD's letter of commitment for its dual enrollment grant and sent a check for Downey's credit recovery program; a cost-sharing proposal is with the district. Spring 2027 anthropology dual enrollment sections at two Downey high schools still need instructors, and adjunct interviews are set for the week of 12/14.",
+      "confidence": "low",
+      "review_note": "Possible match only: confirm that the Downey credit-recovery work is this activity (credit-recovery students into college-level math/English). If not, it may belong under A.3 dual enrollment generally.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "RE: Quick update before our 1:1 on Thursday, Dec 10 (VPAA update to the President)",
+          "date": "2026-12-10",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "Spring 2027 Dual Enrollment - ANTH 115 and ANTH 115L Schedule Updates",
+          "date": "2026-12-09",
+          "link": ""
+        }
+      ]
+    }
+  ],
+  "new_activity_candidates": [
+    {
+      "id": "4b09805d9f9a",
+      "title": "SUCCESS dashboard course, Spring 2027: $200 stipends for faculty who use course-success data to improve their courses",
+      "suggested_strategy": "B.4",
+      "amount": null,
+      "status_note": "Board item planned for the January 13, 2027 meeting. Faculty enroll by January 15 and finish by March 26, 2027. Last year's cap was 100 faculty ($20,000); the cap for 2027 is still being set.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "RE: SUCCESS course update (CTX, Academic Affairs)",
+          "date": "2026-12-10",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "928f3f8841d9",
+      "title": "Baccalaureate degree applications: Automotive Technology Management and Physical Therapist Assistant",
+      "suggested_strategy": "C.3 (confirm)",
+      "amount": null,
+      "status_note": "Both applications are due January 15, 2027, with drafts reviewed January 4–6. The PTA labor market report isn't expected until January 21, so the August 2027 cycle is the fallback. Business Education is also submitting interest in a Retail Management BA for August 2027.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "RE: Quick update before our 1:1 on Thursday, Dec 10 (VPAA update to the President)",
+          "date": "2026-12-10",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "db4aafeda1fe",
+      "title": "Workforce Pell cross-credentialing: schedule certificates in an 8–14 week format",
+      "suggested_strategy": "C.6 (confirm)",
+      "amount": null,
+      "status_note": "No program qualifies yet: a program must run in the 8–14 week format for a full year first. Next milestone: choose which programs to schedule in that format.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "RE: Quick update before our 1:1 on Thursday, Dec 10 (VPAA update to the President)",
+          "date": "2026-12-10",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "0a4b024160ea",
+      "title": "ASU Online transfer partnership (Transfer Center)",
+      "suggested_strategy": "C.3",
+      "amount": null,
+      "status_note": "ASU reported about 58 Cerritos students transferring into its online programs over the past year. The Transfer Center now leads the partnership on pathways, course transfer information and advising; a FastTrack–ASU Online partnership is on hold.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "RE: Quick update before our 1:1 on Thursday, Dec 10 (VPAA update to the President)",
+          "date": "2026-12-10",
+          "link": ""
+        }
+      ]
+    }
+  ],
+  "shared_copy": "Links to Outlook, SharePoint and other private pages removed for sharing."
+}

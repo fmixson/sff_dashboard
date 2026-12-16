@@ -1,0 +1,680 @@
+{
+  "generated": "2026-12-16",
+  "run": "managers",
+  "window": {
+    "sheets": "Read 12/16: Yvette Tafoya (answered since 12/11), Jamie Quiroz (answers from 12/11 not loaded before). Colleen McKinley, Elizabeth Riley and Sasha Leonardo: no changes since 12/11."
+  },
+  "rules": "Activity-level facts only; no student names or records. Suggestions are not saved until reviewed.",
+  "suggestions": [
+    {
+      "id": "657330e6c927",
+      "activity_key": "manual#71",
+      "fiscal_year": "FY27",
+      "strategy": "A.1",
+      "activity": "Fund student ambassadors who give campus tours, do outreach, and help students apply and enroll.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "Student ambassadors ($130,500 for 26-27 from SEAP) hired and they are providing the expected services. 22 new Student Ambassadors were hired for 2026-27 and weekly training runs through May 2027. Ambassadors gave 38 welcome tours and served 2,107 people on campus tours this fall.",
+      "confidence": "high",
+      "review_note": "Search finding approved by Yvette Tafoya in the update sheet (with her own text added).",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Yvette Tafoya update sheet",
+          "date": "2026-12-16",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – July 13, 2026",
+          "date": "2026-07-13",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – August 10, 2026",
+          "date": "2026-08-10",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – November 4, 2026",
+          "date": "2026-11-04",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "Invitation to Train the Cerritos College Student Ambassadors",
+          "date": "2026-09-11",
+          "link": ""
+        }
+      ],
+      "approved_by": "Yvette Tafoya",
+      "replaces": [
+        "suggested_updates_2026-12-07.json:4d90c0b04d44"
+      ]
+    },
+    {
+      "id": "851d37925c1a",
+      "activity_key": "manual#70",
+      "fiscal_year": "FY27",
+      "strategy": "A.2",
+      "activity": "Host Senior Preview Day for prospective high school seniors.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "Event scheduled for 04/16/2026 ($39,150 for 26-27 from SEAP).",
+      "confidence": "high",
+      "review_note": "Yvette Tafoya's own update in her update sheet. Marked 'Yes' under 'Approve this finding?' although the row had no search finding. The date she gave, 04/16/2026, has already passed; it may mean April 16, 2027. Check before accepting.",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Yvette Tafoya update sheet",
+          "date": "2026-12-16",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "7a7b5e54c74e",
+      "activity_key": "manual#99",
+      "fiscal_year": "FY27",
+      "strategy": "A.4",
+      "activity": "Remove the summer/fall reapplication barrier so students can move between summer and fall entry without a second application.",
+      "current_status": "Not started",
+      "suggested_status": "Not started",
+      "what_has_happened": "Rquires review of business process changes and implementation of technology related functions to streamline the business process changes.",
+      "confidence": "high",
+      "review_note": "Yvette Tafoya's own update in her update sheet. Marked 'Yes' under 'Approve this finding?' although the row had no search finding. Comment in the sheet: This is pending changes to the catalog rights changes (to start with fall semester instead of summer)",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Yvette Tafoya update sheet",
+          "date": "2026-12-16",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "6135850ca16f",
+      "activity_key": "manual#55",
+      "fiscal_year": "FY27",
+      "strategy": "A.6",
+      "activity": "Provide book vouchers for students who can't afford books and supplies.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "Financial Aid book vouchers ($69,600 for 26-27 from SEAP) are being provided to affinity based student groups.",
+      "confidence": "high",
+      "review_note": "Yvette Tafoya's own update in her update sheet. A search finding for this activity is still waiting in an earlier run; she did not approve it.",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Yvette Tafoya update sheet",
+          "date": "2026-12-16",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "f4e107cb6bd7",
+      "activity_key": "fy27_all_areas_ranking.xlsx#15",
+      "fiscal_year": "FY27",
+      "strategy": "B.2",
+      "activity": "Sustain a records evaluator (original funding ended) to process degree and ADT award evaluations.",
+      "current_status": "Not started",
+      "suggested_status": "Completed",
+      "what_has_happened": "Employee transitioned to SEAP budget",
+      "confidence": "high",
+      "review_note": "Yvette Tafoya's own update in her update sheet. Marked 'Yes' under 'Approve this finding?' although the row had no search finding. Comment in the sheet: Source? ('Source?' likely asks where this activity came from: the FY27 all-areas ranking.)",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Yvette Tafoya update sheet",
+          "date": "2026-12-16",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "d1c422ef4db2",
+      "activity_key": "manual#110",
+      "fiscal_year": "FY27",
+      "strategy": "B.5",
+      "activity": "Learn why students withdraw: drop surveys and outreach at 15-, 30- and 45-unit milestones to understand barriers and re-engage students.",
+      "current_status": "Not started",
+      "suggested_status": "Not started",
+      "what_has_happened": "Drop survey will be implemented after Campus Expereience launch (during Spring 2027).",
+      "confidence": "high",
+      "review_note": "Yvette Tafoya's own update in her update sheet.",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Yvette Tafoya update sheet",
+          "date": "2026-12-16",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "201145e9f2cd",
+      "activity_key": "fy26_ss_requests.xlsm#5",
+      "fiscal_year": "FY26",
+      "strategy": "A.1",
+      "activity": "Fund the outreach Program Assistant II after the position lost its categorical funding.",
+      "current_status": "Not started",
+      "suggested_status": "Completed",
+      "what_has_happened": "Approved for 2023-2024, 15% SEAP and 85% District for the position (change from Administrative Clerk to Program Assistant II).",
+      "confidence": "high",
+      "review_note": "Yvette Tafoya's own update in her update sheet.",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Yvette Tafoya update sheet",
+          "date": "2026-12-16",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "19feac64a632",
+      "activity_key": "fy26_ss_requests.xlsm#37",
+      "fiscal_year": "FY26",
+      "strategy": "A.1",
+      "activity": "Add a Financial Aid Specialist to handle packaging, disbursement and compliance work.",
+      "current_status": "Not started",
+      "suggested_status": "Completed",
+      "what_has_happened": "Not a new position, moved from categorical funds (BFAP) to District funds.",
+      "confidence": "high",
+      "review_note": "Yvette Tafoya's own update in her update sheet.",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Yvette Tafoya update sheet",
+          "date": "2026-12-16",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "5c17c4d6dcd6",
+      "activity_key": "fy26_ss_requests.xlsm#6",
+      "fiscal_year": "FY26",
+      "strategy": "A.3",
+      "activity": "Add an Admissions & Records Technician II to process growing dual enrollment.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "Employment request approved, pending hiring committee.",
+      "confidence": "high",
+      "review_note": "Yvette Tafoya's own update in her update sheet.",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Yvette Tafoya update sheet",
+          "date": "2026-12-16",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "4af8ef000c7b",
+      "activity_key": "fy26_ss_requests.xlsm#4",
+      "fiscal_year": "FY26",
+      "strategy": "A.4",
+      "activity": "Fund an Admissions & Records Technician II after the position lost its categorical funding.",
+      "current_status": "Not started",
+      "suggested_status": "Completed",
+      "what_has_happened": "",
+      "confidence": "high",
+      "review_note": "Yvette Tafoya's own update in her update sheet. Status change only; no update text given, so the current dashboard text is kept.",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Yvette Tafoya update sheet",
+          "date": "2026-12-16",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "5c60c8b6a1ec",
+      "activity_key": "fy26_ss_requests.xlsm#20",
+      "fiscal_year": "FY26",
+      "strategy": "A.5",
+      "activity": "Host Welcome Day for new and continuing students.",
+      "current_status": "Not started",
+      "suggested_status": "Cancelled",
+      "what_has_happened": "Funding not provided for the event.",
+      "confidence": "high",
+      "review_note": "Yvette Tafoya's own update in her update sheet.",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Yvette Tafoya update sheet",
+          "date": "2026-12-16",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "9411c6203ef5",
+      "activity_key": "fy26_ss_requests.xlsm#36",
+      "fiscal_year": "FY26",
+      "strategy": "B.6",
+      "activity": "Pay for Paradigm diploma and certificate printing as the number of awards grows.",
+      "current_status": "In progress",
+      "suggested_status": "Completed",
+      "what_has_happened": "Budget increased for A&R to cover the cost of printing with the third party vendor (Paradigm).",
+      "confidence": "high",
+      "review_note": "Yvette Tafoya's own update in her update sheet.",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Yvette Tafoya update sheet",
+          "date": "2026-12-16",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "b9b9245c3017",
+      "activity_key": "manual#50",
+      "fiscal_year": "FY27",
+      "strategy": "B.3",
+      "activity": "Fund adjunct counselors for appointments, drop-ins and educational plans.",
+      "current_status": "Not started",
+      "suggested_status": "Ongoing",
+      "what_has_happened": "",
+      "confidence": "high",
+      "review_note": "Jamie Quiroz's own update in his update sheet. Status change only; no update text given, so the current dashboard text is kept. A search finding for this activity is still waiting in an earlier run; he did not approve it.",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Jamie Quiroz update sheet",
+          "date": "2026-12-16",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "dc727381d985",
+      "activity_key": "manual#52",
+      "fiscal_year": "FY27",
+      "strategy": "B.3",
+      "activity": "Cover Counseling division operating costs.",
+      "current_status": "Not started",
+      "suggested_status": "Ongoing",
+      "what_has_happened": "",
+      "confidence": "high",
+      "review_note": "Jamie Quiroz's own update in his update sheet. Status change only; no update text given, so the current dashboard text is kept. A search finding for this activity is still waiting in an earlier run; he did not approve it.",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Jamie Quiroz update sheet",
+          "date": "2026-12-16",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "959b209fa65a",
+      "activity_key": "manual#53",
+      "fiscal_year": "FY27",
+      "strategy": "B.3",
+      "activity": "Fund front-desk support for check-in and scheduling in General Counseling.",
+      "current_status": "Not started",
+      "suggested_status": "Ongoing",
+      "what_has_happened": "",
+      "confidence": "high",
+      "review_note": "Jamie Quiroz's own update in his update sheet. Status change only; no update text given, so the current dashboard text is kept. A search finding for this activity is still waiting in an earlier run; he did not approve it.",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Jamie Quiroz update sheet",
+          "date": "2026-12-16",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "68235e092f11",
+      "activity_key": "manual#67",
+      "fiscal_year": "FY27",
+      "strategy": "B.3",
+      "activity": "Fund the Puente program: counseling, educational plans and support for Puente students.",
+      "current_status": "Not started",
+      "suggested_status": "Ongoing",
+      "what_has_happened": "",
+      "confidence": "high",
+      "review_note": "Jamie Quiroz's own update in his update sheet. Status change only; no update text given, so the current dashboard text is kept. A search finding for this activity is still waiting in an earlier run; he did not approve it.",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Jamie Quiroz update sheet",
+          "date": "2026-12-16",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "e05d8827bd88",
+      "activity_key": "manual#93",
+      "fiscal_year": "FY27",
+      "strategy": "B.3",
+      "activity": "Fund the Umoja program: counseling, educational plans and support for Black students.",
+      "current_status": "Not started",
+      "suggested_status": "Ongoing",
+      "what_has_happened": "",
+      "confidence": "high",
+      "review_note": "Jamie Quiroz's own update in his update sheet. Status change only; no update text given, so the current dashboard text is kept. A search finding for this activity is still waiting in an earlier run; he did not approve it.",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Jamie Quiroz update sheet",
+          "date": "2026-12-16",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "081e5fa96a45",
+      "activity_key": "manual#100",
+      "fiscal_year": "FY27",
+      "strategy": "B.3",
+      "activity": "Increase first-term completion of comprehensive student education plans so every student has an actionable academic roadmap.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "",
+      "confidence": "high",
+      "review_note": "Jamie Quiroz's own update in his update sheet. Status change only; no update text given, so the current dashboard text is kept. A search finding for this activity is still waiting in an earlier run; he did not approve it.",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Jamie Quiroz update sheet",
+          "date": "2026-12-16",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "b121df499d84",
+      "activity_key": "manual#62",
+      "fiscal_year": "FY27",
+      "strategy": "B.5",
+      "activity": "Fund counseling interns who support students in the Learning and Career Pathways.",
+      "current_status": "Not started",
+      "suggested_status": "Ongoing",
+      "what_has_happened": "",
+      "confidence": "high",
+      "review_note": "Jamie Quiroz's own update in his update sheet. Status change only; no update text given, so the current dashboard text is kept.",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Jamie Quiroz update sheet",
+          "date": "2026-12-16",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "6db0e10fea12",
+      "activity_key": "manual#92",
+      "fiscal_year": "FY27",
+      "strategy": "B.5",
+      "activity": "Run Umoja events that connect students to campus resources and community.",
+      "current_status": "Not started",
+      "suggested_status": "Ongoing",
+      "what_has_happened": "",
+      "confidence": "high",
+      "review_note": "Jamie Quiroz's own update in his update sheet. Status change only; no update text given, so the current dashboard text is kept. A search finding for this activity is still waiting in an earlier run; he did not approve it.",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Jamie Quiroz update sheet",
+          "date": "2026-12-16",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "83d8c6bd14f0",
+      "activity_key": "manual#80",
+      "fiscal_year": "FY26",
+      "strategy": "A.5",
+      "activity": "Renew the online orientation for new students.",
+      "current_status": "Not started",
+      "suggested_status": "Ongoing",
+      "what_has_happened": "",
+      "confidence": "high",
+      "review_note": "Jamie Quiroz's own update in his update sheet. Status change only; no update text given, so the current dashboard text is kept. A search finding for this activity is still waiting in an earlier run; he did not approve it.",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Jamie Quiroz update sheet",
+          "date": "2026-12-16",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "e00fd07f3032",
+      "activity_key": "fy26_ss_requests.xlsm#27",
+      "fiscal_year": "FY26",
+      "strategy": "B.2",
+      "activity": "Fund part-time counselors for the SEM and Health Occupations LCPs, including the bachelor's degree program.",
+      "current_status": "Not started",
+      "suggested_status": "Ongoing",
+      "what_has_happened": "",
+      "confidence": "high",
+      "review_note": "Jamie Quiroz's own update in his update sheet. Status change only; no update text given, so the current dashboard text is kept.",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Jamie Quiroz update sheet",
+          "date": "2026-12-16",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "7415a36e4bf4",
+      "activity_key": "fy26_ss_requests.xlsm#11",
+      "fiscal_year": "FY26",
+      "strategy": "B.3",
+      "activity": "Fund part-time counselors for appointments, drop-ins and division projects now funded by SEAP.",
+      "current_status": "Not started",
+      "suggested_status": "Ongoing",
+      "what_has_happened": "",
+      "confidence": "high",
+      "review_note": "Jamie Quiroz's own update in his update sheet. Status change only; no update text given, so the current dashboard text is kept.",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Jamie Quiroz update sheet",
+          "date": "2026-12-16",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "23f4226e1983",
+      "activity_key": "fy26_ss_requests.xlsm#25",
+      "fiscal_year": "FY26",
+      "strategy": "B.3",
+      "activity": "Fund part-time Umoja counselors to complete ed plans, teach the Umoja counseling course and support Black students.",
+      "current_status": "Not started",
+      "suggested_status": "Ongoing",
+      "what_has_happened": "Funded by SEAP in 2025-26: $93,953 (Umoja Request).",
+      "confidence": "high",
+      "review_note": "Jamie Quiroz's own update in his update sheet.",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Jamie Quiroz update sheet",
+          "date": "2026-12-16",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "33b40f1dd951",
+      "activity_key": "fy26_ss_requests.xlsm#26",
+      "fiscal_year": "FY26",
+      "strategy": "B.3",
+      "activity": "Fund part-time Puente counselors to complete ed plans and support Puente students.",
+      "current_status": "Not started",
+      "suggested_status": "Ongoing",
+      "what_has_happened": "Funded by SEAP in 2025-26: $93,953 (Puente Program).",
+      "confidence": "high",
+      "review_note": "Jamie Quiroz's own update in his update sheet.",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Jamie Quiroz update sheet",
+          "date": "2026-12-16",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "32dec9e9a486",
+      "activity_key": "fy26_ss_requests.xlsm#33",
+      "fiscal_year": "FY26",
+      "strategy": "B.3",
+      "activity": "Run Umoja programming that connects students to campus resources and community.",
+      "current_status": "Not started",
+      "suggested_status": "Ongoing",
+      "what_has_happened": "Funded by SEAP in 2025-26: $17,400 (Umoja Events).",
+      "confidence": "high",
+      "review_note": "Jamie Quiroz's own update in his update sheet.",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Jamie Quiroz update sheet",
+          "date": "2026-12-16",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "8c91b25d7c89",
+      "activity_key": "manual#49",
+      "fiscal_year": "FY26",
+      "strategy": "B.3",
+      "activity": "Fund adjunct counselors for appointments, drop-ins and educational plans.",
+      "current_status": "Not started",
+      "suggested_status": "Ongoing",
+      "what_has_happened": "",
+      "confidence": "high",
+      "review_note": "Jamie Quiroz's own update in his update sheet. Status change only; no update text given, so the current dashboard text is kept.",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Jamie Quiroz update sheet",
+          "date": "2026-12-16",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "c5dbc8e9e0c8",
+      "activity_key": "manual#51",
+      "fiscal_year": "FY26",
+      "strategy": "B.3",
+      "activity": "Cover Counseling division operating costs.",
+      "current_status": "Not started",
+      "suggested_status": "Ongoing",
+      "what_has_happened": "",
+      "confidence": "high",
+      "review_note": "Jamie Quiroz's own update in his update sheet. Status change only; no update text given, so the current dashboard text is kept. A search finding for this activity is still waiting in an earlier run; he did not approve it.",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Jamie Quiroz update sheet",
+          "date": "2026-12-16",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "326ed9b54d74",
+      "activity_key": "manual#61",
+      "fiscal_year": "FY26",
+      "strategy": "B.5",
+      "activity": "Fund counseling interns who support students in the Learning and Career Pathways.",
+      "current_status": "Not started",
+      "suggested_status": "Ongoing",
+      "what_has_happened": "",
+      "confidence": "high",
+      "review_note": "Jamie Quiroz's own update in his update sheet. Status change only; no update text given, so the current dashboard text is kept.",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Jamie Quiroz update sheet",
+          "date": "2026-12-16",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "3018d5a76db5",
+      "activity_key": "manual#66",
+      "fiscal_year": "FY26",
+      "strategy": "B.5",
+      "activity": "Run activities for a second Puente cohort.",
+      "current_status": "Not started",
+      "suggested_status": "Cancelled",
+      "what_has_happened": "",
+      "confidence": "high",
+      "review_note": "Jamie Quiroz's own update in his update sheet. Status change only; no update text given, so the current dashboard text is kept. A search finding for this activity is still waiting in an earlier run; he did not approve it.",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Jamie Quiroz update sheet",
+          "date": "2026-12-16",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "297e4edf1737",
+      "activity_key": "fy26_ss_requests.xlsm#14",
+      "fiscal_year": "FY26",
+      "strategy": "C.3",
+      "activity": "Fund counseling interns and short-term hourly staff for check-in, scheduling and front-desk help.",
+      "current_status": "Not started",
+      "suggested_status": "Ongoing",
+      "what_has_happened": "",
+      "confidence": "high",
+      "review_note": "Jamie Quiroz's own update in his update sheet. Status change only; no update text given, so the current dashboard text is kept.",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Jamie Quiroz update sheet",
+          "date": "2026-12-16",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "695ec9d07090",
+      "activity_key": "fy26_ss_requests.xlsm#29",
+      "fiscal_year": "FY26",
+      "strategy": "C.3",
+      "activity": "Fund additional short-term hourly staff for counseling check-in, scheduling and phones.",
+      "current_status": "Not started",
+      "suggested_status": "Ongoing",
+      "what_has_happened": "Funded by SEAP in 2025-26: $58,166 (Front Desk Support -General Counseling Department).",
+      "confidence": "high",
+      "review_note": "Jamie Quiroz's own update in his update sheet.",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Jamie Quiroz update sheet",
+          "date": "2026-12-16",
+          "link": ""
+        }
+      ]
+    }
+  ],
+  "new_activity_candidates": [],
+  "shared_copy": "Links to Outlook, SharePoint and other private pages removed for sharing."
+}

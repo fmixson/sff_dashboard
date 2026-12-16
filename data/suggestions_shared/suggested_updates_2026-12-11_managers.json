@@ -1,0 +1,393 @@
+{
+  "generated": "2026-12-11",
+  "run": "managers",
+  "window": {
+    "sheets": "Jamie Quiroz sheet read 12/11 (only his approved finding loaded); Colleen McKinley sheet read 12/11 (her own updates; 'not me' rows left out)",
+    "note": "manual#32 (2+2 maps) moved out of 'Approved by managers' on 12/11: owner is Michael Page (Aspen)."
+  },
+  "rules": "Activity-level facts only; no student names or records. Suggestions are not saved until reviewed.",
+  "suggestions": [
+    {
+      "id": "d2c13061505c",
+      "activity_key": "manual#97",
+      "fiscal_year": "FY27",
+      "strategy": "A.6",
+      "activity": "Increase FAFSA completion with targeted campaigns and LCP-level data on students who have not applied for financial aid.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "Financial aid application completion reached 83%, exceeding the plan's three-year goal of 80% (ACE, October 14, 2026); FAFSA submissions are at 23,702 of a 37,000 goal and Saturday FAFSA/CADAA workshops ran in October.",
+      "confidence": "high",
+      "review_note": "Approved in Jamie Quiroz's update sheet (column 'Approve this finding?' = Yes). The sheet also says he is not the right person for this row and names Yvette Tafoya and Juan Mercado.",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Jamie Quiroz update sheet",
+          "date": "2026-12-11",
+          "link": ""
+        },
+        {
+          "type": "ACE minutes",
+          "title": "ACE Committee minutes, October 14, 2026",
+          "date": "2026-10-14",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – November 4, 2026",
+          "date": "2026-11-04",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "Five Things for the Week of October 19, 2026",
+          "date": "2026-10-19",
+          "link": ""
+        }
+      ],
+      "approved_by": "Jamie Quiroz",
+      "replaces": [
+        "suggested_updates_2026-12-07.json:1e3c0d2c683d"
+      ]
+    },
+    {
+      "id": "85145d8c0a3c",
+      "activity_key": "manual#35",
+      "fiscal_year": "FY27",
+      "strategy": "A.6",
+      "activity": "Credit for Prior Learning implementation funding 2026-2028 (Chancellor's Office memo ESS 26-75)",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "The CPL workgroup continues to coordinate implementation across Academic Affairs, Admissions & Records, and faculty representatives. Current efforts focus on clarifying evaluation procedures, improving the student and faculty processes, and identifying outstanding implementation requirements.",
+      "confidence": "high",
+      "review_note": "Colleen McKinley's own update in her sheet (original layout, no approve column).",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Colleen McKinley update sheet",
+          "date": "2026-12-11",
+          "link": ""
+        }
+      ],
+      "approved_by": "Colleen McKinley",
+      "replaces": []
+    },
+    {
+      "id": "f03fd61c373a",
+      "activity_key": "manual#98",
+      "fiscal_year": "FY27",
+      "strategy": "A.6",
+      "activity": "Make zero-cost textbook sections visible, searchable and filterable in student planning tools.",
+      "current_status": "Not started",
+      "suggested_status": "Completed",
+      "what_has_happened": "The MyCerritos class search was updated in September 2026 to improve student visibility of Zero and Low Textbook Cost sections. This supports students in identifying affordable instructional-material options when selecting courses.",
+      "confidence": "high",
+      "review_note": "Colleen McKinley's own update in her sheet (original layout, no approve column).",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Colleen McKinley update sheet",
+          "date": "2026-12-11",
+          "link": ""
+        }
+      ],
+      "approved_by": "Colleen McKinley",
+      "replaces": [
+        "suggested_updates_2026-12-07.json:8988b6483f00"
+      ]
+    },
+    {
+      "id": "26d95a1ca5ea",
+      "activity_key": "manual#30",
+      "fiscal_year": "FY27",
+      "strategy": "B.1",
+      "activity": "Use the Aspen Institute Unlocking Opportunity initiative to identify high-value programs, using local wages and transfer outcomes, and move students into them.",
+      "current_status": "In progress",
+      "suggested_status": "In progress",
+      "what_has_happened": "The college is advancing three Aspen initiatives focused on health sciences pathways, bachelor's degree attainment, and reducing the number of undecided students. The Undecided Majors workgroup is examining strategies to help students select a pathway earlier, while the Bachelor's Attainment group is developing transfer maps with university partners.",
+      "confidence": "high",
+      "review_note": "Colleen McKinley's own update in her sheet (original layout, no approve column).",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Colleen McKinley update sheet",
+          "date": "2026-12-11",
+          "link": ""
+        }
+      ],
+      "approved_by": "Colleen McKinley",
+      "replaces": [
+        "suggested_updates_2026-12-10.json:2249e1d9a521"
+      ]
+    },
+    {
+      "id": "36a18d1406d1",
+      "activity_key": "fy27_aa_requests_sff_alignment.xlsx#3",
+      "fiscal_year": "FY27",
+      "strategy": "B.2",
+      "activity": "Build the annual class schedule in CourseLeaf CLSS using enrollment and completion data so students can take required courses on time.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "CourseLeaf CLSS was implemented beginning with Fall 2025 schedule development and continues to support the college's scheduling process. Academic Affairs is expanding training and refining workflows to improve schedule accuracy, coordination, and student access to courses.  The new scheduling dashboard will be used to make the schedule more student centered.",
+      "confidence": "high",
+      "review_note": "Colleen McKinley's own update in her sheet (original layout, no approve column).",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Colleen McKinley update sheet",
+          "date": "2026-12-11",
+          "link": ""
+        }
+      ],
+      "approved_by": "Colleen McKinley",
+      "replaces": []
+    },
+    {
+      "id": "57bf706a8346",
+      "activity_key": "fy27_aa_requests_sff_alignment.xlsx#17",
+      "fiscal_year": "FY27",
+      "strategy": "B.2",
+      "activity": "Use EAB tools to analyze course demand and student progress for student-centered scheduling (confirm product).",
+      "current_status": "In progress",
+      "suggested_status": "In progress",
+      "what_has_happened": "EAB Navigate is being used campus-wide to support student appointments, outreach campaigns, and progress monitoring. Additional work is needed to determine how EAB demand and progression data can be systematically incorporated into academic schedule development.",
+      "confidence": "high",
+      "review_note": "Colleen McKinley's own update in her sheet (original layout, no approve column).",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Colleen McKinley update sheet",
+          "date": "2026-12-11",
+          "link": ""
+        }
+      ],
+      "approved_by": "Colleen McKinley",
+      "replaces": []
+    },
+    {
+      "id": "1eba8bc85d8d",
+      "activity_key": "manual#101",
+      "fiscal_year": "FY27",
+      "strategy": "B.2",
+      "activity": "Coordinate schedules around student pathways: reduce conflicts among major and GE courses and use Degree Mapper demand to build the schedule.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "Program Mapping Days were held September 25, October 9, and October 23, 2026, to support alignment of academic programs and student pathways. Additional coordination is needed to integrate Degree Mapper demand information into scheduling decisions and reduce course conflicts.",
+      "confidence": "high",
+      "review_note": "Colleen McKinley's own update in her sheet (original layout, no approve column).",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Colleen McKinley update sheet",
+          "date": "2026-12-11",
+          "link": ""
+        }
+      ],
+      "approved_by": "Colleen McKinley",
+      "replaces": [
+        "suggested_updates_2026-12-07.json:8b44622a2641"
+      ]
+    },
+    {
+      "id": "9e998b00474f",
+      "activity_key": "fy27_aa_requests_sff_alignment.xlsx#4",
+      "fiscal_year": "FY27",
+      "strategy": "B.3",
+      "activity": "Manage all course and program revisions in CourseLeaf CIM so program requirements stay current and accurate.",
+      "current_status": "In progress",
+      "suggested_status": "Completed",
+      "what_has_happened": "CourseLeaf CIM was implemented in Fall 2026, replacing eLumen as the college's curriculum management system. Curriculum Committee training was held August 27, followed by faculty training opportunities to support the transition.  The next phase of CIM implementation will be to track ways in which we would like to customize the tool, which will then require a contract with LeepFrog.",
+      "confidence": "high",
+      "review_note": "Colleen McKinley's own update in her sheet (original layout, no approve column).",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Colleen McKinley update sheet",
+          "date": "2026-12-11",
+          "link": ""
+        }
+      ],
+      "approved_by": "Colleen McKinley",
+      "replaces": []
+    },
+    {
+      "id": "efc4914cbc0e",
+      "activity_key": "fy27_aa_requests_sff_alignment.xlsx#5",
+      "fiscal_year": "FY27",
+      "strategy": "B.3",
+      "activity": "Publish and maintain the online catalog in CourseLeaf CAT so students see current program requirements.",
+      "current_status": "Not started",
+      "suggested_status": "Completed",
+      "what_has_happened": "Cerritos College implemented its first online catalog through CourseLeaf CAT for the 2024-2025 academic year and has continued using the platform for subsequent catalogs. The system provides students with online access to current course descriptions and program requirements.",
+      "confidence": "high",
+      "review_note": "Colleen McKinley's own update in her sheet (original layout, no approve column).",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Colleen McKinley update sheet",
+          "date": "2026-12-11",
+          "link": ""
+        }
+      ],
+      "approved_by": "Colleen McKinley",
+      "replaces": [
+        "suggested_updates_2026-12-10.json:3045d051e9b3"
+      ]
+    },
+    {
+      "id": "2a88359f8315",
+      "activity_key": "fy27_aa_requests_sff_alignment.xlsx#7",
+      "fiscal_year": "FY27",
+      "strategy": "B.5",
+      "activity": "Build all course syllabi in Simple Syllabus using a template that meets Title 5, RSI, and accessibility standards.",
+      "current_status": "Not started",
+      "suggested_status": "Not started",
+      "what_has_happened": "Academic Affairs continues to maintain course descriptions and student learning outcomes in Simple Syllabus, including updates reflecting Fall 2026 curriculum. Development of a comprehensive standardized syllabus template addressing Title 5, regular and substantive interaction, and accessibility requirements has not yet begun.",
+      "confidence": "high",
+      "review_note": "Colleen McKinley's own update in her sheet (original layout, no approve column).",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Colleen McKinley update sheet",
+          "date": "2026-12-11",
+          "link": ""
+        }
+      ],
+      "approved_by": "Colleen McKinley",
+      "replaces": []
+    },
+    {
+      "id": "5911ebbcdbda",
+      "activity_key": "fy27_all_areas_ranking.xlsx#9",
+      "fiscal_year": "FY27",
+      "strategy": "B.5",
+      "activity": "Pay data coach stipends so LCP success teams can identify at-risk second- and third-year students and reach out to keep them enrolled.",
+      "current_status": "In progress",
+      "suggested_status": "In progress",
+      "what_has_happened": "Funding was approved for 2026-27 LCP Success Team data coach stipends, and Fall 2026 stipend agreements were distributed for signature on November 25. Data coach training and access to student-success dashboards are being coordinated to support targeted student outreach.",
+      "confidence": "high",
+      "review_note": "Colleen McKinley's own update in her sheet (original layout, no approve column).",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Colleen McKinley update sheet",
+          "date": "2026-12-11",
+          "link": ""
+        }
+      ],
+      "approved_by": "Colleen McKinley",
+      "replaces": []
+    },
+    {
+      "id": "52dc23c7c944",
+      "activity_key": "manual#105",
+      "fiscal_year": "FY27",
+      "strategy": "B.5",
+      "activity": "Promote Canvas templates for more consistent course delivery and student navigation.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "This is on the DE Coordinators' list of \"To Dos.\"  A resource request for stipends that would allow CTX workshops was not funded, so focus shifted.  The recent accessibility trainings brought this back to the forefront and I will be working with the coordinators to develop a plan.",
+      "confidence": "high",
+      "review_note": "Colleen McKinley's own update in her sheet (original layout, no approve column).",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Colleen McKinley update sheet",
+          "date": "2026-12-11",
+          "link": ""
+        }
+      ],
+      "approved_by": "Colleen McKinley",
+      "replaces": []
+    },
+    {
+      "id": "77bc7cbffe65",
+      "activity_key": "manual#32",
+      "fiscal_year": "FY27",
+      "strategy": "C.3",
+      "activity": "Build 2+2 transfer maps with four-year partners, starting with a CSULB summit, so students transfer with junior standing in their major.",
+      "current_status": "In progress",
+      "suggested_status": "In progress",
+      "what_has_happened": "The Bachelor's Attainment workgroup developed draft 2+2 transfer maps for Criminology, History, Psychology, and Sociology, which were shared for faculty and counselor review. Additional university partnerships and program mapping efforts are being pursued to expand clearly defined transfer pathways.",
+      "confidence": "high",
+      "review_note": "Frank 12/11: the 2+2 maps are part of the Aspen project and belong to Michael Page, so this is not loaded as a manager-approved update. Colleen McKinley's text is here for reference: accept it only if it fits; otherwise reject it and wait for Michael Page's update.",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Colleen McKinley update sheet",
+          "date": "2026-12-11",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "ab2de591079b",
+      "activity_key": "fy27_aa_requests_sff_alignment.xlsx#6",
+      "fiscal_year": "FY27",
+      "strategy": "D.1",
+      "activity": "Move outcomes assessment and curriculum support from eLumen to Coursedog Insights before eLumen's Nov 2026 end of life.",
+      "current_status": "In progress",
+      "suggested_status": "Completed",
+      "what_has_happened": "The SLO coordinator successfully mapped all programs in Insights and is now providing campus-wide training and working with faculty for implementation.  This year is an analysis year, so use is optional.",
+      "confidence": "high",
+      "review_note": "Colleen McKinley's own update in her sheet (original layout, no approve column).",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Colleen McKinley update sheet",
+          "date": "2026-12-11",
+          "link": ""
+        }
+      ],
+      "approved_by": "Colleen McKinley",
+      "replaces": []
+    },
+    {
+      "id": "6168b50cb2c6",
+      "activity_key": "manual#6",
+      "fiscal_year": "FY26",
+      "strategy": "B.5",
+      "activity": "Pay LCP Success Team data coaches and general faculty representatives to monitor and support students in each Learning and Career Pathway.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "Stipend requests were coordinated for LCP Success Team data coaches and general faculty representatives to support pathway-based student outreach and monitoring. Fall stipend requests were submitted, with spring requests planned as part of the annual stipend process.",
+      "confidence": "high",
+      "review_note": "Colleen McKinley's own update in her sheet (original layout, no approve column).",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Colleen McKinley update sheet",
+          "date": "2026-12-11",
+          "link": ""
+        }
+      ],
+      "approved_by": "Colleen McKinley",
+      "replaces": []
+    },
+    {
+      "id": "4a5bc47ed7c9",
+      "activity_key": "manual#63",
+      "fiscal_year": "FY26",
+      "strategy": "B.5",
+      "activity": "Support LCP Success Teams' work on KPI improvement.",
+      "current_status": "Not started",
+      "suggested_status": "In progress",
+      "what_has_happened": "The Guided Pathways Quartet meets weekly to coordinate pathway implementation and support LCP Success Team activities. During 2025-26, Success Teams conducted student outreach, transfer and career activities, and initiatives supporting persistence and completion.",
+      "confidence": "high",
+      "review_note": "Colleen McKinley's own update in her sheet (original layout, no approve column).",
+      "sources": [
+        {
+          "type": "manager update",
+          "title": "Colleen McKinley update sheet",
+          "date": "2026-12-11",
+          "link": ""
+        }
+      ],
+      "approved_by": "Colleen McKinley",
+      "replaces": [
+        "suggested_updates_2026-12-07.json:3a4e4eda2f12"
+      ]
+    }
+  ],
+  "new_activity_candidates": [],
+  "shared_copy": "Links to Outlook, SharePoint and other private pages removed for sharing."
+}

@@ -1,0 +1,1399 @@
+{
+  "generated": "2026-12-04",
+  "run": "2025-26 review",
+  "window": {
+    "sources": "President's Board Updates 7/14/2025 – 11/17/2026 (22 issues), BoardDocs 2025-26 scan (12/3), targeted Outlook searches",
+    "scope": "2025-26 (FY26) activities only"
+  },
+  "rules": "Activity-level facts only; no student names or records. Suggestions are not saved until reviewed.",
+  "suggestions": [
+    {
+      "activity_key": "fy26_ss_requests.xlsm#8",
+      "suggested_status": "Completed",
+      "confidence": "high",
+      "what_has_happened": "Student Ambassadors led campus and welcome tours and outreach all year (for example, 13 tours for 591 visitors reported in June 2026) and had weekly training sessions.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – June 15, 2026",
+          "date": "2026-06-16",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – May 20, 2026",
+          "date": "2026-05-20",
+          "link": ""
+        }
+      ],
+      "review_note": "",
+      "fiscal_year": "FY26",
+      "strategy": "A.1",
+      "activity": "Fund student ambassadors who give campus tours, do outreach, and help students apply and enroll.",
+      "current_status": "In progress",
+      "id": "568f40d2a3ea"
+    },
+    {
+      "activity_key": "fy26_aa_requests.xlsm#37",
+      "suggested_status": "Completed",
+      "confidence": "high",
+      "what_has_happened": "Cohort 12 recruitment launched Oct 1, 2025 with multi-language family information nights. The CCPP postcard promoting the Info Nights was mailed to homes in ABCUSD, BUSD, DUSD and NLMUSD; Cohort 12 drew 2,247 admission applications and 1,248 CCPP applications (spring 2026).",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – September 17, 2025",
+          "date": "2025-09-17",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – April 6, 2026",
+          "date": "2026-04-06",
+          "link": ""
+        }
+      ],
+      "review_note": "",
+      "fiscal_year": "FY26",
+      "strategy": "A.1",
+      "activity": "Host Cerritos Complete information nights and mail postcards to raise awareness and applications.",
+      "current_status": "Not started",
+      "id": "ea2e04dd4ad7"
+    },
+    {
+      "activity_key": "fy26_ss_requests.xlsm#19",
+      "suggested_status": "Completed",
+      "confidence": "high",
+      "what_has_happened": "The 27th annual Senior Preview Day was held April 17, 2026, promoted to K-12 and community partners; Financial Aid ran workshops and tabling at the event.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – April 20, 2026",
+          "date": "2026-04-20",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – May 20, 2026",
+          "date": "2026-05-20",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – June 15, 2026",
+          "date": "2026-06-16",
+          "link": ""
+        }
+      ],
+      "review_note": "",
+      "fiscal_year": "FY26",
+      "strategy": "A.2",
+      "activity": "Host Senior Preview Day for more than 1,500 prospective students.",
+      "current_status": "Not started",
+      "id": "295a8ce6ced6"
+    },
+    {
+      "activity_key": "fy26_aa_requests.xlsm#36",
+      "suggested_status": "Completed",
+      "confidence": "high",
+      "what_has_happened": "DualEnroll.com was implemented in summer 2025: 1,543 Summer 2025 enrollments and 904 Fall 2025 enrollments (as of mid-September) were processed through it.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – September 2, 2025",
+          "date": "2025-09-03",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – September 17, 2025",
+          "date": "2025-09-17",
+          "link": ""
+        }
+      ],
+      "review_note": "",
+      "fiscal_year": "FY26",
+      "strategy": "A.3",
+      "activity": "Use DualEnroll.com to process dual enrollment applications faster and track their status.",
+      "current_status": "Not started",
+      "id": "995ff7810a50"
+    },
+    {
+      "activity_key": "fy26_aa_requests.xlsm#33",
+      "suggested_status": "Completed",
+      "confidence": "medium",
+      "what_has_happened": "Dual enrollment processing kept pace with growth: 4,110 completed enrollments in 180 sections in Spring 2026, with on-site procedural training for high school counseling teams.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – July 14, 2025",
+          "date": "2025-07-14",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – April 6, 2026",
+          "date": "2026-04-06",
+          "link": ""
+        }
+      ],
+      "review_note": "Shows the processing happened; the short-term hourly staff funding isn't named.",
+      "fiscal_year": "FY26",
+      "strategy": "A.3",
+      "activity": "Fund short-term hourly staff and materials to process dual enrollment applications and support high school partners.",
+      "current_status": "Not started",
+      "id": "aae6b46b904e"
+    },
+    {
+      "activity_key": "manual#1",
+      "suggested_status": "In progress",
+      "confidence": "high",
+      "what_has_happened": "Target of more than 200 dual enrollment sections not yet reached: 180 sections in Spring 2026, 192 in Summer 2026, and 199 CCAP/Partnership sections scheduled for Spring 2027.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – April 6, 2026",
+          "date": "2026-04-06",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – September 18, 2026 (sent 9/24)",
+          "date": "2026-09-24",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – October 20, 2026",
+          "date": "2026-10-21",
+          "link": ""
+        }
+      ],
+      "review_note": "This is a target, not a task. Mark Completed once a term passes 200.",
+      "fiscal_year": "FY26",
+      "strategy": "A.3",
+      "activity": "The Number of Dual Enrollment sections will be greater than 200.",
+      "current_status": "Not started",
+      "id": "9a104597782a"
+    },
+    {
+      "activity_key": "fy26_aa_requests.xlsm#43",
+      "suggested_status": "Completed",
+      "confidence": "medium",
+      "what_has_happened": "The Board approved $2,000 dual enrollment faculty stipends (Title V MADE) for Universal/9th-grade dual enrollment curriculum support on Nov 5, 2025 and May 20, 2026.",
+      "sources": [
+        {
+          "type": "boarddocs",
+          "title": "11/5/2025 and 5/20/2026 – dual enrollment faculty stipends",
+          "date": "2026-05-20",
+          "link": "https://go.boarddocs.com/ca/cerritos/Board.nsf/Public"
+        }
+      ],
+      "review_note": "Evidence is board approval of the stipends.",
+      "fiscal_year": "FY26",
+      "strategy": "A.3",
+      "activity": "Fund a faculty liaison to coordinate dual enrollment instruction with K-12 partners and mentor new dual enrollment faculty.",
+      "current_status": "Not started",
+      "id": "c0fc8dec92b0"
+    },
+    {
+      "activity_key": "manual#20",
+      "suggested_status": "Completed",
+      "confidence": "medium",
+      "what_has_happened": "The Board approved the Early College Program liaison for both semesters ($7,500 on Nov 5, 2025 and $7,500 on May 20, 2026).",
+      "sources": [
+        {
+          "type": "boarddocs",
+          "title": "11/5/2025 item 2.10 and 5/20/2026 item 4.07",
+          "date": "2026-05-20",
+          "link": "https://go.boarddocs.com/ca/cerritos/Board.nsf/Public"
+        }
+      ],
+      "review_note": "Evidence is board approval of the stipends.",
+      "fiscal_year": "FY26",
+      "strategy": "A.3",
+      "activity": "Fund an Early College Program liaison to coordinate early college with partner high schools.",
+      "current_status": "Not started",
+      "id": "6d299429310f"
+    },
+    {
+      "activity_key": "fy26_aa_requests.xlsm#30",
+      "suggested_status": "Completed",
+      "confidence": "medium",
+      "what_has_happened": "Cerritos Complete served 1,737 first-year (Cohort 11) and 780 second-year students in Fall 2025; 623 of 640 second-year students (97%) enrolled for Spring 2026.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – September 17, 2025",
+          "date": "2025-09-17",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – April 6, 2026",
+          "date": "2026-04-06",
+          "link": ""
+        }
+      ],
+      "review_note": "Fee payments themselves are only reported for Summer 2026 (2,251 students, $216,679).",
+      "fiscal_year": "FY26",
+      "strategy": "A.6",
+      "activity": "Pay enrollment fees for full-time Cerritos Complete students (AB19).",
+      "current_status": "Not started",
+      "id": "062e402167e9"
+    },
+    {
+      "activity_key": "fy26_ss_requests.xlsm#38",
+      "suggested_status": "Completed",
+      "confidence": "high",
+      "what_has_happened": "The Falcon's Nest provided $40,484 in book and supply vouchers for fall 2025 (as of Sept 8), with more than 700 students linked to it for support.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – September 17, 2025",
+          "date": "2025-09-17",
+          "link": ""
+        }
+      ],
+      "review_note": "",
+      "fiscal_year": "FY26",
+      "strategy": "A.6",
+      "activity": "Provide book vouchers for students who can't afford books and supplies.",
+      "current_status": "Not started",
+      "id": "f49bbe3abc7f"
+    },
+    {
+      "activity_key": "fy26_ss_requests.xlsm#42",
+      "suggested_status": "Completed",
+      "confidence": "medium",
+      "what_has_happened": "Emergency aid went out all year: $13,164 in Falcon's Nest emergency aid grants for fall 2025 (as of Sept 8) and $10,600 in NextUp emergency grants for utilities, rent and transportation (Nov 2025).",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – September 17, 2025",
+          "date": "2025-09-17",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – November 17, 2025",
+          "date": "2025-11-17",
+          "link": ""
+        }
+      ],
+      "review_note": "The share for undocumented students isn't shown.",
+      "fiscal_year": "FY26",
+      "strategy": "A.6",
+      "activity": "Provide emergency grants for students facing financial hardship, including undocumented students.",
+      "current_status": "Not started",
+      "id": "0b292e6dfed1"
+    },
+    {
+      "activity_key": "manual#4",
+      "suggested_status": "Completed",
+      "confidence": "medium",
+      "what_has_happened": "Phase II OER stipends were approved Feb 18 and May 20, 2026; the Zero Textbook Cost program was presented to the Board Feb 18, 2026; ZTC/LTC icons were added to MyCerritos class search.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "CORRECTION: Board Recap | February 18, 2026",
+          "date": "2026-02-19",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – February 25, 2026",
+          "date": "2026-02-25",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – September 8, 2026",
+          "date": "2026-09-08",
+          "link": ""
+        }
+      ],
+      "review_note": "Currently In progress (accepted from the 2026-27 search). Marking it Completed closes out the 2025-26 grant work.",
+      "fiscal_year": "FY26",
+      "strategy": "A.6",
+      "activity": "Pay faculty to develop open educational resources (OER) that expand zero-textbook-cost (ZTC) pathways (Phase II).",
+      "current_status": "In progress",
+      "id": "671c96669588"
+    },
+    {
+      "activity_key": "manual#5",
+      "suggested_status": "Completed",
+      "confidence": "medium",
+      "what_has_happened": "ZTC degree work is visible in Liberal Arts: a ZTC AA-T in English, and Communication Studies newly added to the ZTC pathway list; the ZTC program was presented to the Board Feb 18, 2026.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "Draft PPT for Managers Meeting – Liberal Arts update 12/8/26",
+          "date": "2026-12-03",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "CORRECTION: Board Recap | February 18, 2026",
+          "date": "2026-02-19",
+          "link": ""
+        }
+      ],
+      "review_note": "Slides are a draft for the Dec 8 managers meeting.",
+      "fiscal_year": "FY26",
+      "strategy": "A.6",
+      "activity": "Pay faculty stipends to build the Zero Textbook Cost (ZTC) degree program.",
+      "current_status": "Not started",
+      "id": "346ab168d854"
+    },
+    {
+      "activity_key": "fy26_aa_requests.xlsm#8",
+      "suggested_status": "Completed",
+      "confidence": "high",
+      "what_has_happened": "CourseLeaf CIM was implemented during 2025-26 to replace eLumen (Feb 2026) and launched in August 2026, with Curriculum Committee training Aug 27.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – February 25, 2026",
+          "date": "2026-02-25",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – September 8, 2026",
+          "date": "2026-09-08",
+          "link": ""
+        }
+      ],
+      "review_note": "",
+      "fiscal_year": "FY26",
+      "strategy": "B.3",
+      "activity": "Implement CourseLeaf CIM so more departments regularly update their curriculum through periodic review.",
+      "current_status": "Not started",
+      "id": "7093a2df8eb1"
+    },
+    {
+      "activity_key": "fy26_aa_requests.xlsm#3",
+      "suggested_status": "Completed",
+      "confidence": "medium",
+      "what_has_happened": "The 2026-27 catalog was developed in spring 2026 and launched for collaboration with Student Services at the end of April 2026.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – February 25, 2026",
+          "date": "2026-02-25",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – April 20, 2026",
+          "date": "2026-04-20",
+          "link": ""
+        }
+      ],
+      "review_note": "",
+      "fiscal_year": "FY26",
+      "strategy": "B.3",
+      "activity": "Publish and maintain the online catalog in CourseLeaf CAT, increasing its accuracy and currency so students see current program requirements.",
+      "current_status": "Not started",
+      "id": "fccafed400d2"
+    },
+    {
+      "activity_key": "manual#23",
+      "suggested_status": "Completed",
+      "confidence": "high",
+      "what_has_happened": "Eleven classes with new Common Course Numbers take effect Fall 2026 (April 2026 update); the first CCN courses were active in Fall 2025.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – April 20, 2026",
+          "date": "2026-04-20",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – September 17, 2025",
+          "date": "2025-09-17",
+          "link": ""
+        }
+      ],
+      "review_note": "",
+      "fiscal_year": "FY26",
+      "strategy": "B.3",
+      "activity": "Pay faculty to submit courses for Common Course Numbering (CCN) Phase II.",
+      "current_status": "Not started",
+      "id": "19897db222a3"
+    },
+    {
+      "activity_key": "fy26_ss_requests.xlsm#32",
+      "suggested_status": "Completed",
+      "confidence": "medium",
+      "what_has_happened": "Puente programming ran during the year, including a Puente Mentorship Event (spring 2026) and the Excelencia Grad Expo (June 2026).",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – March 9, 2026",
+          "date": "2026-03-09",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – June 15, 2026",
+          "date": "2026-06-16",
+          "link": ""
+        }
+      ],
+      "review_note": "",
+      "fiscal_year": "FY26",
+      "strategy": "B.3",
+      "activity": "Run Puente programming that connects students to campus resources and community.",
+      "current_status": "Not started",
+      "id": "27088c4d29aa"
+    },
+    {
+      "activity_key": "manual#17",
+      "suggested_status": "Completed",
+      "confidence": "high",
+      "what_has_happened": "The summer 2025 Math Bootcamp started the first week of August 2025 with 92 students in in-person Statistics and Precalculus sessions (with Adult Education); all Spring 2026 precalculus, statistics and chemistry students got texts and emails about SEM bootcamps.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – August 6, 2025",
+          "date": "2025-08-06",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – April 6, 2026",
+          "date": "2026-04-06",
+          "link": ""
+        }
+      ],
+      "review_note": "",
+      "fiscal_year": "FY26",
+      "strategy": "B.4",
+      "activity": "Run math bootcamps and build math Canvas shells and prep courses so students succeed in transfer-level math (AB 1705).",
+      "current_status": "Not started",
+      "id": "c379233438a0"
+    },
+    {
+      "activity_key": "manual#21",
+      "suggested_status": "Completed",
+      "confidence": "medium",
+      "what_has_happened": "The January 2026 training for part-time faculty working with embedded tutors was held; the Board ratified the $800 in stipends Feb 18, 2026.",
+      "sources": [
+        {
+          "type": "boarddocs",
+          "title": "2/18/2026 item 3.03 – embedded tutor training (January 2026)",
+          "date": "2026-02-18",
+          "link": "https://go.boarddocs.com/ca/cerritos/Board.nsf/Public"
+        }
+      ],
+      "review_note": "",
+      "fiscal_year": "FY26",
+      "strategy": "B.4",
+      "activity": "Train part-time faculty to work with embedded tutors in their classes.",
+      "current_status": "Not started",
+      "id": "5bbf2e6c5d62"
+    },
+    {
+      "activity_key": "manual#13",
+      "suggested_status": "In progress",
+      "confidence": "low",
+      "what_has_happened": "The Board approved $20,000 for faculty who make documented course improvements using Instructor Insights (Apr 15, 2026); the dashboard is in use and is being renamed SUCCESS (Oct 2026).",
+      "sources": [
+        {
+          "type": "boarddocs",
+          "title": "4/15/2026 item 4.02 – Instructor Insights stipends",
+          "date": "2026-04-15",
+          "link": "https://go.boarddocs.com/ca/cerritos/Board.nsf/Public"
+        }
+      ],
+      "review_note": "No evidence yet that stipends were paid.",
+      "fiscal_year": "FY26",
+      "strategy": "B.4",
+      "activity": "Pay faculty who make documented course improvements based on the Instructor Insights course-success data.",
+      "current_status": "Not started",
+      "id": "9aeb5c066862"
+    },
+    {
+      "activity_key": "manual#12",
+      "suggested_status": "In progress",
+      "confidence": "high",
+      "what_has_happened": "TRIO Student Support Services was awarded 9/25/2025: $272,364 a year, about $1.3M over five years (through 9/24/2030). The interim grant report was submitted 4/9/2026, and a TRIO manager classification was created.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "RE: Kathy's Workload (FY2026 grant pipeline report, rev. 10/19/26)",
+          "date": "2026-11-30",
+          "link": ""
+        },
+        {
+          "type": "boarddocs",
+          "title": "11/5/2025 item 4.07 and 1/21/2026 item 7.06 – TRIO Manager",
+          "date": "2026-01-21",
+          "link": "https://go.boarddocs.com/ca/cerritos/Board.nsf/Public"
+        }
+      ],
+      "review_note": "Multi-year grant, so it stays In progress.",
+      "fiscal_year": "FY26",
+      "strategy": "B.5",
+      "activity": "Launch the new federal TRIO Student Support Services program for first-generation, low-income students and students with disabilities.",
+      "current_status": "Not started",
+      "id": "f879d4850d1f"
+    },
+    {
+      "activity_key": "fy26_aa_requests.xlsm#41",
+      "suggested_status": "Completed",
+      "confidence": "medium",
+      "what_has_happened": "Cerritos Complete counselors and success coaches gave education plans to 288 Bellflower High School seniors Feb 17–18, 2026.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – March 9, 2026",
+          "date": "2026-03-09",
+          "link": ""
+        }
+      ],
+      "review_note": "Doesn't show how many coaches were hired.",
+      "fiscal_year": "FY26",
+      "strategy": "B.5",
+      "activity": "Hire four Cerritos Complete success coaches to guide students and keep them in the program.",
+      "current_status": "Not started",
+      "id": "300e568bd8de"
+    },
+    {
+      "activity_key": "fy26_ss_requests.xlsm#9",
+      "suggested_status": "Completed",
+      "confidence": "medium",
+      "what_has_happened": "The Veterans Resource Center ran programming and enrollment support all year (texts, emails and calls to students using VA benefits; a family night June 2, 2026).",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – June 1, 2026",
+          "date": "2026-06-01",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – July 30, 2026",
+          "date": "2026-07-30",
+          "link": ""
+        }
+      ],
+      "review_note": "The program facilitator position isn't named.",
+      "fiscal_year": "FY26",
+      "strategy": "B.5",
+      "activity": "Cover the district share of the Veterans Resource Center program facilitator.",
+      "current_status": "Not started",
+      "id": "7eed357f5f2a"
+    },
+    {
+      "activity_key": "fy26_aa_requests.xlsm#7",
+      "suggested_status": "Completed",
+      "confidence": "high",
+      "what_has_happened": "CidiLabs DesignPLUS is in use: the DE team ran a DesignPLUS Summer School for faculty (June 2026).",
+      "sources": [
+        {
+          "type": "email",
+          "title": "DesignPLUS Summer School: Recording and Resources (DE team)",
+          "date": "2026-06-29",
+          "link": ""
+        }
+      ],
+      "review_note": "",
+      "fiscal_year": "FY26",
+      "strategy": "B.5",
+      "activity": "Provide CidiLabs tools (DesignPLUS, UDOIT, ReadyGo) so online courses are well designed and accessible.",
+      "current_status": "Not started",
+      "id": "06db53be9dd9"
+    },
+    {
+      "activity_key": "fy26_aa_requests.xlsm#6",
+      "suggested_status": "Completed",
+      "confidence": "medium",
+      "what_has_happened": "Pronto is in use: Financial Aid ran LCP collaboration messaging campaigns using Pronto (March 2026).",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – March 23, 2026",
+          "date": "2026-03-23",
+          "link": ""
+        }
+      ],
+      "review_note": "",
+      "fiscal_year": "FY26",
+      "strategy": "B.5",
+      "activity": "Provide Pronto so instructors can message students in Canvas and LCP teams can text their students.",
+      "current_status": "Not started",
+      "id": "94d62bb3e58f"
+    },
+    {
+      "activity_key": "fy26_aa_requests.xlsm#5",
+      "suggested_status": "Completed",
+      "confidence": "high",
+      "what_has_happened": "Simple Syllabus launched campus-wide in Fall 2025, with a tutorial website of guides and videos for faculty.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – August 6, 2025",
+          "date": "2025-08-06",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – September 2, 2025",
+          "date": "2025-09-03",
+          "link": ""
+        }
+      ],
+      "review_note": "",
+      "fiscal_year": "FY26",
+      "strategy": "B.5",
+      "activity": "Build course syllabi in Simple Syllabus from a common template that meets compliance and accessibility standards.",
+      "current_status": "Not started",
+      "id": "40a04cd06733"
+    },
+    {
+      "activity_key": "fy26_aa_requests.xlsm#9",
+      "suggested_status": "Completed",
+      "confidence": "medium",
+      "what_has_happened": "Hypothesis is the college's social annotation tool in Canvas; faculty are using it (May 2026), and the DE lead shared Canvas/Hypothesis tips in Sept 2026.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "Fw: AI Literacy Course Pack from Hypothesis (\"the tool we use for social annotation\")",
+          "date": "2026-05-04",
+          "link": ""
+        }
+      ],
+      "review_note": "",
+      "fiscal_year": "FY26",
+      "strategy": "B.5",
+      "activity": "Provide Hypothesis social annotation in Canvas so students read and discuss course texts together.",
+      "current_status": "Not started",
+      "id": "78f48ca453da"
+    },
+    {
+      "activity_key": "fy26_aa_requests.xlsm#10",
+      "suggested_status": "Completed",
+      "confidence": "high",
+      "what_has_happened": "The district maintains a Respondus LockDown Browser subscription (deans' discussion, July 2026).",
+      "sources": [
+        {
+          "type": "email",
+          "title": "FW: Proctorio (deans discussion; district maintains a Respondus LockDown subscription)",
+          "date": "2026-07-24",
+          "link": ""
+        }
+      ],
+      "review_note": "",
+      "fiscal_year": "FY26",
+      "strategy": "B.5",
+      "activity": "Provide Respondus LockDown Browser for secure online exams.",
+      "current_status": "Not started",
+      "id": "e66d8ab16a02"
+    },
+    {
+      "activity_key": "manual#25",
+      "suggested_status": "Completed",
+      "confidence": "medium",
+      "what_has_happened": "The Board approved a $6,600 faculty stipend for Arete Program tutoring and mentorship in Fall 2025 and Spring 2026 (Nov 5, 2025).",
+      "sources": [
+        {
+          "type": "email",
+          "title": "Board Recap | November 5, 2025",
+          "date": "2025-11-06",
+          "link": ""
+        }
+      ],
+      "review_note": "Evidence is board approval.",
+      "fiscal_year": "FY26",
+      "strategy": "B.5",
+      "activity": "Provide tutoring and mentoring through the Arete Program.",
+      "current_status": "Not started",
+      "id": "688869b4dea7"
+    },
+    {
+      "activity_key": "manual#16",
+      "suggested_status": "Completed",
+      "confidence": "high",
+      "what_has_happened": "A new faculty cohort held a four-day Pedagogy of Real Talk institute with Dr. Paul Hernandez (Aug 2025); 10 faculty joined a multi-year community of practice (Title V).",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – August 6, 2025",
+          "date": "2025-08-06",
+          "link": ""
+        }
+      ],
+      "review_note": "",
+      "fiscal_year": "FY26",
+      "strategy": "B.7",
+      "activity": "Run the Pedagogy of Real Talk (PRT) Faculty Institute.",
+      "current_status": "Not started",
+      "id": "486d615c1298"
+    },
+    {
+      "activity_key": "fy26_approvals.py#2",
+      "suggested_status": "Completed",
+      "confidence": "medium",
+      "what_has_happened": "AI professional development took place: a Nursing faculty workshop on Generative AI in Healthcare Education (spring 2026) and CTE AI training stipends approved May 20, 2026 ($3,500).",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – March 9, 2026",
+          "date": "2026-03-09",
+          "link": ""
+        },
+        {
+          "type": "boarddocs",
+          "title": "5/20/2026 – CTE AI training stipends",
+          "date": "2026-05-20",
+          "link": "https://go.boarddocs.com/ca/cerritos/Board.nsf/Public"
+        }
+      ],
+      "review_note": "Currently In progress.",
+      "fiscal_year": "FY26",
+      "strategy": "B.7",
+      "activity": "Offer AI-related professional development for faculty.",
+      "current_status": "In progress",
+      "id": "bc221736c8a1"
+    },
+    {
+      "activity_key": "manual#28",
+      "suggested_status": "Completed",
+      "confidence": "high",
+      "what_has_happened": "The PIH Health MOU was approved Apr 15, 2026; the new nursing cohort includes students selected for the PIH-10 program, and PIH Health received the Distinguished Employer Award (summer 2026).",
+      "sources": [
+        {
+          "type": "boarddocs",
+          "title": "4/15/2026 item 5.05 – PIH Health MOU",
+          "date": "2026-04-15",
+          "link": "https://go.boarddocs.com/ca/cerritos/Board.nsf/Public"
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – July 30, 2026",
+          "date": "2026-07-30",
+          "link": ""
+        }
+      ],
+      "review_note": "",
+      "fiscal_year": "FY26",
+      "strategy": "C.1",
+      "activity": "Partner with PIH Health, which provides a full-time nursing instructor to help meet the need for registered nurses.",
+      "current_status": "Not started",
+      "id": "bd4288e9ae97"
+    },
+    {
+      "activity_key": "fy26_ss_requests.xlsm#10",
+      "suggested_status": "Completed",
+      "confidence": "medium",
+      "what_has_happened": "The Transfer Center served 419 students in January 2026 through counseling appointments and transfer application workshops.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – February 11, 2026",
+          "date": "2026-02-11",
+          "link": ""
+        }
+      ],
+      "review_note": "Counselor funding isn't shown.",
+      "fiscal_year": "FY26",
+      "strategy": "C.3",
+      "activity": "Fund part-time Transfer Center counselors to keep current counseling hours.",
+      "current_status": "Not started",
+      "id": "d2ba57c10eaa"
+    },
+    {
+      "activity_key": "fy26_ss_requests.xlsm#31",
+      "suggested_status": "Completed",
+      "confidence": "high",
+      "what_has_happened": "Transfer events ran both semesters: the fall University Fair (Sept 17, 2025; 49 universities), the spring University Fair (30+ universities, 225+ students), and transfer application workshops.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – November 17, 2025",
+          "date": "2025-11-17",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – February 11, 2026",
+          "date": "2026-02-11",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – April 6, 2026",
+          "date": "2026-04-06",
+          "link": ""
+        }
+      ],
+      "review_note": "",
+      "fiscal_year": "FY26",
+      "strategy": "C.3",
+      "activity": "Run transfer workshops and application events through the Transfer Center.",
+      "current_status": "Not started",
+      "id": "1d47bec0e90c"
+    },
+    {
+      "activity_key": "manual#19",
+      "suggested_status": "Completed",
+      "confidence": "high",
+      "what_has_happened": "Teacher TRAC Mentor Program: 16 new students began in spring 2026, joining 27 continuing students; the SERVE and mentor programs were recognized at a May 2026 event.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – April 6, 2026",
+          "date": "2026-04-06",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – May 20, 2026",
+          "date": "2026-05-20",
+          "link": ""
+        }
+      ],
+      "review_note": "",
+      "fiscal_year": "FY26",
+      "strategy": "C.6",
+      "activity": "Grow the Teacher TRAC education pathway: mentor program, SERVE coordinator, faculty inquiry groups, K-12 collaboration and special education course development.",
+      "current_status": "Not started",
+      "id": "47c14fd553d2"
+    },
+    {
+      "activity_key": "manual#26",
+      "suggested_status": "Completed",
+      "confidence": "high",
+      "what_has_happened": "Faculty and students traveled to Detroit for the Battery Workforce Challenge Winter Workshop, teamed with Cal State LA (spring 2026).",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – April 6, 2026",
+          "date": "2026-04-06",
+          "link": ""
+        }
+      ],
+      "review_note": "",
+      "fiscal_year": "FY26",
+      "strategy": "C.6",
+      "activity": "Run the Battery Workforce Challenge with faculty and student stipends.",
+      "current_status": "Not started",
+      "id": "97eeecd41c1c"
+    },
+    {
+      "activity_key": "fy26_approvals.py#6",
+      "suggested_status": "Completed",
+      "confidence": "high",
+      "what_has_happened": "The Public Relations director attended the NCMPR national conference (March 18–20, 2026), where the team won a national Silver Paragon Award for the dual enrollment/Cerritos Complete campaign.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – April 6, 2026",
+          "date": "2026-04-06",
+          "link": ""
+        }
+      ],
+      "review_note": "",
+      "fiscal_year": "FY26",
+      "strategy": "D.2",
+      "activity": "Public Relations staff professional development.",
+      "current_status": "Not started",
+      "id": "40289fea520a"
+    },
+    {
+      "activity_key": "manual#8",
+      "suggested_status": "In progress",
+      "confidence": "high",
+      "what_has_happened": "The lease revenue bond resolution was adopted Feb 18, 2026, and the Student Housing Project bid was released in fall 2026.",
+      "sources": [
+        {
+          "type": "boarddocs",
+          "title": "2/18/2026 item 7.07 – Resolution 26-0218C",
+          "date": "2026-02-18",
+          "link": "https://go.boarddocs.com/ca/cerritos/Board.nsf/Public"
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – October 20, 2026",
+          "date": "2026-10-21",
+          "link": ""
+        }
+      ],
+      "review_note": "",
+      "fiscal_year": "FY26",
+      "strategy": "D.4",
+      "activity": "Finance construction of the Cerritos College student housing project through the statewide lease revenue bond program.",
+      "current_status": "Not started",
+      "id": "dbe322eb9807"
+    },
+    {
+      "activity_key": "fy26_ss_requests.xlsm#39",
+      "suggested_status": "In progress",
+      "confidence": "medium",
+      "what_has_happened": "Recruitment and interviews for short-term ASW and LCSW positions were continuing in July 2026.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – July 13, 2026",
+          "date": "2026-07-13",
+          "link": ""
+        }
+      ],
+      "review_note": "Not yet clear whether the case manager and LCSWs were hired.",
+      "fiscal_year": "FY26",
+      "strategy": "D.4",
+      "activity": "Hire a short-term case manager and two LCSWs to meet growing mental health demand.",
+      "current_status": "Not started",
+      "id": "ba4161e10339"
+    },
+    {
+      "activity_key": "manual#14",
+      "suggested_status": "Completed",
+      "confidence": "medium",
+      "what_has_happened": "The student transit pass is running: Student Life received 311 Metro GoPass requests for Summer 2026 (as of July 13).",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – July 30, 2026",
+          "date": "2026-07-30",
+          "link": ""
+        }
+      ],
+      "review_note": "The figure is for Summer 2026; nothing on 2025-26 use was found.",
+      "fiscal_year": "FY26",
+      "strategy": "D.4",
+      "activity": "Provide students free transit through the LA Metro Fareless System Initiative (student transit pass).",
+      "current_status": "Not started",
+      "id": "5bbd98b8e930"
+    },
+    {
+      "activity_key": "manual#15",
+      "suggested_status": "Completed",
+      "confidence": "high",
+      "what_has_happened": "The Falcon's Nest launched Fresh Success for CTE students receiving CalFresh (Feb 2026), planned to grow to 100 students by September 2026.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – February 11, 2026",
+          "date": "2026-02-11",
+          "link": ""
+        }
+      ],
+      "review_note": "",
+      "fiscal_year": "FY26",
+      "strategy": "D.4",
+      "activity": "Offer Fresh Success (CalFresh Employment and Training) services so low-income students gain job skills.",
+      "current_status": "Not started",
+      "id": "cae1043be012"
+    },
+    {
+      "activity_key": "fy26_approvals.py#5",
+      "suggested_status": "Completed",
+      "confidence": "medium",
+      "what_has_happened": "Government relations work produced a 2026 state legislative package; AB 2466, AB 2136 and AB 1636 were heard in April 2026.",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – February 25, 2026",
+          "date": "2026-02-25",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – April 20, 2026",
+          "date": "2026-04-20",
+          "link": ""
+        }
+      ],
+      "review_note": "",
+      "fiscal_year": "FY26",
+      "strategy": "D.5",
+      "activity": "Establish a government relations budget to pursue state and federal funding.",
+      "current_status": "Not started",
+      "id": "b9a2ebedeb68"
+    },
+    {
+      "activity_key": "fy26_aa_requests.xlsm#149",
+      "suggested_status": "Completed",
+      "confidence": "high",
+      "what_has_happened": "The Chemistry Department acquired a Bruker 80 MHz NMR spectrometer with an automated sample changer (reported Sept 2026).",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – September 18, 2026 (sent 9/24)",
+          "date": "2026-09-24",
+          "link": ""
+        }
+      ],
+      "review_note": "The request was for a 100 MHz model; an 80 MHz unit was bought.",
+      "fiscal_year": "FY26",
+      "strategy": "D.6",
+      "activity": "Buy a 100 MHz NMR spectrometer so chemistry students learn research techniques.",
+      "current_status": "Not started",
+      "id": "bd7efecccc94"
+    },
+    {
+      "activity_key": "fy26_approvals.py#3",
+      "suggested_status": "Completed",
+      "confidence": "high",
+      "what_has_happened": "The HSS simulator space is in use: the simulation computer in SS 220 was wired to the next-door lectern (Feb 2026), and the new VirTra Use-of-Force Simulator was showcased in SS 221 (July 2026).",
+      "sources": [
+        {
+          "type": "email",
+          "title": "President's Board Update – February 11, 2026",
+          "date": "2026-02-11",
+          "link": ""
+        },
+        {
+          "type": "email",
+          "title": "President's Board Update – July 13, 2026",
+          "date": "2026-07-13",
+          "link": ""
+        }
+      ],
+      "review_note": "",
+      "fiscal_year": "FY26",
+      "strategy": "D.6",
+      "activity": "Prepare the HSS simulator space: setup, training, and furniture.",
+      "current_status": "Not started",
+      "id": "100a09dbae5b"
+    }
+  ],
+  "new_activity_candidates": [],
+  "no_evidence_found": [
+    {
+      "activity_key": "fy26_ss_requests.xlsm#37",
+      "strategy": "A.1",
+      "activity": "Add a Financial Aid Specialist to handle packaging, disbursement and compliance work.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "fy26_ss_requests.xlsm#5",
+      "strategy": "A.1",
+      "activity": "Fund the outreach Program Assistant II after the position lost its categorical funding.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "fy26_aa_requests.xlsm#34",
+      "strategy": "A.2",
+      "activity": "Pay Cerritos Complete high school liaisons to attend weekly program and partnership meetings (AB19).",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "fy26_ss_requests.xlsm#6",
+      "strategy": "A.3",
+      "activity": "Add an Admissions & Records Technician II to process growing dual enrollment.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "fy26_ss_requests.xlsm#18",
+      "strategy": "A.4",
+      "activity": "Hire a noncredit program facilitator for onboarding and state reporting in noncredit programs.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "fy26_ss_requests.xlsm#4",
+      "strategy": "A.4",
+      "activity": "Fund an Admissions & Records Technician II after the position lost its categorical funding.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "fy26_ss_requests.xlsm#16",
+      "strategy": "A.5",
+      "activity": "Backfill a full-time Career Services counselor so appointment levels stay the same.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "fy26_ss_requests.xlsm#20",
+      "strategy": "A.5",
+      "activity": "Host Welcome Day for new and continuing students.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "fy26_aa_requests.xlsm#31",
+      "strategy": "A.6",
+      "activity": "Pay enrollment fees for part-time Cerritos Complete students (Vintage).",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "fy26_aa_requests.xlsm#32",
+      "strategy": "A.6",
+      "activity": "Pay student activity and ASCC fees for Cerritos Complete students (AB19).",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "fy26_ss_requests.xlsm#27",
+      "strategy": "B.2",
+      "activity": "Fund part-time counselors for the SEM and Health Occupations LCPs, including the bachelor's degree program.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "fy26_ss_requests.xlsm#13",
+      "strategy": "B.2",
+      "activity": "Hire a full-time GED/credit recovery faculty member for noncredit programs.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "fy26_ss_requests.xlsm#11",
+      "strategy": "B.3",
+      "activity": "Fund part-time counselors for appointments, drop-ins and division projects now funded by SEAP.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "fy26_ss_requests.xlsm#26",
+      "strategy": "B.3",
+      "activity": "Fund part-time Puente counselors to complete ed plans and support Puente students.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "fy26_ss_requests.xlsm#25",
+      "strategy": "B.3",
+      "activity": "Fund part-time Umoja counselors to complete ed plans, teach the Umoja counseling course and support Black students.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "fy26_ss_requests.xlsm#33",
+      "strategy": "B.3",
+      "activity": "Run Umoja programming that connects students to campus resources and community.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "manual#18",
+      "strategy": "B.4",
+      "activity": "Support students in transfer-level English and statistics (AB 1705): Grammarly pilot, composition workshops, supplemental resources, a 9-week English best-practices guide, an adjunct academy, statistics tutoring training and course coaching.",
+      "current_status": "In progress"
+    },
+    {
+      "activity_key": "fy26_aa_requests.xlsm#146",
+      "strategy": "B.4",
+      "activity": "Buy a class set of iPads, pencils and a cart so CHEM 100 students can collect lab data in the cloud.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "fy26_aa_requests.xlsm#147",
+      "strategy": "B.4",
+      "activity": "Buy rock and mineral sets for online and hybrid earth science (ESCI) labs.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "fy26_aa_requests.xlsm#145",
+      "strategy": "B.4",
+      "activity": "Provide take-home lab kits so CHEM 100 students can complete the online lab without buying supplies.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "manual#6",
+      "strategy": "B.5",
+      "activity": "Pay LCP Success Team data coaches and general faculty representatives to monitor and support students in each Learning and Career Pathway.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "manual#10",
+      "strategy": "B.5",
+      "activity": "Use the Chancellor's Office Nursing Programs Enrollment and Retention Grant to enroll and keep more nursing students.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "fy26_ss_requests.xlsm#7",
+      "strategy": "B.5",
+      "activity": "Keep Deaf/Hard of Hearing mentors and tutors who give DHH students direct language support.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "fy26_ss_requests.xlsm#15",
+      "strategy": "B.5",
+      "activity": "Hire a part-time licensed mental health counselor for LGBTQ+ students.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "fy26_ss_requests.xlsm#12",
+      "strategy": "B.5",
+      "activity": "Provide Otter.ai notetaking licenses for at least 500 students with disabilities.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "manual#22",
+      "strategy": "B.5",
+      "activity": "Support Learning Communities with a faculty inquiry group and stipends for faculty teaching in them.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "fy26_ss_requests.xlsm#36",
+      "strategy": "B.6",
+      "activity": "Pay for Paradigm diploma and certificate printing as the number of awards grows.",
+      "current_status": "In progress"
+    },
+    {
+      "activity_key": "fy26_ss_requests.xlsm#24",
+      "strategy": "B.7",
+      "activity": "Send counselors to professional development on supporting students on academic probation and on transfer updates.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "fy26_ss_requests.xlsm#35",
+      "strategy": "B.7",
+      "activity": "Fund counseling faculty professional development (conferences and workshops on teaching and student development).",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "manual#9",
+      "strategy": "C.1",
+      "activity": "Use 2025-26 Strong Workforce Program regional funds to strengthen CTE programs and career pathways.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "manual#29",
+      "strategy": "C.1",
+      "activity": "Contract a Career Pathways Specialist (CRM Consulting) for the Strong Workforce regional project.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "manual#11",
+      "strategy": "C.1",
+      "activity": "Use the Song Brown grant to support the Associate Degree Nursing (RN) program.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "fy26_aa_requests.xlsm#24",
+      "strategy": "C.1",
+      "activity": "Maintain student access to Lexis Advance, Clio and other legal software required for the paralegal program.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "fy26_ss_requests.xlsm#14",
+      "strategy": "C.3",
+      "activity": "Fund counseling interns and short-term hourly staff for check-in, scheduling and front-desk help.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "fy26_ss_requests.xlsm#29",
+      "strategy": "C.3",
+      "activity": "Fund additional short-term hourly staff for counseling check-in, scheduling and phones.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "manual#27",
+      "strategy": "C.4",
+      "activity": "Carry out the CSU Dominguez Hills sub-award partnership.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "fy26_ss_requests.xlsm#30",
+      "strategy": "C.5",
+      "activity": "Fill the vacant Career Technician position in Career Services.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "fy26_ss_requests.xlsm#28",
+      "strategy": "C.5",
+      "activity": "Increase the Career Services short-term hourly budget for front-desk and appointment support.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "fy26_ss_requests.xlsm#21",
+      "strategy": "C.6",
+      "activity": "Hire an apprenticeship program director to oversee the growing apprenticeship program.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "fy26_ss_requests.xlsm#43",
+      "strategy": "D.2",
+      "activity": "Hire an administrative clerk for the Equity Center front desk.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "manual#24",
+      "strategy": "D.2",
+      "activity": "Pay faculty who complete Peer Online Course Review (POCR) so online courses meet quality standards.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "fy26_ss_requests.xlsm#23",
+      "strategy": "D.2",
+      "activity": "Increase the adjunct counselor budget to restore about 150 counseling appointment hours.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "manual#7",
+      "strategy": "D.4",
+      "activity": "Run the Homeless and Housing Insecurity Pilot (HHIP) with Jovenes, Inc. to house students facing homelessness.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "fy26_ss_requests.xlsm#40",
+      "strategy": "D.4",
+      "activity": "Hire an assistant manager for Mental Health Services.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "fy26_ss_requests.xlsm#17",
+      "strategy": "D.4",
+      "activity": "Hire a student conduct and grievances coordinator for the higher volume that comes with student housing.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "fy26_ss_requests.xlsm#41",
+      "strategy": "D.4",
+      "activity": "Provide free drug testing devices and education, as AB 1524 requires.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "fy26_approvals.py#4",
+      "strategy": "D.6",
+      "activity": "Cover annual software and systems maintenance increases.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "fy26_aa_requests.xlsm#161",
+      "strategy": "D.6",
+      "activity": "Maintain the woodworking (WMT) dust collection system so the equipment can run safely.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "fy26_ss_requests.xlsm#34",
+      "strategy": "D.6",
+      "activity": "Cover counseling software: OnBase transcript review, Advantage orientation and SARS.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "fy26_aa_requests.xlsm#63",
+      "strategy": "D.6",
+      "activity": "Replace doors on current lockers to allow individual storage for each student.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "fy26_aa_requests.xlsm#143",
+      "strategy": "D.6",
+      "activity": "Buy 16 traveling microscopes for Physics 203.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "fy26_aa_requests.xlsm#133",
+      "strategy": "D.6",
+      "activity": "Purchase a class set of the Norton Anthology of American Literature, volumes 1 and 2, for English 230A and English 230B.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "fy26_aa_requests.xlsm#160",
+      "strategy": "D.6",
+      "activity": "Replace the heavy, unsafe door on the Automotive steam bay.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "fy26_aa_requests.xlsm#144",
+      "strategy": "D.6",
+      "activity": "Buy a ballistic pendulum for 100-level physics labs.",
+      "current_status": "Not started"
+    },
+    {
+      "activity_key": "fy26_aa_requests.xlsm#142",
+      "strategy": "D.6",
+      "activity": "Buy a brain model, polypropylene pans and autoclavable tube racks for biology labs.",
+      "current_status": "Not started"
+    }
+  ],
+  "shared_copy": "Links to Outlook, SharePoint and other private pages removed for sharing."
+}

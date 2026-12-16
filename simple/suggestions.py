@@ -28,7 +28,10 @@ pick = c1.selectbox("Search run", names, format_func=lambda n: n.replace("sugges
                     help="The newest run is shown first. Older runs stay here until every suggestion is decided.")
 who_ = c2.text_input("Your name *", value=st.session_state.get("who", ""), key="sg_who",
                      help="Saved with every decision.")
-d = SG.load(C.SUGGESTIONS_DIR / pick)
+d = SG.load(next(f for f in all_files if f.name == pick))
+if SG.using_shared_copy():
+    st.info("This is the shared copy of the suggestions. Links to email and SharePoint are removed, and decisions "
+            "made here aren't kept: suggestions are reviewed in SFF at a Glance on Frank's computer.", icon="ℹ️")
 sug, new, done = SG.pending(d)
 
 strat = D.strategies(common.matrix())
