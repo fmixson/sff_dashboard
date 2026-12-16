@@ -41,6 +41,53 @@ st.caption(f"Run of {d.get('generated', '?')} · searched: " + "; ".join(f"{k}: 
            + f" · {len(sug)} updates and {len(new)} possible new activities still to review"
            + (f" · {len(done)} decided across all runs" if done else ""))
 
+def need_name() -> str | None:
+    if not who_.strip():
+        st.error("Please type your name at the top of the page first.")
+        return None
+    st.session_state["who"] = who_.strip()
+    return who_.strip()
+
+
+# Findings a manager already approved in their update sheet ("Approve this finding?" = Yes) go straight on the
+# dashboard under the manager's name: one button uploads them all.
+mgr = [s for s in sug if s.get("approved_by")]
+sug = [s for s in sug if not s.get("approved_by")]
+
+if mgr:
+    T.band(f"Approved by managers ({len(mgr)})",
+           "Each manager approved these search findings in their update sheet. Uploading saves the status and the "
+           "“What has happened?” text to each activity under the manager's name.")
+    rows = []
+    for s in mgr:
+        r = by_key.get(s["activity_key"])
+        rows.append({"Manager": s["approved_by"], "Strategy": s.get("strategy"),
+                     "Activity": (r or {}).get("activity", s.get("activity")),
+                     "Status now": (r or {}).get("activity_status", "—"), "New status": s["suggested_status"],
+                     "What has happened?": s.get("what_has_happened", "")})
+    st.dataframe(pd.DataFrame(rows), hide_index=True, width="stretch")
+    if st.button(f"Put all {len(mgr)} on the dashboard", type="primary", key="sg_mgr_all") and (name := need_name()):
+        done_n = 0
+        for s in mgr:
+            r = by_key.get(s["activity_key"])
+            if r is None:
+                continue
+            by = f"{s['approved_by']} (manager sheet, uploaded by {name})"
+            rating = r.get("result_rating") if r.get("result_rating") in D.RESULT_RATINGS else None
+            D.append_activity_status(pd.DataFrame([{"activity_key": r["activity_key"], "status": s["suggested_status"],
+                                                    "outcome": s.get("what_has_happened", ""),
+                                                    "expected_result": F.txt(r.get("expected_result")),
+                                                    "result_rating": rating}]), by)
+            D.record_suggestion_decision(s["id"], d["_file"], r["activity_key"], "Accepted", s["suggested_status"], by)
+            for old in s.get("replaces", []):   # the original search suggestion(s) in earlier runs
+                fname, _, oid = str(old).rpartition(":")
+                if oid not in done:
+                    D.record_suggestion_decision(oid, fname, r["activity_key"], "Accepted", s["suggested_status"], by)
+            done_n += 1
+        st.session_state["flash"] = f"Saved {done_n} manager-approved updates."
+        st.rerun()
+    st.write("")
+
 confs = st.segmented_control("Show", ["high", "medium", "low"], selection_mode="multi", default=["high", "medium", "low"],
                              format_func=lambda c: f"{c.title()} confidence", key="sg_conf")
 sug = [s for s in sug if s.get("confidence") in (confs or [])]
@@ -62,14 +109,6 @@ def sources_md(srcs) -> str:
         out.append(f"<li><a href='{html.escape(link)}' target='_blank'>{title}</a> · {date}</li>" if link
                    else f"<li>{title} · {date}</li>")
     return "<ul style='margin:0.2rem 0 0.4rem 1.1rem;padding:0;font-size:0.85rem'>" + "".join(out) + "</ul>"
-
-
-def need_name() -> str | None:
-    if not who_.strip():
-        st.error("Please type your name at the top of the page first.")
-        return None
-    st.session_state["who"] = who_.strip()
-    return who_.strip()
 
 
 # ------------------------------------------------------------------ suggested status updates
@@ -106,6 +145,7 @@ for s in sug:
         saved = F.txt(r.get("outcome")).strip()
         with st.form(f"sg_{s['id']}"):
             status = st.radio("How is it going?", D.ACTIVITY_STATUSES, horizontal=True, key=f"sgs_{s['id']}",
+                              help=D.STATUS_HELP,
                               index=D.ACTIVITY_STATUSES.index(s["suggested_status"])
                               if s["suggested_status"] in D.ACTIVITY_STATUSES else 1)
             if saved:

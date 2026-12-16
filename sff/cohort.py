@@ -154,10 +154,19 @@ def kpi_rules(df: pd.DataFrame) -> dict[str, tuple[float, pd.Series, pd.Series]]
     cte = df["CompletedUnits_CTE_ay1_cteall"].notna()
     awards = df["Awards_all"] if "Awards_all" in df else pd.Series(None, index=df.index, dtype=object)
     cat = awards.map(completion_category)
-    completed_award = cat.isin(["Degree", "Certificate (no degree)", "GE certification only"])
+    completed_award = cat.isin(["Degree", "Certificate (no degree)", "GE certification only"])   # any award, ever
     u60 = _starts(df["CompletedUnits_DA60_current"], "Passed") if "CompletedUnits_DA60_current" in df \
         else _num(df.get("CompletedUnits_DA_end_of_ay5", 0)) >= 60
-    completer = completed_award | u60
+    # Completion counts only awards and 60+ units earned AFTER the cohort's first term (F. Mixson, 12/8/2026:
+    # dual-enrollment awards don't count; same rule as the Cohort KPI Dashboard since 12/2/2026). IERPG's
+    # time_grad / time_c60_daunits give the year (2, 3, ...) in which it happened, blank when it came earlier.
+    # The "no award yet" cards (ENR-NOAWD, U45-ACT-NOAWD) still use completed_award: any award at all.
+    timed_award, cat_t, u60_t = completed_award, cat, u60
+    if "time_grad" in df and "time_c60_daunits" in df:
+        timed_award = completed_award & pd.to_numeric(df["time_grad"], errors="coerce").notna()
+        cat_t = cat.where(timed_award)
+        u60_t = u60 & pd.to_numeric(df["time_c60_daunits"], errors="coerce").notna()
+    completer = timed_award | u60_t
     return {
         "A-K1": (1.0, _starts(df["EdPlan_ay1"], "Has CSEP"), allrows),
         "A-K2": (0.2, _num(df["AttemptedUnits_DA_in_f1"]) >= 15, allrows),
@@ -184,11 +193,11 @@ def kpi_rules(df: pd.DataFrame) -> dict[str, tuple[float, pd.Series, pd.Series]]
         # completers so far: degree OR certificate OR GE certification OR 60+ DA units (see COMPLETION_CATEGORIES)
         "CMP-TD": (0.0, completer, allrows),
         # how they completed (mutually exclusive; they add up to CMP-TD) + ADT earners
-        "CMP-DEG": (0.0, cat.eq("Degree"), allrows),
-        "CMP-CERT": (0.0, cat.eq("Certificate (no degree)"), allrows),
-        "CMP-U60": (0.0, u60 & ~completed_award, allrows),
-        "CMP-GE": (0.0, cat.eq("GE certification only"), allrows),
-        "CMP-ADT": (0.0, awards.map(lambda v: any(award_type(t).endswith("(AA-T/AS-T)") for t in _award_tokens(v))), allrows),
+        "CMP-DEG": (0.0, cat_t.eq("Degree"), allrows),
+        "CMP-CERT": (0.0, cat_t.eq("Certificate (no degree)"), allrows),
+        "CMP-U60": (0.0, u60_t & ~timed_award, allrows),
+        "CMP-GE": (0.0, cat_t.eq("GE certification only"), allrows),
+        "CMP-ADT": (0.0, timed_award & awards.map(lambda v: any(award_type(t).endswith("(AA-T/AS-T)") for t in _award_tokens(v))), allrows),
         # taking classes in the academic year now under way (summer/fall onward), as of the file date
         "ENR-NOW": (0.0, _enrolled_now(df), allrows),
         # the same students, minus those who have already earned a degree, a certificate or a GE certification

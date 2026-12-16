@@ -5,7 +5,7 @@ import streamlit as st
 
 from sff import config as C, data as D
 
-STATUS_ICON = {"Not started": "○", "In progress": "◐", "Completed": "●", "Not funded": "–", "Cancelled": "✕"}
+STATUS_ICON = {"Not started": "○", "In progress": "◐", "Ongoing": "↻", "Completed": "●", "Not funded": "–", "Cancelled": "✕"}
 ROLL_FUNDING = "Ongoing (continued from the prior year)"
 
 
@@ -65,7 +65,7 @@ def edit_form(r: dict, labels: dict, fk: str = "upd"):
         if manual:
             new_cost = st.number_input("Cost ($)", min_value=0.0, step=500.0, key=f"{k}_c",
                                        value=float(r["cost"]) if pd.notna(r["cost"]) else None)
-        status = st.radio("How is it going?", D.ACTIVITY_STATUSES, horizontal=True, key=f"{k}_st",
+        status = st.radio("How is it going?", D.ACTIVITY_STATUSES, horizontal=True, key=f"{k}_st", help=D.STATUS_HELP,
                           index=D.ACTIVITY_STATUSES.index(r["activity_status"])
                           if r["activity_status"] in D.ACTIVITY_STATUSES else 0)
         outcome = st.text_area("What has happened?", value=txt(r.get("outcome")), height=90, key=f"{k}_o")

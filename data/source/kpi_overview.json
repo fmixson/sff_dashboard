@@ -1,7 +1,7 @@
 {
   "copied_from": "aggregate_snapshot.json",
-  "data_as_of": "2026-11-30",
-  "generated_at": "2026-12-03T08:57:36",
+  "data_as_of": "2026-12-11",
+  "generated_at": "2026-12-15T12:47:31",
   "cohorts": [
     {
       "cohort": "Fall 2024",
@@ -13,7 +13,7 @@
     },
     {
       "cohort": "Fall 2026",
-      "n_students": 3777
+      "n_students": 3795
     }
   ],
   "rows": [
@@ -25,7 +25,7 @@
       "values": {
         "Fall 2024": 87.7,
         "Fall 2025": 87.2,
-        "Fall 2026": 82.1
+        "Fall 2026": 82.9
       },
       "targets": {
         "Fall 2024": 80.0,
@@ -39,9 +39,9 @@
       "note": "Ever attempted, as of this data pull -- Transfer/Degree-Seeking students",
       "goal": 85.0,
       "values": {
-        "Fall 2024": 85.9,
-        "Fall 2025": 87.3,
-        "Fall 2026": 81.5
+        "Fall 2024": 86.0,
+        "Fall 2025": 87.4,
+        "Fall 2026": 81.9
       },
       "targets": {
         "Fall 2024": 85.0,
@@ -55,9 +55,9 @@
       "note": "Ever completed, as of this data pull -- Transfer/Degree-Seeking students",
       "goal": 70.0,
       "values": {
-        "Fall 2024": 61.5,
-        "Fall 2025": 58.5,
-        "Fall 2026": 12.7
+        "Fall 2024": 61.6,
+        "Fall 2025": 58.8,
+        "Fall 2026": 14.9
       },
       "targets": {
         "Fall 2024": 70.0,
@@ -72,8 +72,8 @@
       "goal": 70.0,
       "values": {
         "Fall 2024": 77.0,
-        "Fall 2025": 74.9,
-        "Fall 2026": 65.1
+        "Fall 2025": 75.0,
+        "Fall 2026": 65.6
       },
       "targets": {
         "Fall 2024": 70.0,
@@ -89,7 +89,7 @@
       "values": {
         "Fall 2024": 46.2,
         "Fall 2025": 38.3,
-        "Fall 2026": 4.0
+        "Fall 2026": 4.3
       },
       "targets": {
         "Fall 2024": 55.0,
@@ -103,7 +103,7 @@
       "note": "9+ CTE units, CTE Certificate students, AY2*",
       "goal": 20.0,
       "values": {
-        "Fall 2024": 19.3,
+        "Fall 2024": 19.4,
         "Fall 2025": 27.2,
         "Fall 2026": 42.8
       },
@@ -119,9 +119,9 @@
       "note": "9+ CTE units, CTE Certificate students, AY2*",
       "goal": 20.0,
       "values": {
-        "Fall 2024": 15.4,
+        "Fall 2024": 15.5,
         "Fall 2025": 13.1,
-        "Fall 2026": 3.7
+        "Fall 2026": 3.6
       },
       "targets": {
         "Fall 2024": 20.0,

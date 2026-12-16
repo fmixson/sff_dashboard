@@ -65,7 +65,8 @@ if q.strip():
 else:
     st.markdown(f"In **{FY_LABEL.get(fy, fy)}**{(' for **' + _scope + '**') if _scope else ''} there are **{len(a):,} activities** "
                 f"(**${a['cost'].sum() / 1e6:,.1f} million**) across **{n_with} of {len(strat)} strategies**: "
-                f"**{int((a['activity_status'] == 'Completed').sum()):,} completed** and "
+                f"**{int((a['activity_status'] == 'Completed').sum()):,} completed**, "
+                f"**{int((a['activity_status'] == 'Ongoing').sum()):,} ongoing** and "
                 f"**{int((a['activity_status'] == 'In progress').sum()):,} in progress**.")
 
 
@@ -290,6 +291,7 @@ for tab, (lever, lever_name) in zip(tabs, C.LEVERS.items()):
         n_s = la.loc[la["strategy"].isin(ls["code"]), "strategy"].nunique()
         done = int((la["activity_status"] == "Completed").sum())
         prog = int((la["activity_status"] == "In progress").sum())
+        ongo = int((la["activity_status"] == "Ongoing").sum())
         t1, t2, t3, t4, t5 = st.columns(5)
         t1.markdown(T.tile("Strategies with activities", f"{n_s} of {len(ls)}",
                            f"{FY_LABEL.get(fy, fy)}{(' · ' + _scope) if _scope else ''}",
@@ -299,10 +301,11 @@ for tab, (lever, lever_name) in zip(tabs, C.LEVERS.items()):
         t3.markdown(T.tile("Funding", f"${_f / 1e6:,.2f}M" if _f >= 1e6 else f"${_f:,.0f}",
                            f"${_f:,.0f} where an amount is recorded"),
                     unsafe_allow_html=True)
-        t4.markdown(T.tile("Completed", f"{done:,}", f"of {len(la):,} activities",
-                           T.GREEN if la.shape[0] and done == len(la) else T.NAVY,
-                           "Activities marked Completed."), unsafe_allow_html=True)
-        t5.markdown(T.tile("In progress", f"{prog:,}", f"{len(la) - done - prog:,} not started or other",
+        t4.markdown(T.tile("Completed or ongoing", f"{done + ongo:,}", f"{done:,} completed · {ongo:,} ongoing",
+                           T.GREEN if la.shape[0] and done + ongo == len(la) else T.NAVY,
+                           "In place: Completed (one-time work that is finished) plus Ongoing "
+                           "(fully in place and running this year)."), unsafe_allow_html=True)
+        t5.markdown(T.tile("In progress", f"{prog:,}", f"{len(la) - done - ongo - prog:,} not started or other",
                            T.NAVY, "Activities marked In progress. The rest are Not started, Not funded or Cancelled."),
                     unsafe_allow_html=True)
         st.write("")
@@ -318,4 +321,5 @@ if not other.empty:
 
 st.divider()
 st.caption("Activities are funded resource requests plus work added directly by areas. Status: ○ not started · "
-           "◐ in progress · ● completed. Every update is saved with the person's name and the time.")
+           "◐ in progress (started, not fully in place) · ↻ ongoing (fully in place and running this year) · "
+           "● completed (one-time work finished). Every update is saved with the person's name and the time.")

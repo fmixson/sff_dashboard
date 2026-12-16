@@ -9,6 +9,10 @@ File format (one file per run):
                       "suggested_status", "what_has_happened", "confidence": "high|medium|low", "review_note",
                       "sources": [{"type", "title", "date", "link"}]}],
      "new_activity_candidates": [{"id", "title", "suggested_strategy", "amount", "status_note", "sources": [...]}]}
+
+A suggestion may also carry "approved_by" (the manager who chose "Yes" under "Approve this finding?" in their update
+sheet) and "replaces" (["<run file>:<suggestion id>", ...], the search suggestion it came from). Approved suggestions are
+listed together on the page and saved in one click under the manager's name; the replaced ones are marked decided.
 """
 from __future__ import annotations
 

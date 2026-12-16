@@ -94,6 +94,7 @@ def report_frames() -> dict[str, pd.DataFrame]:
             "Working – rating": m_get(s.code, "Effectiveness", "rating"),
             f"{fy} activities": int(c["activities"]) if c is not None else 0,
             f"{fy} completed": int(c["completed"]) if c is not None else 0,
+            f"{fy} ongoing": int(c["ongoing"]) if c is not None else 0,
             f"{fy} with expected result": int(c["with_expected"]) if c is not None else 0,
             f"{fy} results rated": int(c["rated"]) if c is not None else 0,
             f"{fy} met expected": int(c["met"]) if c is not None else 0,

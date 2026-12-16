@@ -295,7 +295,12 @@ def latest_measures(mr: pd.DataFrame) -> pd.DataFrame:
 
 
 # ============================================================ activity status
-ACTIVITY_STATUSES = ["Not started", "In progress", "Completed", "Not funded", "Cancelled"]
+ACTIVITY_STATUSES = ["Not started", "In progress", "Ongoing", "Completed", "Not funded", "Cancelled"]
+# Ongoing = fully in place and running this year (recurring work such as a program or service);
+# Completed = one-time work that is finished. Both count as "in place".
+STATUS_HELP = ("Not started: no work yet. In progress: started but not fully in place. "
+               "Ongoing: fully in place and running this year (recurring programs and services). "
+               "Completed: one-time work that is finished. Not funded / Cancelled: will not happen.")
 RESULT_RATINGS = ["Met", "Partially met", "Not met", "Too early to tell"]   # result vs. expected result
 RATED = ["Met", "Partially met", "Not met"]
 
@@ -551,7 +556,7 @@ def with_activity_status(req: pd.DataFrame, status: pd.DataFrame) -> pd.DataFram
 def activity_completion(req_with_status: pd.DataFrame) -> pd.DataFrame:
     """Per strategy, activities only (approved requests + activities added directly), excluding ones marked
     Not funded / Cancelled:
-      activities, completed, in_progress, pct_completed       -- is it happening?
+      activities, completed, in_progress, ongoing, pct_completed  -- is it happening?
       with_expected   activities that have an expected result written
       rated, met, partly_met, not_met, pct_met                -- did activities produce what was expected?
                       (pct_met = Met / rated; Too early to tell and blanks are not rated)
@@ -566,6 +571,7 @@ def activity_completion(req_with_status: pd.DataFrame) -> pd.DataFrame:
         activities=("activity_status", "size"),
         completed=("activity_status", lambda s: (s == "Completed").sum()),
         in_progress=("activity_status", lambda s: (s == "In progress").sum()),
+        ongoing=("activity_status", lambda s: (s == "Ongoing").sum()),
         with_expected=("_has_exp", "sum"),
         rated=("result_rating", lambda s: s.isin(RATED).sum()),
         met=("result_rating", lambda s: (s == "Met").sum()),

@@ -155,7 +155,7 @@ def activity_status_editor(acts: pd.DataFrame, key: str, show_strategy: bool = F
 def _activity_form(acts: pd.DataFrame, key: str, who: str):
     """Pick one activity, see it in full, and update its four fields with ordinary inputs."""
     acts = acts.reset_index(drop=True)
-    icon = {"Completed": "✔", "In progress": "◐", "Not started": "○", "Not funded": "–", "Cancelled": "✕"}
+    icon = {"Completed": "✔", "In progress": "◐", "Ongoing": "↻", "Not started": "○", "Not funded": "–", "Cancelled": "✕"}
     txt = lambda v: "" if v is None or (isinstance(v, float) and pd.isna(v)) else str(v)
     label = {r.activity_key: f"{icon.get(r.activity_status, '○')} {txt(r.strategy) or '—'} · "
                              f"{txt(r.division) or r.area} · {txt(r.activity)[:110]}{'…' if len(txt(r.activity)) > 110 else ''}"
