@@ -19,3 +19,8 @@ __pycache__/
 .venv/
 venv/
 .idea/
+
+# --- Laptop copies made by tools/neon_sync.py ---
+data/backups/
+data/.neon_live
+data/neon_sync.log

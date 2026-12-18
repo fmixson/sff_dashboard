@@ -14,7 +14,7 @@ import sys  # noqa: E402
 
 # Streamlit reloads page files when they change, but not always the shared code they import (sff\, views\common.py).
 # Reload any of those whose file changed since it was loaded, so updated files work without restarting the app.
-_SHARED = ["sff.config", "sff.activity_edits", "sff.cohort", "sff.etl", "sff.data", "sff.suggestions", "sff.charts",
+_SHARED = ["sff.config", "sff.db", "sff.activity_edits", "sff.cohort", "sff.etl", "sff.data", "sff.suggestions", "sff.charts",
            "sff.report", "views.common"]
 for _name in _SHARED:
     _m = sys.modules.get(_name)
@@ -26,16 +26,19 @@ for _name in _SHARED:
         importlib.reload(_m)
         _m._src_mtime = _t
 
-from simple import theme  # noqa: E402
+from simple import auth, theme  # noqa: E402
 
 theme.inject_css()
+_user = auth.current_user()   # who is signed in (online) and what they may change
 
 pages = st.navigation({
     "Progress": [st.Page("simple/progress.py", title="How our students are doing", icon="🎓", default=True)],
     "The plan": [st.Page("simple/plan.py", title="What we're doing about it", icon="🧭"),
                  st.Page("simple/manage.py", title="Update activities", icon="✏️"),
                  st.Page("simple/suggestions.py", title="Suggested updates", icon="📥")],
+    **({"Admin": [st.Page("simple/users.py", title="Users", icon="👥")]} if _user["role"] == "admin" else {}),
 })
 st.sidebar.title("Cerritos College")
 st.sidebar.caption("Students First Framework  \nSFF at a Glance")
+auth.sidebar()
 pages.run()

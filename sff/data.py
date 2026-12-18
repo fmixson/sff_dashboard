@@ -1,16 +1,15 @@
-"""Data access layer: reads/writes data/sff.db (SQLite). No Streamlit imports.
+"""Data access layer: reads/writes data/sff.db (SQLite) on the laptop, or Neon (PostgreSQL) in the online app.
+No Streamlit imports here; the connection (and which database) is in sff/db.py.
 
-The pages only call these functions. Moving to a server database later
-(PostgreSQL, SQL Server) means changing `_connect()` and nothing else.
+The pages only call these functions.
 """
 from __future__ import annotations
 
-import sqlite3
 from datetime import datetime
 
 import pandas as pd
 
-from . import config as C
+from . import config as C, db
 
 
 # Tables people write to from the app. Created if missing; NEVER dropped by build_db.
@@ -54,28 +53,23 @@ CREATE TABLE IF NOT EXISTS suggestion_decisions (       -- what was done with ea
 CREATE TABLE IF NOT EXISTS kpi_targets (
     id INTEGER PRIMARY KEY AUTOINCREMENT, timestamp TEXT NOT NULL, kpi_code TEXT NOT NULL,
     target REAL NOT NULL, target_year TEXT, set_by TEXT);
+CREATE TABLE IF NOT EXISTS app_users (                    -- who may sign in to the online app, and what they may do
+    email TEXT PRIMARY KEY, name TEXT NOT NULL,
+    role TEXT NOT NULL,                                      -- admin | vp | viewer
+    area TEXT, added TEXT);                                  -- a VP's area (config.AREAS)
+CREATE TABLE IF NOT EXISTS suggestion_files (             -- the weekly search's files, uploaded by tools/neon_sync.py
+    name TEXT PRIMARY KEY, generated TEXT, content TEXT NOT NULL, uploaded TEXT);
 """
 
 
 def _connect():
-    if not C.DB_PATH.exists():
-        raise FileNotFoundError("data/sff.db not found. Run:  python -m tools.build_db")
-    con = sqlite3.connect(C.DB_PATH)
-    con.executescript(PERSISTENT_SCHEMA)
-    _add_missing_columns(con)
-    return con
+    """A connection to data/sff.db or Neon (see sff/db.py) that commits when the with-block ends."""
+    return db.connect(PERSISTENT_SCHEMA, _ADDED_COLUMNS)
 
 
 # columns added after a table was first created: (table, column, type). Existing rows keep NULL.
 _ADDED_COLUMNS = [("activity_status", "expected_result", "TEXT"), ("activity_status", "result_rating", "TEXT"),
                   ("manual_activities", "rolled_from", "TEXT")]   # activity_key of the prior-year activity it continues
-
-
-def _add_missing_columns(con):
-    for table, col, typ in _ADDED_COLUMNS:
-        have = {r[1] for r in con.execute(f"PRAGMA table_info({table})")}
-        if col not in have:
-            con.execute(f"ALTER TABLE {table} ADD COLUMN {col} {typ}")
 
 
 def _now() -> str:
@@ -89,8 +83,7 @@ def _insert(table: str, cols: list[str], recs: list[tuple]) -> int:
 
 
 def _q(sql: str, params=()) -> pd.DataFrame:
-    with _connect() as con:
-        return pd.read_sql_query(sql, con, params=params)
+    return db.read_sql(sql, params, PERSISTENT_SCHEMA, _ADDED_COLUMNS)
 
 
 # ---------------------------------------------------------------- elements
@@ -352,7 +345,7 @@ def add_manual_activities(recs: list[dict], entered_by: str) -> int:
             cost = r.get("cost")
             cost = None if cost in (None, "") or pd.isna(cost) else float(cost)
             vals = [None if _blank(v := r.get(c)) else (cost if c == "cost" else str(v).strip()) for c in MANUAL_COLS]
-            new_id = con.execute(sql, (ts, ts, *vals, entered_by)).lastrowid
+            new_id = con.insert_id(sql, (ts, ts, *vals, entered_by))
             if not _blank(exp := r.get("expected_result")):
                 con.execute("INSERT INTO activity_status (timestamp, activity_key, status, expected_result, entered_by) "
                             "VALUES (?, ?, 'Not started', ?, ?)", (ts, f"manual#{new_id}", str(exp).strip(), entered_by))
@@ -474,8 +467,8 @@ def roll_over_activity(r: dict, cost, funding_source: str, expected_result: str,
             "note": f"Continued from {fy_label(r['fiscal_year'])}", "rolled_from": r["activity_key"]}
     cols = ["created", "updated", *vals, "entered_by"]
     with _connect() as con:
-        new_id = con.execute(f"INSERT INTO manual_activities ({', '.join(cols)}) VALUES ({', '.join('?' * len(cols))})",
-                             (ts, ts, *vals.values(), entered_by)).lastrowid
+        new_id = con.insert_id(f"INSERT INTO manual_activities ({', '.join(cols)}) VALUES ({', '.join('?' * len(cols))})",
+                               (ts, ts, *vals.values(), entered_by))
         if not _blank(expected_result):
             con.execute("INSERT INTO activity_status (timestamp, activity_key, status, expected_result, entered_by) "
                         "VALUES (?, ?, 'Not started', ?, ?)", (ts, f"manual#{new_id}", str(expected_result).strip(),
@@ -657,3 +650,36 @@ def goal_pace(results: pd.DataFrame) -> pd.DataFrame:
     df = pd.DataFrame(out)
     order = {g: i for i, g in enumerate(C.EQUITY_GROUPS)}
     return df.sort_values("group", key=lambda s: s.map(order)).reset_index(drop=True)
+
+
+# ------------------------------------------- online app: users, and the weekly search's files
+ROLES = ["admin", "vp", "viewer"]
+
+
+def load_users() -> pd.DataFrame:
+    return _q("SELECT email, name, role, area, added FROM app_users ORDER BY role, name")
+
+
+def save_user(email: str, name: str, role: str, area: str | None) -> int:
+    """Add or change a user (email is the key)."""
+    email = str(email).strip().lower()
+    with _connect() as con:
+        con.execute("DELETE FROM app_users WHERE email = ?", (email,))
+        con.execute("INSERT INTO app_users (email, name, role, area, added) VALUES (?, ?, ?, ?, ?)",
+                    (email, str(name).strip(), role, area or None, _now()))
+    return 1
+
+
+def remove_user(email: str) -> int:
+    with _connect() as con:
+        return con.execute("DELETE FROM app_users WHERE email = ?", (str(email).strip().lower(),)).rowcount
+
+
+def stored_files() -> pd.DataFrame:
+    """Suggestion files kept in the database (online app): name, generated, uploaded."""
+    return _q("SELECT name, generated, uploaded FROM suggestion_files ORDER BY name")
+
+
+def stored_file(name: str) -> str | None:
+    df = _q("SELECT content FROM suggestion_files WHERE name = ?", (name,))
+    return None if df.empty else df["content"].iloc[0]

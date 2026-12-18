@@ -1,7 +1,8 @@
 """Suggested activity updates found by the weekly update search (BoardDocs, the President's Board Updates, Outlook).
 
 The search writes data/suggestions/suggested_updates_YYYY-MM-DD.json; people review it on "Suggested updates" in
-SFF at a Glance. Nothing reaches the dashboard until someone accepts a suggestion there. No Streamlit imports.
+SFF at a Glance. Online (Neon), the same files are read from the suggestion_files table, which tools/neon_sync.py
+fills from the laptop. Nothing reaches the dashboard until someone accepts a suggestion there. No Streamlit imports.
 
 File format (one file per run):
     {"generated": "2026-12-04", "window": {...}, "rules": "...",
@@ -40,7 +41,7 @@ import json
 import re
 from pathlib import Path
 
-from . import config as C, data as D
+from . import config as C, data as D, db
 
 PATTERN = "suggested_updates_*.json"
 OWNER_LOG = "owner_handoffs.json"
@@ -59,17 +60,43 @@ def _glob(folder: Path) -> list[Path]:
     return sorted(folder.glob(PATTERN)) if folder.exists() else []
 
 
-def files(folder: Path = None) -> list[Path]:
-    """Suggestion files, oldest first. Without a folder: data/suggestions on Frank's computer, or, where that folder
-    has none (the online copy, since data/suggestions is not in git), the shareable copies in data/suggestions_shared."""
+class StoredFile:
+    """A suggestion file kept in the database (online app); behaves like a Path for .name and .stem."""
+
+    def __init__(self, name: str):
+        self.name, self.stem = name, Path(name).stem
+
+    def __repr__(self):
+        return f"StoredFile({self.name!r})"
+
+
+def files(folder: Path = None) -> list:
+    """Suggestion files, oldest first. Online (Neon): the files tools/neon_sync.py uploaded. On the laptop:
+    data/suggestions, or, where that folder has none, the shareable copies in data/suggestions_shared."""
     if folder is not None:
         return _glob(folder)
+    if db.is_pg():
+        names = D.stored_files()["name"].tolist()
+        return [StoredFile(n) for n in sorted(n for n in names if Path(n).match(PATTERN))]
     return _glob(C.SUGGESTIONS_DIR) or _glob(C.SUGGESTIONS_SHARED_DIR)
 
 
 def using_shared_copy() -> bool:
-    """True when the page shows the shareable copies (the online app) rather than the working files."""
+    """True when the page shows the shareable copies rather than the working files (never with Neon)."""
+    if db.is_pg():
+        return False
     return not _glob(C.SUGGESTIONS_DIR) and bool(_glob(C.SUGGESTIONS_SHARED_DIR))
+
+
+def _read_json(name: str, folder: Path = None) -> dict:
+    """A JSON file from data/suggestions on the laptop, or from the database online."""
+    try:
+        if db.is_pg() and folder is None:
+            txt = D.stored_file(name)
+            return json.loads(txt) if txt else {}
+        return json.loads(((folder or C.SUGGESTIONS_DIR) / name).read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
 
 
 _PUBLIC_LINK = ("https://go.boarddocs.com/",)
@@ -107,9 +134,13 @@ def share(src_dir: Path = None, dst_dir: Path = None) -> list[Path]:
     return written
 
 
-def load(path: Path) -> dict:
-    d = json.loads(Path(path).read_text(encoding="utf-8"))
-    gen = d.get("generated", Path(path).stem)
+def load(path) -> dict:
+    if isinstance(path, StoredFile):
+        d = json.loads(D.stored_file(path.name) or "{}")
+    else:
+        path = Path(path)
+        d = json.loads(path.read_text(encoding="utf-8"))
+    gen = d.get("generated", path.stem)
     for s in d.get("suggestions", []):
         s.setdefault("id", suggestion_id(gen, s.get("activity_key"), s.get("suggested_status"),
                                          s.get("what_has_happened")))
@@ -117,7 +148,7 @@ def load(path: Path) -> dict:
         n.setdefault("id", suggestion_id(gen, "new", n.get("title")))
     for r in d.get("reassignments", []):
         r.setdefault("id", suggestion_id(gen, "owner", r.get("activity_key"), r.get("from_manager")))
-    d["_file"] = Path(path).name
+    d["_file"] = path.name
     return d
 
 
@@ -156,20 +187,12 @@ def owner_from_decision(saved_status: str) -> tuple[str, str]:
 
 def handoffs(folder: Path = None) -> list[dict]:
     """Sheets already built for accepted owner changes (the weekly run writes this log)."""
-    f = (folder or C.SUGGESTIONS_DIR) / OWNER_LOG
-    try:
-        return json.loads(f.read_text(encoding="utf-8")).get("handoffs", [])
-    except (OSError, ValueError):
-        return []
+    return _read_json(OWNER_LOG, folder).get("handoffs", [])
 
 
 def file_decisions(folder: Path = None) -> list[dict]:
     """Owner-change decisions another VP made in an approval sheet (copied to OWNER_DECISIONS by the weekly run)."""
-    f = (folder or C.SUGGESTIONS_DIR) / OWNER_DECISIONS
-    try:
-        return json.loads(f.read_text(encoding="utf-8")).get("decisions", [])
-    except (OSError, ValueError):
-        return []
+    return _read_json(OWNER_DECISIONS, folder).get("decisions", [])
 
 
 def all_decisions() -> list[dict]:

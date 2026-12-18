@@ -6,7 +6,7 @@ import pandas as pd
 import streamlit as st
 
 from sff import config as C, data as D, suggestions as SG
-from simple import forms as F, theme as T
+from simple import auth as A, forms as F, theme as T
 from views import common
 
 T.banner("Suggested updates",
@@ -15,6 +15,11 @@ T.banner("Suggested updates",
 
 if msg := st.session_state.pop("flash", None):
     st.toast(msg, icon="✅")
+
+me = A.user()
+if me["role"] not in ("admin", "vp"):
+    st.info("Suggested updates are reviewed by the VPs. Ask Frank Mixson if you need access.")
+    st.stop()
 
 all_files = SG.files()
 if not all_files:
@@ -26,8 +31,7 @@ names = [f.name for f in reversed(all_files)]
 c1, c2 = st.columns([2, 1])
 pick = c1.selectbox("Search run", names, format_func=lambda n: n.replace("suggested_updates_", "").replace(".json", ""),
                     help="The newest run is shown first. Older runs stay here until every suggestion is decided.")
-who_ = c2.text_input("Your name *", value=st.session_state.get("who", ""), key="sg_who",
-                     help="Saved with every decision.")
+who_ = A.name_box(key="sg_who", where=c2)
 d = SG.load(next(f for f in all_files if f.name == pick))
 if SG.using_shared_copy():
     st.info("This is the shared copy of the suggestions. Links to email and SharePoint are removed, and decisions "
@@ -39,6 +43,14 @@ strat = D.strategies(common.matrix())
 labels = {r.code: f"{r.code} – {r.element}" for r in strat.itertuples()}
 acts = D.with_activity_status(D.all_activities(common.requests()), D.load_activity_status())
 by_key = {r["activity_key"]: r for r in acts.to_dict("records")}
+
+# A VP sees only the suggestions, new activities and owner changes in their own area.
+if not A.is_admin():
+    mine = lambda key: A.can_edit((by_key.get(key) or {}).get("area"))
+    sug = [s for s in sug if mine(s.get("activity_key"))]
+    moves = [m for m in moves if mine(m.get("activity_key"))]
+    new = [n for n in new if A.can_edit(n.get("area"))]
+    st.caption(f"Showing only {me['area']} activities.")
 
 w = d.get("window", {})
 st.caption(f"Run of {d.get('generated', '?')} · searched: " + "; ".join(f"{k}: {v}" for k, v in w.items())
@@ -150,7 +162,7 @@ if moves:
                     st.rerun()
     st.write("")
 
-waiting = SG.accepted_owner_changes()
+waiting = SG.accepted_owner_changes() if A.is_admin() else []
 if waiting:
     st.caption("Accepted owner changes waiting for the next weekly run to make their sheet: " + "; ".join(
         f"{w['activity_key']} → {w['owner']}" for w in waiting))
@@ -266,7 +278,9 @@ for n in new:
                 e1, e2, e3 = st.columns(3)
                 fy = e1.selectbox("School year", sorted({F.current_fy(), *acts["fiscal_year"]}, reverse=True),
                                   format_func=D.fy_label, key=f"sgny_{n['id']}")
-                area = e2.selectbox("Area *", C.AREAS, key=f"sgna_{n['id']}")
+                areas = C.AREAS if A.is_admin() else [me["area"]]
+                area = e2.selectbox("Area *", areas, key=f"sgna_{n['id']}",
+                                    index=areas.index(n["area"]) if n.get("area") in areas else 0)
                 division = e3.text_input("Division / department", key=f"sgnd_{n['id']}")
                 f1, f2 = st.columns(2)
                 funding = f1.selectbox("Paid for by", D.FUNDING_SOURCES, key=f"sgnf_{n['id']}")

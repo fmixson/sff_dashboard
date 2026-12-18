@@ -4,6 +4,7 @@ import pandas as pd
 import streamlit as st
 
 from sff import config as C, data as D
+from simple import auth as A
 
 STATUS_ICON = {"Not started": "○", "In progress": "◐", "Ongoing": "↻", "Completed": "●", "Not funded": "–", "Cancelled": "✕"}
 ROLL_FUNDING = "Ongoing (continued from the prior year)"
@@ -54,6 +55,9 @@ def edit_form(r: dict, labels: dict, fk: str = "upd"):
     already saved for those are kept as they are on every save."""
     k = f"{fk}_{r['activity_key']}"
     manual = r.get("activity_type") == D.TYPE_MANUAL
+    if not A.can_edit(r.get("area")):
+        st.caption("Only the VP for this area (or an administrator) can change this activity.")
+        return
     with st.form(k):
         codes = list(labels)
         cur_s = r["strategy"] if r["strategy"] in labels else None
@@ -70,7 +74,7 @@ def edit_form(r: dict, labels: dict, fk: str = "upd"):
                           if r["activity_status"] in D.ACTIVITY_STATUSES else 0)
         outcome = st.text_area("What has happened?", value=txt(r.get("outcome")), height=90, key=f"{k}_o")
         remove = st.checkbox("Remove this activity (it was added by mistake)", key=f"{k}_x") if manual else False
-        who_ = st.text_input("Your name *", value=st.session_state.get("who", ""), key=f"{k}_w")
+        who_ = A.name_box(key=f"{k}_w")
         if st.form_submit_button("Save", type="primary"):
             exp = txt(r.get("expected_result"))                                   # kept as saved
             rating = r.get("result_rating") if r.get("result_rating") in D.RESULT_RATINGS else None
@@ -110,6 +114,9 @@ def rollover_form(r: dict, labels: dict, fk: str = "roll"):
     if r.get("activity_status") in ("Cancelled", "Not funded"):
         st.info(f"This activity is marked {r['activity_status']}, so it can't be continued.")
         return
+    if not A.can_edit(r.get("area")):
+        st.caption("Only the VP for this area (or an administrator) can continue this activity.")
+        return
     st.caption(f"Adds the same activity, under the same strategy, to {nxt_label}. This year's status and results "
                "stay with this year.")
     with st.form(k):
@@ -119,7 +126,7 @@ def rollover_form(r: dict, labels: dict, fk: str = "roll"):
         nfund = c2.selectbox("Paid for by", [ROLL_FUNDING, *D.FUNDING_SOURCES], key=f"{k}_f")
         nexp = st.text_input(f"Expected result in {nxt_label}", value=txt(r.get("expected_result")), key=f"{k}_e",
                              placeholder="e.g., 200 students tutored; 75% pass the course")
-        nwho = st.text_input("Your name *", value=st.session_state.get("who", ""), key=f"{k}_w")
+        nwho = A.name_box(key=f"{k}_w")
         if st.form_submit_button(f"Continue in {nxt_label}", type="primary"):
             if r["strategy"] not in labels:
                 st.error("Choose a strategy for this activity first, save it, then continue it.")
@@ -132,8 +139,13 @@ def rollover_form(r: dict, labels: dict, fk: str = "roll"):
 
 def add_form(fy: str, labels: dict, code: str | None = None, area: str | None = None, division: str | None = None,
              fk: str = "add"):
+    if not A.user()["role"] in ("admin", "vp"):
+        st.caption("Only VPs and administrators can add activities.")
+        return
     st.caption(f"For the {D.fy_label(fy)} school year. Use this for work that is not a funded resource request "
                "(grant-funded, existing budget, or no-cost changes).")
+    if not A.is_admin():
+        area = A.user()["area"]
     with st.form(fk):
         strategy = st.selectbox("Which strategy does it carry out? *", list(labels), format_func=labels.get,
                                 index=list(labels).index(code) if code in labels else None,
@@ -141,14 +153,15 @@ def add_form(fy: str, labels: dict, code: str | None = None, area: str | None = 
         activity = st.text_area("What will be done? *", height=80, key=f"{fk}_t",
                                 placeholder="e.g., Offer corequisite support sections for transfer-level English")
         c1, c2 = st.columns(2)
-        area_ = c1.selectbox("Area *", C.AREAS, index=C.AREAS.index(area) if area in C.AREAS else 0, key=f"{fk}_a")
+        areas = C.AREAS if A.is_admin() else [area]
+        area_ = c1.selectbox("Area *", areas, index=areas.index(area) if area in areas else 0, key=f"{fk}_a")
         division_ = c2.text_input("Division / department", value=division or "", key=f"{fk}_d")
         exp = st.text_input("Expected result (what it should produce, with a number)", key=f"{fk}_e",
                             placeholder="e.g., 12 sections; 70% of students pass transfer-level English")
         d1, d2 = st.columns(2)
         funding = d1.selectbox("Paid for by", D.FUNDING_SOURCES, key=f"{fk}_f")
         cost = d2.number_input("Cost ($, if any)", min_value=0.0, step=500.0, value=None, key=f"{fk}_c")
-        who_ = st.text_input("Your name *", value=st.session_state.get("who", ""), key=f"{fk}_w")
+        who_ = A.name_box(key=f"{fk}_w")
         if st.form_submit_button("Add activity", type="primary"):
             rec = {"fiscal_year": fy, "area": area_, "division": division_.strip() or None, "strategy": strategy,
                    "activity": activity.strip(), "expected_result": exp.strip(), "funding_source": funding,
