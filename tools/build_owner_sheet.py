@@ -79,6 +79,9 @@ def instructions(owner: str, due: str) -> list[str]:
         "cells or say why in Comments.",
         "5. If the row isn't yours, choose 'No' under 'Am I the right person?' and tell us who is.",
         "6. Optional: paste a link to a flyer, report, agenda or data.",
+        "7. Something you're doing for the SFF isn't listed? Add it on a new row at the bottom: leave Activity ID "
+        "blank, type the SFF strategy if you know it (for example B.4), describe the activity, choose a status and say "
+        "what has happened. It comes to us as a possible new activity.",
         "",
         f"Due: {due}. Just save the file; Frank's office will pick up the answers. Findings you approve go onto the "
         "dashboard as they are; your other edits replace the text on the dashboard after Frank's office reviews them.",
