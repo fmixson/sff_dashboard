@@ -34,8 +34,8 @@ _user = auth.current_user()   # who is signed in (online) and what they may chan
 pages = st.navigation({
     "Progress": [st.Page("simple/progress.py", title="How our students are doing", icon="🎓", default=True)],
     "The plan": [st.Page("simple/plan.py", title="What we're doing about it", icon="🧭"),
-                 st.Page("simple/manage.py", title="Update activities", icon="✏️"),
-                 st.Page("simple/suggestions.py", title="Suggested updates", icon="📥")],
+                 st.Page("simple/suggestions.py", title="Suggested updates", icon="📥"),
+                 st.Page("simple/manage.py", title="Update activities", icon="✏️")],
     **({"Admin": [st.Page("simple/users.py", title="Users", icon="👥")]} if _user["role"] == "admin" else {}),
 })
 st.sidebar.title("Cerritos College")
