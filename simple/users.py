@@ -40,6 +40,15 @@ with st.form("u_add"):
             st.rerun()
 
 if not users.empty:
+    with st.form("u_code"):
+        st.markdown("**Access code** (people sign in with their email and this code)")
+        who_c = st.selectbox("Give a new code to", users["email"].tolist(), index=None, placeholder="Choose an email")
+        if st.form_submit_button("Make a new code") and who_c:
+            st.session_state["new_code"] = (who_c, D.set_user_code(who_c))
+            st.rerun()
+    if nc := st.session_state.pop("new_code", None):
+        st.success(f"New access code for {nc[0]}: **{nc[1]}**. Copy it now; it isn't shown again. "
+                   "The old code no longer works.")
     with st.form("u_rm"):
         who = st.selectbox("Remove a user", users["email"].tolist(), index=None, placeholder="Choose an email")
         if st.form_submit_button("Remove") and who:

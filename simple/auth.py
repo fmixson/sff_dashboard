@@ -6,7 +6,9 @@ st.user.email says who they are. Their role comes from the app_users table:
   admin   (Frank): everything;
   vp      approves suggestions and edits activities in their own area (config.AREAS);
   viewer  reads only (also anyone signed in who isn't in app_users).
-Microsoft sign-in (st.login with Entra ID) can replace the invitation later without changing the roles.
+If Streamlit doesn't pass the email on, people sign in in the sidebar with their email and the access code Frank
+gave them (Users page, or: python -m tools.neon_sync code <email>). Only a salted hash of each code is stored.
+Microsoft sign-in (st.login with Entra ID) can replace both later without changing the roles.
 """
 import os
 
@@ -32,7 +34,7 @@ def current_user() -> dict:
     if not db.is_pg():
         u = {"email": None, "name": st.session_state.get("who", ""), "role": "admin", "area": None, "local": True}
     else:
-        email = _email()
+        email = st.session_state.get("sff_login_email") or _email()
         u = dict(VIEWER, email=email, local=False)
         if email:
             users = D.load_users()
@@ -84,5 +86,20 @@ def sidebar():
     if u["name"]:
         what = {"admin": "administrator", "vp": f"approver for {u['area']}", "viewer": "view only"}[u["role"]]
         st.sidebar.caption(f"Signed in as **{u['name']}** ({what})")
-    else:
-        st.sidebar.caption(f"Signed in as {u['email'] or 'a guest'} (view only). Ask Frank Mixson for access.")
+        if st.session_state.get("sff_login_email") and st.sidebar.button("Sign out", key="sff_signout"):
+            for k in ("sff_login_email", "sff_user", "who"):
+                st.session_state.pop(k, None)
+            st.rerun()
+        return
+    st.sidebar.caption(f"Signed in as {u['email'] or 'a guest'} (view only).")
+    with st.sidebar.form("sff_signin"):
+        st.markdown("**Sign in to approve or edit**")
+        email = st.text_input("Cerritos email")
+        code = st.text_input("Access code", type="password", help="Frank Mixson gives you this code.")
+        if st.form_submit_button("Sign in"):
+            if D.check_user_code(email, code):
+                st.session_state["sff_login_email"] = email.strip().lower()
+                st.session_state.pop("sff_user", None)
+                st.rerun()
+            else:
+                st.error("That email and code don't match. Ask Frank Mixson for a new code.")

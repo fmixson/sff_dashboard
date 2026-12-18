@@ -9,6 +9,7 @@ Run from the project folder, with the project's Python:
     python -m tools.neon_sync sync      pull, then push (what the hourly Windows task runs)
     python -m tools.neon_sync pull      Neon -> laptop: decisions, statuses and edits made online, so the weekly
                                         search (which reads the laptop's sff.db) sees them
+    python -m tools.neon_sync code EMAIL   make a new access code for a user of the online app (shown once)
     python -m tools.neon_sync push      laptop -> Neon: the tables tools.build_db rebuilds from the source files,
                                         and the weekly search's files in data/suggestions
 
@@ -335,6 +336,17 @@ def main(argv: list[str]):
         cmd_pull(neon)
     elif cmd == "push":
         cmd_push(neon)
+    elif cmd == "code":
+        if len(argv) < 2:
+            sys.exit("Usage: python -m tools.neon_sync code name@cerritos.edu")
+        email = argv[1].strip().lower()
+        neon.query("ALTER TABLE app_users ADD COLUMN IF NOT EXISTS code_hash TEXT")
+        code = D.new_code()
+        rows = neon.query("UPDATE app_users SET code_hash = $1 WHERE email = $2 RETURNING name", [D.hash_code(code), email])
+        if not rows:
+            sys.exit(f"{email} isn't a user yet. Users: " + ", ".join(r[0] for r in neon.query("SELECT email FROM app_users")))
+        print(f"New access code for {rows[0][0]} ({email}):  {code}")
+        print("Give it to them privately. Only a scrambled copy is stored; making a new code replaces this one.")
     elif cmd == "sync":
         cmd_pull(neon)
         cmd_push(neon)

@@ -69,7 +69,8 @@ def _connect():
 
 # columns added after a table was first created: (table, column, type). Existing rows keep NULL.
 _ADDED_COLUMNS = [("activity_status", "expected_result", "TEXT"), ("activity_status", "result_rating", "TEXT"),
-                  ("manual_activities", "rolled_from", "TEXT")]   # activity_key of the prior-year activity it continues
+                  ("manual_activities", "rolled_from", "TEXT"),   # activity_key of the prior-year activity it continues
+                  ("app_users", "code_hash", "TEXT")]             # access code for signing in online (salted hash)
 
 
 def _now() -> str:
@@ -663,11 +664,54 @@ def load_users() -> pd.DataFrame:
 def save_user(email: str, name: str, role: str, area: str | None) -> int:
     """Add or change a user (email is the key)."""
     email = str(email).strip().lower()
-    with _connect() as con:
-        con.execute("DELETE FROM app_users WHERE email = ?", (email,))
-        con.execute("INSERT INTO app_users (email, name, role, area, added) VALUES (?, ?, ?, ?, ?)",
-                    (email, str(name).strip(), role, area or None, _now()))
+    with _connect() as con:   # an update keeps the person's access code
+        n = con.execute("UPDATE app_users SET name = ?, role = ?, area = ?, added = ? WHERE email = ?",
+                        (str(name).strip(), role, area or None, _now(), email)).rowcount
+        if not n:
+            con.execute("INSERT INTO app_users (email, name, role, area, added) VALUES (?, ?, ?, ?, ?)",
+                        (email, str(name).strip(), role, area or None, _now()))
     return 1
+
+
+_CODE_ALPHABET = "ABCDEFGHJKMNPQRSTUVWXYZ23456789"   # no 0/O, 1/I/L
+
+
+def new_code() -> str:
+    """A fresh access code like 'K7QM-4XPT'."""
+    import secrets
+    c = "".join(secrets.choice(_CODE_ALPHABET) for _ in range(8))
+    return c[:4] + "-" + c[4:]
+
+
+def hash_code(code: str) -> str:
+    import hashlib
+    import secrets
+    salt = secrets.token_hex(8)
+    norm = str(code).strip().upper().replace(" ", "")
+    return salt + "$" + hashlib.pbkdf2_hmac("sha256", norm.encode(), bytes.fromhex(salt), 100_000).hex()
+
+
+def _code_matches(code: str, stored: str | None) -> bool:
+    import hashlib
+    import hmac
+    if not stored or "$" not in stored:
+        return False
+    salt, h = stored.split("$", 1)
+    norm = str(code).strip().upper().replace(" ", "")
+    return hmac.compare_digest(hashlib.pbkdf2_hmac("sha256", norm.encode(), bytes.fromhex(salt), 100_000).hex(), h)
+
+
+def set_user_code(email: str) -> str:
+    """Give a user a new access code (returned once; only its hash is kept)."""
+    code = new_code()
+    with _connect() as con:
+        con.execute("UPDATE app_users SET code_hash = ? WHERE email = ?", (hash_code(code), str(email).strip().lower()))
+    return code
+
+
+def check_user_code(email: str, code: str) -> bool:
+    df = _q("SELECT code_hash FROM app_users WHERE email = ?", (str(email).strip().lower(),))
+    return not df.empty and _code_matches(code, df["code_hash"].iloc[0])
 
 
 def remove_user(email: str) -> int:
