@@ -33,6 +33,7 @@ if SG.using_shared_copy():
     st.info("This is the shared copy of the suggestions. Links to email and SharePoint are removed, and decisions "
             "made here aren't kept: suggestions are reviewed in SFF at a Glance on Frank's computer.", icon="ℹ️")
 sug, new, done = SG.pending(d)
+moves = SG.pending_reassignments(d, done)
 
 strat = D.strategies(common.matrix())
 labels = {r.code: f"{r.code} – {r.element}" for r in strat.itertuples()}
@@ -42,6 +43,7 @@ by_key = {r["activity_key"]: r for r in acts.to_dict("records")}
 w = d.get("window", {})
 st.caption(f"Run of {d.get('generated', '?')} · searched: " + "; ".join(f"{k}: {v}" for k, v in w.items())
            + f" · {len(sug)} updates and {len(new)} possible new activities still to review"
+           + (f" · {len(moves)} owner changes to decide" if moves else "")
            + (f" · {len(done)} decided across all runs" if done else ""))
 
 def need_name() -> str | None:
@@ -90,6 +92,50 @@ if mgr:
         st.session_state["flash"] = f"Saved {done_n} manager-approved updates."
         st.rerun()
     st.write("")
+
+# A manager said "Am I the right person? No" and named someone else. The VP decides; once accepted, the weekly run
+# builds an update sheet for the new owner and leaves an email draft in Frank's Outlook to share the file and send.
+if moves:
+    T.band(f"Owner changes suggested by managers ({len(moves)})",
+           "A manager said these activities aren't theirs. Check or type the new owner and accept, or keep the activity "
+           "with the manager. After you accept, the next weekly run makes an update sheet for the new owner and puts "
+           "an email draft in your Outlook Drafts; share the sheet with them and send it.")
+    for m in moves:
+        r = by_key.get(m["activity_key"])
+        with st.container(border=True):
+            st.markdown(f"**{html.escape(str((r or {}).get('activity', m.get('activity', m['activity_key']))))}**  \n"
+                        f"{html.escape(labels.get(m.get('strategy'), m.get('strategy') or ''))}"
+                        + (f" · {D.fy_label(m['fiscal_year'])}" if m.get("fiscal_year") else ""))
+            st.markdown(f"{html.escape(str(m.get('from_manager', 'A manager')))} says this isn't theirs. "
+                        f"They named: **{html.escape(str(m.get('named_owner') or 'nobody'))}**")
+            if m.get("note"):
+                st.caption(f"⚠️ {m['note']}")
+            with st.form(f"mv_{m['id']}"):
+                o1, o2 = st.columns(2)
+                owner = o1.text_input("New owner *", value=m.get("suggested_owner") or "", key=f"mvo_{m['id']}")
+                email = o2.text_input("Their email *", value=m.get("suggested_email") or "", key=f"mve_{m['id']}")
+                b1, b2, _ = st.columns([1.3, 1.6, 3])
+                ok = b1.form_submit_button("Accept new owner", type="primary")
+                keep = b2.form_submit_button(f"Keep with {m.get('from_manager', 'the manager')}")
+            if (ok or keep) and (name := need_name()):
+                if ok and (not owner.strip() or "@" not in email):
+                    st.error("Type the new owner's name and email first.")
+                elif ok:
+                    D.record_suggestion_decision(m["id"], d["_file"], m["activity_key"], SG.OWNER_ACCEPTED,
+                                                 f"{owner.strip()} <{email.strip()}>", name)
+                    st.session_state["flash"] = f"New owner: {owner.strip()}. The next weekly run makes their sheet."
+                    st.rerun()
+                else:
+                    D.record_suggestion_decision(m["id"], d["_file"], m["activity_key"], SG.OWNER_KEPT,
+                                                 m.get("from_manager"), name)
+                    st.session_state["flash"] = f"Kept with {m.get('from_manager', 'the manager')}."
+                    st.rerun()
+    st.write("")
+
+waiting = SG.accepted_owner_changes()
+if waiting:
+    st.caption("Accepted owner changes waiting for the next weekly run to make their sheet: " + "; ".join(
+        f"{w['activity_key']} → {w['owner']}" for w in waiting))
 
 confs = st.segmented_control("Show", ["high", "medium", "low"], selection_mode="multi", default=["high", "medium", "low"],
                              format_func=lambda c: f"{c.title()} confidence", key="sg_conf")

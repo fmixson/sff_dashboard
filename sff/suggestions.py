@@ -13,6 +13,16 @@ File format (one file per run):
 A suggestion may also carry "approved_by" (the manager who chose "Yes" under "Approve this finding?" in their update
 sheet) and "replaces" (["<run file>:<suggestion id>", ...], the search suggestion it came from). Approved suggestions are
 listed together on the page and saved in one click under the manager's name; the replaced ones are marked decided.
+
+A managers run (suggested_updates_YYYY-MM-DD_managers.json) may also carry "reassignments": rows a manager marked
+"Am I the right person? No", with who they named:
+    {"id", "activity_key", "fiscal_year", "strategy", "activity", "current_status", "from_manager", "named_owner",
+     "suggested_owner", "suggested_email", "note", "sources": [...]}
+The VP accepts or rejects each one on the page. Accepting records decision "Owner accepted" with saved_status
+"Name <email>"; rejecting records "Owner kept". After acceptance, the weekly run builds an update sheet for the new
+owner (tools/build_owner_sheet.py), puts an email draft in Frank's Outlook, and logs it in OWNER_LOG
+(data/suggestions/owner_handoffs.json: {"handoffs": [{"decision_id", "activity_key", "owner", "email", "sheet",
+"sheet_link", "draft_link", "built"}]}).
 """
 from __future__ import annotations
 
@@ -24,6 +34,8 @@ from pathlib import Path
 from . import config as C, data as D
 
 PATTERN = "suggested_updates_*.json"
+OWNER_LOG = "owner_handoffs.json"
+OWNER_ACCEPTED, OWNER_KEPT = "Owner accepted", "Owner kept"
 CONFIDENCE_ORDER = {"high": 0, "medium": 1, "low": 2}
 
 
@@ -70,7 +82,7 @@ def share(src_dir: Path = None, dst_dir: Path = None) -> list[Path]:
     written, names = [], set()
     for f in _glob(src_dir):
         d = json.loads(f.read_text(encoding="utf-8"))
-        for s in d.get("suggestions", []) + d.get("new_activity_candidates", []):
+        for s in d.get("suggestions", []) + d.get("new_activity_candidates", []) + d.get("reassignments", []):
             s["sources"] = [_strip(x) for x in s.get("sources", [])]
             if s.get("review_note"):
                 s["review_note"] = _EVIDENCE.sub("", s["review_note"])
@@ -93,6 +105,8 @@ def load(path: Path) -> dict:
                                          s.get("what_has_happened")))
     for n in d.get("new_activity_candidates", []):
         n.setdefault("id", suggestion_id(gen, "new", n.get("title")))
+    for r in d.get("reassignments", []):
+        r.setdefault("id", suggestion_id(gen, "owner", r.get("activity_key"), r.get("from_manager")))
     d["_file"] = Path(path).name
     return d
 
@@ -113,7 +127,45 @@ def pending_count() -> int:
     if not fs:
         return 0
     try:
-        s, n, _ = pending(load(fs[-1]))
+        d = load(fs[-1])
+        s, n, done = pending(d)
     except (OSError, ValueError, FileNotFoundError):
         return 0
-    return len(s) + len(n)
+    return len(s) + len(n) + len(pending_reassignments(d, done))
+
+
+def pending_reassignments(d: dict, done: dict) -> list[dict]:
+    """Owner changes in d that the VP hasn't accepted or rejected yet (done: from pending())."""
+    return [r for r in d.get("reassignments", []) if r["id"] not in done]
+
+
+def owner_from_decision(saved_status: str) -> tuple[str, str]:
+    """'Name <email>' (as saved when an owner change is accepted) -> (name, email)."""
+    m = re.match(r"\s*(.*?)\s*<([^>]*)>\s*$", str(saved_status or ""))
+    return (m.group(1), m.group(2)) if m else (str(saved_status or "").strip(), "")
+
+
+def handoffs(folder: Path = None) -> list[dict]:
+    """Sheets already built for accepted owner changes (the weekly run writes this log)."""
+    f = (folder or C.SUGGESTIONS_DIR) / OWNER_LOG
+    try:
+        return json.loads(f.read_text(encoding="utf-8")).get("handoffs", [])
+    except (OSError, ValueError):
+        return []
+
+
+def accepted_owner_changes() -> list[dict]:
+    """Accepted owner changes still waiting for a sheet: [{decision_id, activity_key, owner, email, source_file,
+    decided_by, timestamp}]. The weekly run builds one sheet per owner from these."""
+    dec = D.load_suggestion_decisions()
+    if dec.empty:
+        return []
+    built = {h.get("decision_id") for h in handoffs()}
+    out = []
+    for r in dec[dec["decision"] == OWNER_ACCEPTED].itertuples():
+        if r.suggestion_id in built:
+            continue
+        name, email = owner_from_decision(r.saved_status)
+        out.append({"decision_id": r.suggestion_id, "activity_key": r.activity_key, "owner": name, "email": email,
+                    "source_file": r.source_file, "decided_by": r.decided_by, "timestamp": r.timestamp})
+    return out
