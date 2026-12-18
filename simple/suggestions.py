@@ -46,6 +46,19 @@ st.caption(f"Run of {d.get('generated', '?')} · searched: " + "; ".join(f"{k}: 
            + (f" · {len(moves)} owner changes to decide" if moves else "")
            + (f" · {len(done)} decided across all runs" if done else ""))
 
+def save_wording(r: dict, new_text: str, name: str) -> bool:
+    """Save a new activity description (a suggestion's "new_activity_text"), the same way "Update activities" does."""
+    new_text = (new_text or "").strip()
+    if not new_text or new_text == F.txt(r.get("activity")).strip():
+        return False
+    if r.get("activity_type") == D.TYPE_MANUAL:
+        D.update_manual_activities(pd.DataFrame([{"id": int(str(r["activity_key"]).split("#")[1]),
+                                                  "activity": new_text}]), name)
+    else:
+        D.set_activity_text(r["activity_key"], new_text, name)
+    return True
+
+
 def need_name() -> str | None:
     if not who_.strip():
         st.error("Please type your name at the top of the page first.")
@@ -61,16 +74,20 @@ sug = [s for s in sug if not s.get("approved_by")]
 
 if mgr:
     T.band(f"Approved by managers ({len(mgr)})",
-           "Each manager approved these search findings in their update sheet. Uploading saves the status and the "
-           "“What has happened?” text to each activity under the manager's name.")
+           "Each manager (or their VP) approved these in an update or approval sheet. Uploading saves the status, the "
+           "“What has happened?” text and any new wording to each activity under their name.")
     rows = []
     for s in mgr:
         r = by_key.get(s["activity_key"])
         rows.append({"Manager": s["approved_by"], "Strategy": s.get("strategy"),
                      "Activity": (r or {}).get("activity", s.get("activity")),
                      "Status now": (r or {}).get("activity_status", "—"), "New status": s["suggested_status"],
-                     "What has happened?": s.get("what_has_happened", "")})
-    st.dataframe(pd.DataFrame(rows), hide_index=True, width="stretch")
+                     "What has happened?": s.get("what_has_happened", "") or "(kept as saved)",
+                     "New wording": s.get("new_activity_text") or ""})
+    tbl = pd.DataFrame(rows)
+    if not tbl["New wording"].any():
+        tbl = tbl.drop(columns="New wording")
+    st.dataframe(tbl, hide_index=True, width="stretch")
     if st.button(f"Put all {len(mgr)} on the dashboard", type="primary", key="sg_mgr_all") and (name := need_name()):
         done_n = 0
         for s in mgr:
@@ -79,8 +96,9 @@ if mgr:
                 continue
             by = f"{s['approved_by']} (manager sheet, uploaded by {name})"
             rating = r.get("result_rating") if r.get("result_rating") in D.RESULT_RATINGS else None
+            save_wording(r, s.get("new_activity_text"), by)
             D.append_activity_status(pd.DataFrame([{"activity_key": r["activity_key"], "status": s["suggested_status"],
-                                                    "outcome": s.get("what_has_happened", ""),
+                                                    "outcome": s.get("what_has_happened") or F.txt(r.get("outcome")),
                                                     "expected_result": F.txt(r.get("expected_result")),
                                                     "result_rating": rating}]), by)
             D.record_suggestion_decision(s["id"], d["_file"], r["activity_key"], "Accepted", s["suggested_status"], by)
@@ -193,6 +211,10 @@ for s in sug:
         st.markdown(sources_md(s.get("sources", [])), unsafe_allow_html=True)
         saved = F.txt(r.get("outcome")).strip()
         with st.form(f"sg_{s['id']}"):
+            wording = None
+            if s.get("new_activity_text"):
+                wording = st.text_area("Activity (suggested new wording; edit or put back the old one)",
+                                       value=s["new_activity_text"], height=70, key=f"sgw_{s['id']}")
             status = st.radio("How is it going?", D.ACTIVITY_STATUSES, horizontal=True, key=f"sgs_{s['id']}",
                               help=D.STATUS_HELP,
                               index=D.ACTIVITY_STATUSES.index(s["suggested_status"])
@@ -211,6 +233,8 @@ for s in sug:
                 D.append_activity_status(pd.DataFrame([{"activity_key": r["activity_key"], "status": status,
                                                         "outcome": text, "expected_result": F.txt(r.get("expected_result")),
                                                         "result_rating": rating}]), name)
+                if wording is not None:
+                    save_wording(r, wording, name)
                 D.record_suggestion_decision(s["id"], d["_file"], r["activity_key"], "Accepted", status, name)
                 st.session_state["flash"] = f"Saved: {status}."
             else:

@@ -14,6 +14,9 @@ A suggestion may also carry "approved_by" (the manager who chose "Yes" under "Ap
 sheet) and "replaces" (["<run file>:<suggestion id>", ...], the search suggestion it came from). Approved suggestions are
 listed together on the page and saved in one click under the manager's name; the replaced ones are marked decided.
 
+A suggestion may also carry "new_activity_text": new wording for the activity itself (for example a VP's request in an
+approval sheet). Accepting it on the page saves the new wording too, as "Update activities" does.
+
 A managers run (suggested_updates_YYYY-MM-DD_managers.json) may also carry "reassignments": rows a manager marked
 "Am I the right person? No", with who they named:
     {"id", "activity_key", "fiscal_year", "strategy", "activity", "current_status", "from_manager", "named_owner",
