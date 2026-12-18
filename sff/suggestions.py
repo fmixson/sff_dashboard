@@ -23,6 +23,12 @@ The VP accepts or rejects each one on the page. Accepting records decision "Owne
 owner (tools/build_owner_sheet.py), puts an email draft in Frank's Outlook, and logs it in OWNER_LOG
 (data/suggestions/owner_handoffs.json: {"handoffs": [{"decision_id", "activity_key", "owner", "email", "sheet",
 "sheet_link", "draft_link", "built"}]}).
+
+Another VP can decide owner changes in an approval sheet on OneDrive ("SFF owner changes - <VP>.xlsx", built and read
+by tools/owner_approvals.py). The weekly run copies their answers to OWNER_DECISIONS
+(data/suggestions/owner_decisions.json: {"decisions": [{"suggestion_id", "source_file", "activity_key", "decision",
+"saved_status", "decided_by", "timestamp", "via"}]}), with the same decision values as the page. These count as
+decided here exactly like decisions saved on the page.
 """
 from __future__ import annotations
 
@@ -35,6 +41,7 @@ from . import config as C, data as D
 
 PATTERN = "suggested_updates_*.json"
 OWNER_LOG = "owner_handoffs.json"
+OWNER_DECISIONS = "owner_decisions.json"
 OWNER_ACCEPTED, OWNER_KEPT = "Owner accepted", "Owner kept"
 CONFIDENCE_ORDER = {"high": 0, "medium": 1, "low": 2}
 
@@ -113,8 +120,7 @@ def load(path: Path) -> dict:
 
 def pending(d: dict) -> tuple[list[dict], list[dict], dict]:
     """Suggestions and new-activity candidates in d that nobody has decided on yet, plus {id: decision row}."""
-    dec = D.load_suggestion_decisions()
-    done = {r.suggestion_id: r._asdict() for r in dec.itertuples()} if not dec.empty else {}
+    done = {r["suggestion_id"]: r for r in all_decisions()}
     sug = [s for s in d.get("suggestions", []) if s["id"] not in done]
     sug.sort(key=lambda s: (CONFIDENCE_ORDER.get(s.get("confidence"), 3), str(s.get("strategy"))))
     new = [n for n in d.get("new_activity_candidates", []) if n["id"] not in done]
@@ -154,18 +160,37 @@ def handoffs(folder: Path = None) -> list[dict]:
         return []
 
 
+def file_decisions(folder: Path = None) -> list[dict]:
+    """Owner-change decisions another VP made in an approval sheet (copied to OWNER_DECISIONS by the weekly run)."""
+    f = (folder or C.SUGGESTIONS_DIR) / OWNER_DECISIONS
+    try:
+        return json.loads(f.read_text(encoding="utf-8")).get("decisions", [])
+    except (OSError, ValueError):
+        return []
+
+
+def all_decisions() -> list[dict]:
+    """Decisions saved on the page (suggestion_decisions table) plus the ones from approval sheets, oldest first."""
+    dec = D.load_suggestion_decisions()
+    rows = [r._asdict() for r in dec.itertuples(index=False)] if not dec.empty else []
+    rows += [{**r, "timestamp": r.get("timestamp", "")} for r in file_decisions()]
+    return sorted(rows, key=lambda r: str(r.get("timestamp") or ""))
+
+
 def accepted_owner_changes() -> list[dict]:
     """Accepted owner changes still waiting for a sheet: [{decision_id, activity_key, owner, email, source_file,
     decided_by, timestamp}]. The weekly run builds one sheet per owner from these."""
-    dec = D.load_suggestion_decisions()
-    if dec.empty:
-        return []
     built = {h.get("decision_id") for h in handoffs()}
+    latest = {}
+    for r in all_decisions():   # the latest decision on each owner change wins
+        if r.get("decision") in (OWNER_ACCEPTED, OWNER_KEPT):
+            latest[r["suggestion_id"]] = r
     out = []
-    for r in dec[dec["decision"] == OWNER_ACCEPTED].itertuples():
-        if r.suggestion_id in built:
+    for sid, r in latest.items():
+        if r["decision"] != OWNER_ACCEPTED or sid in built:
             continue
-        name, email = owner_from_decision(r.saved_status)
-        out.append({"decision_id": r.suggestion_id, "activity_key": r.activity_key, "owner": name, "email": email,
-                    "source_file": r.source_file, "decided_by": r.decided_by, "timestamp": r.timestamp})
+        name, email = owner_from_decision(r.get("saved_status"))
+        out.append({"decision_id": sid, "activity_key": r.get("activity_key"), "owner": name, "email": email,
+                    "source_file": r.get("source_file"), "decided_by": r.get("decided_by"),
+                    "timestamp": r.get("timestamp")})
     return out
