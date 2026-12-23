@@ -56,10 +56,10 @@ AWARD_COUNTS_CSV = SOURCE_DIR / "award_counts.csv"       # awards earned by coho
 KPI_SAMPLE_CSV = SOURCE_DIR / "kpi_results_SAMPLE.csv"   # synthetic placeholder until IERPG data exists
 
 # Governance (Core Inquiry 3, topic 1): set once the college designates the accountable body
-ACCOUNTABLE_BODY = None          # e.g., "Planning and Budget Committee" - None shows "not yet designated"
+ACCOUNTABLE_BODY = "Planning and Budget Committee"   # designated 12/23/2026 (Frank Mixson and Felipe Lopez); None shows "not yet designated"
 ACCOUNTABLE_BODY_CHARGE = None   # link or document name for the charge that assigns SFF monitoring
-REVIEW_CYCLE = ("Fall: IERPG reports KPIs → Jan: lead areas report implementation → Spring: accountable body "
-                "rates strategies and records decisions → PBC uses ratings in resource allocation → Board update")
+REVIEW_CYCLE = ("Fall: IERPG reports KPIs → Jan: lead areas report implementation → Spring: Planning and Budget "
+                "Committee rates strategies, records decisions and uses the ratings in resource allocation → Board update")
 
 GOAL_BASELINE = 0.29   # SFF p.6
 GOAL_TARGET = 0.50     # SFF p.6
